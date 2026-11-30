@@ -51,8 +51,10 @@ PAGES = [
     ("core/going-deeper.html", "Skills, scheduled tasks, and file agents", "Skills and agents", "deeper", "", "blocks"),
 
     ("topics/clinical.html", "Clinical questions and patient communication", "Clinical and patient use", "topics", "", "pulse"),
-    ("topics/teaching.html", "AI for teaching", "AI for teaching", "topics", "hidden", "book"),
-    ("topics/research.html", "Research use cases", "Research use cases", "topics", "hidden", "flask"),
+    ("topics/teaching.html", "Teaching", "Teaching", "topics", "hidden", "book"),
+    ("topics/learning.html", "Your own learning", "Your own learning", "topics", "hidden", "route"),
+    ("topics/research.html", "Research", "Research", "topics", "hidden", "flask"),
+    ("topics/operations.html", "Operations", "Operations", "topics", "hidden", "table"),
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
     ("examples/research-workshop.html", "Research groups project home", "Research groups", "examples", "", "folder"),
