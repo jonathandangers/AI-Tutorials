@@ -659,3 +659,14 @@ html:has(.home-hero) { scroll-behavior: smooth; }
 .guide .page h2[id] { scroll-margin-top: 5rem; }
 .guide .page-head + .page > details { margin-top: 1.5rem; }
 .guide details > .inner > ul { margin-top: 0.5rem; }
+
+/* Tools table in Start here: a labeled row above each group of tools. */
+table.tools tr.group th { background: var(--sheet); color: var(--navy-deep); font-size: 0.95rem; border-top: 1px solid var(--navy); }
+table.tools tbody tr.group:first-child th { border-top: 0; }
+table.tools tr.group .small { display: block; font-family: var(--font-body); font-weight: 400; color: var(--muted); opacity: 1; margin-top: 0.1rem; }
+table.tools tbody tr:nth-child(even) td { background: var(--paper); }
+
+/* Stage loop: the jump buttons carry words, so they are pills. */
+.wf2d .beats { flex-wrap: wrap; }
+.wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.85rem; border-radius: 99px; font-family: var(--font-display); font-size: 0.85rem; }
+@media (max-width: 40rem) { .wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.6rem; } }
