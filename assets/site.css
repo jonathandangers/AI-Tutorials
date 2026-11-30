@@ -690,3 +690,6 @@ html:has(.home-hero) { scroll-behavior: smooth; }
 .wf2d .beats { flex-wrap: wrap; }
 .wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.85rem; border-radius: 99px; font-family: var(--font-display); font-size: 0.85rem; }
 @media (max-width: 40rem) { .wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.6rem; } }
+
+/* Outputs list in Ways to use an LLM: seven kinds, so the last one closes the grid at full width. */
+.roles.outputs li:last-child { grid-column: 1 / -1; }

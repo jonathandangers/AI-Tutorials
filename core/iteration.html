@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=7e86c6be">
+<link rel="stylesheet" href="../assets/site.css?v=2c5ce925">
 </head>
 <body class="guide">
 <div class="shell">
@@ -35,13 +35,14 @@
   <ul>
     <li>Treat the first output as a draft to react to. Give specific feedback and repeat until it passes your checks.</li>
     <li>Models lean toward agreeing with you. Ask for the case against.</li>
-    <li>Models can invent references and facts, and their knowledge stops at a training date. Open the source for anything that matters.</li>
+    <li>Models can invent references and facts, called hallucinations, and their knowledge stops at a training date. Open the source for anything that matters.</li>
   </ul>
 </div>
 
 <h2>The feedback loop</h2>
 <ol class="steps">
   <li><strong>Look closely.</strong> Does it answer the question you asked? Is anything missing, wrong, generic, or out of character?</li>
+  <li><strong>Ask about anything you do not understand.</strong> When the output contains a term, a sentence, or a concept you do not understand, ask the model to explain it. Then decide whether to keep it, change it, or cut it. If it is unclear to you, it will probably be unclear to the reader.</li>
   <li><strong>Give specific feedback.</strong> "Shorter." "Less formal." "You missed this constraint." "That conclusion does not follow." "Keep A, remove B, reorganize C."</li>
   <li><strong>Repeat.</strong> Continue until it passes the checks you set for this kind of work.</li>
   <li><strong>Change perspective when stuck.</strong> Take a break, open a fresh chat from your saved project state, or ask another model to critique the work.</li>
@@ -73,8 +74,8 @@
   <rect class="box" x="200" y="170" width="144" height="50" rx="6"/>
   <text class="t" x="272" y="200" text-anchor="middle">Revised output</text>
 
-  <path class="ln-warm" d="M200 195 H128 V133" marker-end="url(#it-w)"/>
-  <text class="t-lab" x="168" y="187" text-anchor="middle">look again</text>
+  <path class="ln-warm" d="M200 195 H112 V133" marker-end="url(#it-w)"/>
+  <text class="t-lab" x="155" y="187" text-anchor="middle">look again</text>
 
   <line class="ln" x1="56" y1="130" x2="56" y2="178" marker-end="url(#it-a)"/>
   <text class="t-lab" x="64" y="158">yes</text>
@@ -92,15 +93,16 @@
 </figure>
 
 <h2>Decide what "done" means</h2>
-<p>Polished, fluent output makes almost everyone feel finished too early, and the less you know about a topic, the sooner that feeling arrives. Before you sign off, pick two or three things you can confirm.</p>
+<p>A model's first draft often reads as polished and fluent at first glance, which makes it easy to use or send without checking its accuracy and quality. It is easiest when you are in a hurry, and on topics you know less well. Decide what done means before you sign off.</p>
+<p>For most work, done means the same few things. Everything in it is accurate. It includes what you want and leaves out the rest. The format, length, tone, and level of detail fit the job. The table adds what that looks like for particular kinds of work.</p>
 <div class="table-wrap">
 <table>
   <thead><tr><th scope="col">Kind of work</th><th scope="col">Done when</th></tr></thead>
   <tbody>
-    <tr><td>Meeting summary</td><td>Every decision traces to a moment in the transcript; owners and dates come from the meeting; skipped agenda items are flagged</td></tr>
-    <tr><td>Paper critique</td><td>Numbers match the paper's tables; claims about design (randomized, blinded) match the methods; associations are reported as associations</td></tr>
+    <tr><td>Meeting summary</td><td>Everything in it is accurate, names included. What you want in it is there, and nothing else is. The format and length suit how it will be used.</td></tr>
+    <tr><td>Paper critique</td><td>You understand and agree with every critique in it. Numbers and claims about design match the paper. The length, tone, and level of detail are what you intended.</td></tr>
     <tr><td>Spreadsheet or calculation</td><td>Two or three values recomputed separately; totals reconcile</td></tr>
-    <tr><td>Teaching material</td><td>Each recommendation matches the cited guideline and its current version; doses and thresholds checked against the source</td></tr>
+    <tr><td>Teaching material</td><td>Each recommendation matches the current version of the cited guideline, and doses and thresholds are checked against a reliable source. The tone and level fit your learners. The length and detail match what you planned, and generic language, titles, and design are gone.</td></tr>
     <tr><td>Reference list</td><td>Every citation opens in PubMed, and the summary matches the abstract</td></tr>
   </tbody>
 </table>
@@ -118,8 +120,8 @@
 </ul>
 
 <section class="band warm">
-<h2>Models can make things up</h2>
-<p>A model answering from its training can produce a reference, statistic, dose, or quote that looks right and does not exist. The most common version in medicine is the invented citation: real-sounding authors, a plausible journal, a year, and no such paper.</p>
+<h2 id="hallucinations">Hallucinations: invented facts and references</h2>
+<p>A model answering from its training can produce a reference, statistic, dose, or quote that looks right and does not exist. This is called a hallucination. The most common version in medicine is the invented citation: real-sounding authors, a plausible journal, a year, and no such paper.</p>
 <ul>
   <li><strong>Open every reference.</strong> Search the title in PubMed. If you cannot find it, treat it as fabricated.</li>
   <li><strong>Prefer tools that retrieve.</strong> A model searching PubMed or a document you supplied can still misread it, but it starts from something real.</li>
@@ -128,12 +130,12 @@
 </ul>
 </section>
 
-<h2>Guidelines change after the model stops learning</h2>
+<h2 id="current">Current guidelines and evidence</h2>
 <p>Each model is trained on text up to a cutoff date, often many months before you use it. A guideline revised since then, a drug recall, or a new trial may be missing, and the model will present the older recommendation with full confidence. Older guidance is also over-represented, because years of text describe the previous version.</p>
 <ul>
-  <li>Ask which guideline and which year the answer is based on, then open the current version yourself.</li>
-  <li>For anything clinical, use a tool that searches live sources, or paste the current guideline into the chat and ask the model to work from it.</li>
-  <li>Treat doses, thresholds, and screening intervals as items to verify every time.</li>
+  <li><strong>Direct it to the current evidence.</strong> Ask the model to look up the most current guideline or evidence before it answers. If you have the source, attach it and ask the model to work from it.</li>
+  <li><strong>Ask for a reference you can click.</strong> If the answer arrives without one, ask for the guideline, its year, and a link.</li>
+  <li><strong>Check it.</strong> Open the reference and confirm it says what the model reported. Treat doses, thresholds, and screening intervals as items to verify every time.</li>
 </ul>
 
 <h2>Know where an answer came from</h2>

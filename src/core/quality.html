@@ -1,30 +1,32 @@
 <p class="eyebrow">Module {{num}}</p>
 <h1>Quality, slop, and when to skip AI</h1>
 
-<div class="draft"><p><span class="draft-label">First draft</span>Written from the outline for this module. The author's own examples and voice are still to come.</p></div>
-
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Slop is fluent, generic output passed along without your judgment added. It can be entirely accurate.</li>
-    <li>Before you send, cut it down and add what only you know.</li>
-    <li>Some work is better done yourself: when the effort is the point, when checking would take longer than doing, or when no approved tool may see the information.</li>
+    <li>Slop is fluent, generic output passed along without your judgment, taste, or specific knowledge added. It can be entirely accurate.</li>
+    <li>Start with your own content, however disorganized, and let the model build from it.</li>
+    <li>Before you send, check the length, tone, and content against what the reader needs.</li>
+    <li>Some work is better done yourself: when learning is the point, when checking would take longer than doing, or when using AI would break the data rules.</li>
   </ul>
 </div>
 
 <h2>What slop is</h2>
 <p><a href="{{pre}}core/iteration.html">Iterate and verify</a> asks whether the output is correct. This module asks whether it is worth another person's time.</p>
-<p>Slop is output that reads smoothly, sounds plausible, and could have been written about any department by anyone. The sender asked for a draft and forwarded it. Every sentence may be true, and the reader still finishes with nothing they can use, because nobody decided what mattered.</p>
-<p>The same tool produces the opposite result when you bring your own knowledge to it: work you could not have reached alone, in less time. The difference lies in what you add after the first draft.</p>
+<p>Slop is fluent, generic output passed along without the sender's judgment, taste, or specific knowledge added. It reads smoothly, sounds plausible, and could have been written about any department by anyone. Every sentence may be true, and the reader still finishes with nothing they can use, because nobody decided what mattered.</p>
+<p>LLMs let anyone produce a large volume of material with little effort. The effort that was skipped moves to the person who receives it: the long email that says nothing useful, the web page full of jargon and stock design, the slide deck whose flow and specifics do not hold together. The reader has to work out what matters and wade through the rest, when the sender could have taken the time to get it right before sending.</p>
+<p>The same tool produces the opposite result when you bring your own knowledge to it: work you could not have reached alone, in less time.</p>
 
 <h2>How to recognize it</h2>
 <p>These signs apply to your own drafts and to what lands in your inbox.</p>
 <ul>
-  <li>Length without content. Three paragraphs where two sentences would serve.</li>
-  <li>Hedging on every claim, so the piece never commits to a recommendation.</li>
-  <li>Lists that always come in threes, and paragraphs that all have the same shape.</li>
-  <li>No specifics: no names, numbers, dates, or local detail.</li>
-  <li>Nothing that only the sender could have written.</li>
+  <li><strong>Length without content.</strong> Three paragraphs where two sentences would serve.</li>
+  <li><strong>Hedging on every claim.</strong> The piece never commits to a recommendation.</li>
+  <li><strong>No specifics.</strong> No names, numbers, dates, or local detail.</li>
+  <li><strong>Aphorisms.</strong> An aphorism is a short, wise-sounding line that would fit almost any topic, such as "Communication is the foundation of good teamwork." It reads like a conclusion and tells the reader nothing about the case in front of them.</li>
+  <li><strong>The wrong tone for the reader.</strong> Formal language in a note to a friend or a peer.</li>
+  <li><strong>Content the reader has no use for.</strong> An explanation of something they already know.</li>
+  <li><strong>No value added by the sender.</strong> Nothing in it reflects the sender's judgment, experience, or knowledge of the situation. Anyone could have produced it with the same prompt.</li>
 </ul>
 
 <h2>A side-by-side</h2>
@@ -34,36 +36,41 @@
     <div class="label">First draft, forwarded</div>
     <div class="result">
       <p>I hope this message finds you well. I am writing to share some important updates regarding our upcoming simulation sessions. After careful consideration and valuable input from stakeholders, we have made adjustments designed to enhance the learning experience. Please review the attached details at your earliest convenience.</p>
-      <span class="verdict">Accurate. The reader still has to open the attachment to learn anything.</span>
+      <span class="verdict">Accurate. The reader still has to open the attachment to learn anything, and colleagues are addressed like strangers.</span>
     </div>
   </div>
   <div class="side strong">
     <div class="label">After editing</div>
     <div class="result">
-      <p>Simulation moves from the first Tuesday to the second Thursday, 1–3 pm, starting in January. The room is unchanged. If you teach on Thursdays, reply by Friday so I can find coverage.</p>
-      <span class="verdict">Shorter, specific, and it tells the reader what to do.</span>
+      <p>Hey everyone, simulation is moving from the first Tuesday to the second Thursday, 1–3 pm, starting in January. Same room as before. If you teach on Thursdays, please let me know by Friday so I can find coverage. Thanks!</p>
+      <span class="verdict">Shorter, specific, written the way colleagues talk, and it tells the reader what to do.</span>
     </div>
   </div>
 </div>
+
+<h2 id="own-content">Start with your own content</h2>
+<p>For most work, begin with what you bring: your outline, what you want to say, your own read of the paper. This holds for emails, teaching material, reviews of journal articles, presentations, and papers. Put in your voice, your judgment, and your specific knowledge first, however disorganized, and let the model organize and build from that. <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a> shows how to start with a brain-dump.</p>
+<p>The other route is to have the model generate a draft from sources and then try to fix it. In my experience, correcting output from that method always takes longer, and the result rarely sounds as good.</p>
 
 <section class="band">
 <h2>Before you send</h2>
 <p>Match the effort to the audience. A note to yourself needs little review. Anything going to a group deserves a real edit: shorten it, clarify it, and replace general statements with the details you know.</p>
 <div class="checklist">
   <ul>
-    <li>Are the sources credible, and did I open them?</li>
-    <li>What is missing that I know and the model did not?</li>
-    <li>Could this be half as long?</li>
-    <li>Would I sign this, and would I say it out loud on rounds?</li>
+    <li>Did I check the facts in it, against credible sources I opened?</li>
+    <li>Did I add my own judgment, taste, and specific knowledge?</li>
+    <li>Is the tone right for the reader?</li>
+    <li>Does the reader need every part of it? Could it be half as long?</li>
+    <li>Would I be proud to put my name on this, and can I answer for every part of it?</li>
   </ul>
 </div>
 </section>
 
 <h2>When to skip AI</h2>
-<p>Four situations where doing the work yourself is the better choice.</p>
+<p>Four situations where doing the work without AI is the better choice.</p>
 <ul>
-  <li><strong>The effort is the point.</strong> When you are learning a skill or forming your own judgment, a finished answer from the model skips the part that teaches you. Either do the task unaided or switch to <a href="{{pre}}core/ways-to-use.html#learning">learning mode</a>, where the model coaches and you do the thinking.</li>
+  <li><strong>Learning is the point.</strong> When you are learning a skill or forming your own judgment, a finished answer from the model skips the part that teaches you. Either do the task unaided or switch to <a href="{{pre}}core/ways-to-use.html#learning">learning mode</a>, where the model coaches and you do the thinking.</li>
   <li><strong>Checking would take longer than doing.</strong> A short note you can write in two minutes rarely benefits from a draft you then have to verify line by line.</li>
-  <li><strong>No approved tool may see the information.</strong> Some material belongs in none of the tools available to you. The <a href="{{pre}}core/start-here.html#data">data rules</a> decide this before convenience does.</li>
+  <li><strong>Using AI would break the data rules.</strong> Some material may go into none of the tools available to you. The <a href="{{pre}}core/start-here.html#data">data rules</a> decide this before convenience does.</li>
   <li><strong>The reader expects your own words.</strong> A condolence note, feedback to a struggling learner, or a difficult conversation with a patient carries weight because it comes from you. Using the model to think through what you want to say is reasonable. Sending its text is a different act, and the recipient may trust the message less if they learn of it.</li>
 </ul>
