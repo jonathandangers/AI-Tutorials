@@ -106,7 +106,7 @@ ICONS = {
     "folder": '<path d="M3 6h6l2 2h10v11H3z"/>',
     "blocks": '<rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/>',
     "route": '<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/>',
-    # six roles
+    # roles in Ways to use an LLM
     "partner": '<path d="M3 5h11v7H8l-3 3v-3H3z"/><path d="M17 9h4v7h-2v3l-3-3h-5v-2"/>',
     "tutor": '<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/>',
     "organizer": '<path d="M3 6h6M4 10h4M3 14h5M5 18h3"/><path d="M11 12h3"/><path d="M13 10l2 2-2 2"/><path d="M17 7h4M17 12h4M17 17h4"/>',
