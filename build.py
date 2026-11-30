@@ -184,7 +184,7 @@ TEMPLATE = """<!doctype html>
 <div class="shell">
 <aside class="sidenav">
   <div class="navbar">
-    <a class="brand" href="{pre}index.html"><span class="mark">FIELD GUIDE</span><span class="name">{site}</span></a>
+    <a class="brand" href="{pre}index.html"><span class="name">{site}</span></a>
     <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
   </div>
   <nav class="navlinks" id="navlinks" data-open="true" aria-label="Site">

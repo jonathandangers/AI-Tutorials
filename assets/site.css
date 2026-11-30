@@ -654,3 +654,8 @@ html:has(.home-hero) { scroll-behavior: smooth; }
 .cards .soon > :not(.icon) { grid-column: 2; }
 .cards .soon .kicker { color: var(--muted); }
 .cards .soon .title { color: var(--navy); }
+
+/* ---------- in-page targets clear the sticky phone menu bar ---------- */
+.guide .page h2[id] { scroll-margin-top: 5rem; }
+.guide .page-head + .page > details { margin-top: 1.5rem; }
+.guide details > .inner > ul { margin-top: 0.5rem; }
