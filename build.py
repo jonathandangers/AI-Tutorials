@@ -9,6 +9,8 @@ examples/) so GitHub Pages can serve the repo root as-is.
 In a fragment:
   {{pre}}          -> relative path back to the site root
   {{icon:name}}    -> inline line icon from ICONS below
+  {{num}}          -> this page's core module number, such as 03
+  {{num:core/x.html}} -> the module number of another core page
 Everything up to the <!-- /head --> marker becomes the page's header
 band. Without a marker, the band ends after the first <h1> (and a
 <p class="lede"> directly after it, if there is one).
@@ -111,6 +113,9 @@ ICONS = {
     "writer": '<path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M14 6l4 4"/>',
     "research": '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5"/>',
     "builder": '<rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/>',
+    "mic": '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>',
+    "file": '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/>',
+    "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     "image": '<rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="M3 18l6-5 4 3 3-2 5 4"/>',
 }
 
@@ -161,11 +166,16 @@ def pager_html(current: str) -> str:
     return f'<nav class="pager" aria-label="Page">{prev_html}{next_html}</nav>'
 
 
+def module_num(path: str) -> str:
+    """Two-digit position of a core page in PAGES; empty for any other page."""
+    core = [p[0] for p in PAGES if p[3] == "core"]
+    return f"{core.index(path) + 1:02d}" if path in core else ""
+
+
 def head_mark(path: str) -> str:
     page = next(p for p in PAGES if p[0] == path)
     if page[3] == "core":
-        n = [p for p in PAGES if p[3] == "core"].index(page) + 1
-        return f'<div class="head-mark" aria-hidden="true"><span class="bignum">{n:02d}</span></div>'
+        return f'<div class="head-mark" aria-hidden="true"><span class="bignum">{module_num(path)}</span></div>'
     return f'<div class="head-mark" aria-hidden="true">{icon(page[5], "bigicon")}</div>'
 
 
@@ -196,7 +206,7 @@ TEMPLATE = """<!doctype html>
 <article class="page">
 {body}
 {pager}
-<footer class="site">{site} &middot; Created by {author} &middot; Draft v1.7, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
+<footer class="site">{site} &middot; Created by {author} &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
 </main>
 </div>
@@ -250,15 +260,17 @@ def analytics_tag() -> str:
             f"data-cf-beacon='{{\"token\": \"{CF_ANALYTICS_TOKEN}\"}}'></script>\n")
 
 
-def render_fragment(text: str, pre: str) -> str:
+def render_fragment(text: str, pre: str, path: str = "") -> str:
     text = text.replace("{{pre}}", pre).replace("{{elective}}", ELECTIVE_URL)
+    text = text.replace("{{num}}", module_num(path))
+    text = re.sub(r"\{\{num:([\w./-]+)\}\}", lambda m: module_num(m.group(1)), text)
     return re.sub(r"\{\{icon:([a-z]+)\}\}", lambda m: icon(m.group(1)), text)
 
 
 def build():
     for path, title, _label, _group, _tag, _ic in PAGES:
         pre = prefix_for(path)
-        body = render_fragment((SRC / path).read_text(encoding="utf-8"), pre)
+        body = render_fragment((SRC / path).read_text(encoding="utf-8"), pre, path)
         m = (re.search(r'<!-- /head -->', body)
              or re.search(r'</h1>(\s*<p class="lede">.*?</p>)?', body, flags=re.S))
         if m:

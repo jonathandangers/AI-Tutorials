@@ -659,3 +659,34 @@ html:has(.home-hero) { scroll-behavior: smooth; }
 .guide .page h2[id] { scroll-margin-top: 5rem; }
 .guide .page-head + .page > details { margin-top: 1.5rem; }
 .guide details > .inner > ul { margin-top: 0.5rem; }
+
+/* Start here: the two kinds of account, side by side. */
+.accounts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.9rem; align-items: start; }
+.guide .page-head + .page > .accounts + p { margin-top: 1.75rem; }
+.acct { border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); overflow: hidden; }
+.acct.inst { border-color: var(--navy); }
+.acct header { padding: 0.75rem 1rem 0.8rem; background: var(--sheet); border-bottom: 1px solid var(--rule); }
+.acct.inst header { background: var(--th-bg); border-bottom-color: var(--th-bg); }
+.acct header h3 { margin: 0; font-size: 1.1rem; }
+.acct header p { margin: 0.15rem 0 0; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.acct.inst header h3, .acct.inst header p { color: var(--th-fg); }
+.acct-tools { list-style: none; margin: 0; padding: 0.35rem 1rem 0; }
+.acct-tools li { margin: 0; padding: 0.55rem 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 0.75rem; align-items: baseline; border-bottom: 1px solid var(--rule); font-family: var(--font-display); }
+.acct-tools strong { color: var(--navy-deep); }
+.acct-tools span { grid-row: 2; font-size: 0.82rem; color: var(--muted); }
+.acct-tools a { grid-row: 1 / span 2; align-self: center; font-size: 0.9rem; }
+.acct > p { margin: 0; padding: 0 1rem; }
+.acct-where { margin-top: 0.6rem !important; font-size: 0.93rem; }
+.acct-use { margin-top: 0.9rem !important; display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-display); font-weight: 800; font-size: 1rem; }
+.acct-use .glyph { flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; display: grid; place-items: center; font-size: 0.9rem; color: var(--paper); }
+.acct-use.public { color: var(--copper-ink); }
+.acct-use.public .glyph { background: var(--copper-ink); }
+.acct-use.sensitive { color: var(--go); }
+.acct-use.sensitive .glyph { background: var(--go); }
+.acct-note { margin-top: 0.45rem !important; padding-bottom: 1rem !important; font-size: 0.93rem; color: var(--muted); }
+@media (max-width: 40rem) { .accounts { grid-template-columns: minmax(0, 1fr); } }
+
+/* Stage loop: the jump buttons carry words, so they are pills. */
+.wf2d .beats { flex-wrap: wrap; }
+.wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.85rem; border-radius: 99px; font-family: var(--font-display); font-size: 0.85rem; }
+@media (max-width: 40rem) { .wf2d .beats button { width: auto; height: 2.5rem; padding: 0 0.6rem; } }

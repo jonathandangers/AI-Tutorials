@@ -1,64 +1,88 @@
-<p class="eyebrow">Module 01</p>
+<p class="eyebrow">Module {{num}}</p>
 <h1>Start here</h1>
 
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Claude, ChatGPT, and Gemini run in any web browser. Create an account so your work is saved.</li>
-    <li>Personal AI accounts are for public information. KUMC Copilot is the tool for sensitive information, including PHI and any real patient's case.</li>
-    <li>When you are unsure how to do something, ask the model. Simple requests often work on the first try, and complex ones take many rounds.</li>
+    <li>Claude, ChatGPT, and Gemini are LLMs you use through a personal AI account. Microsoft Copilot is the LLM you sign in to with @kumc.edu.</li>
+    <li>Personal AI accounts are for public information. Microsoft Copilot is the tool for sensitive information, including PHI and any real patient's case.</li>
+    <li>A prompt is what you type or say to the model. Write it the way you would say it, and ask the model when you are unsure how to do something.</li>
     <li>Verify what you use, and hold what you share to your own standard.</li>
   </ul>
 </div>
 
-<h2>The tools</h2>
-<p>Claude, ChatGPT, and Gemini are AI tools that anyone can use in a web browser or a phone app. Many others exist, and these three are the current leaders.</p>
-<div class="table-wrap">
-<table>
-  <thead><tr><th scope="col">Tool</th><th scope="col">Made by</th><th scope="col">Open it at</th></tr></thead>
-  <tbody>
-    <tr><td><strong>Claude</strong></td><td>Anthropic</td><td><a href="https://claude.ai">claude.ai</a></td></tr>
-    <tr><td><strong>ChatGPT</strong></td><td>OpenAI</td><td><a href="https://chatgpt.com">chatgpt.com</a></td></tr>
-    <tr><td><strong>Gemini</strong></td><td>Google</td><td><a href="https://gemini.google.com">gemini.google.com</a></td></tr>
-  </tbody>
-</table>
+<h2 id="tools">LLMs and accounts</h2>
+<p>Each tool in this guide is built on a large language model, or LLM: software trained on a very large body of text. You type or talk to it in plain language and it composes a reply. The reply can be an answer, a draft, a summary, a table, or a working web page.</p>
+<p>Each company releases a new version of its LLM, called a model, a few times a year. This guide calls what you are talking to <strong>the model</strong>. Most tools offer a faster model and a more capable one. The default is a reasonable place to begin, and <a href="{{pre}}core/models.html">Models, reasoning, and usage</a> covers the choice.</p>
+<p>Three of the four LLMs here are used through a <strong>personal AI account</strong>, one you sign up for yourself. The fourth, Microsoft Copilot, comes through KUMC.</p>
+<div class="accounts">
+  <section class="acct">
+    <header><h3>Personal AI account</h3><p>You sign up yourself</p></header>
+    <ul class="acct-tools">
+      <li><strong>Claude</strong><span>Anthropic</span><a href="https://claude.ai">claude.ai</a></li>
+      <li><strong>ChatGPT</strong><span>OpenAI</span><a href="https://chatgpt.com">chatgpt.com</a></li>
+      <li><strong>Gemini</strong><span>Google</span><a href="https://gemini.google.com">gemini.google.com</a></li>
+    </ul>
+    <p class="acct-use public"><span class="glyph" aria-hidden="true">!</span>Public information only</p>
+    <p class="acct-note">A free account is enough for the core modules. Paid tiers raise the usage limits and add the most capable models.</p>
+  </section>
+  <section class="acct inst">
+    <header><h3>Institutional account</h3><p>You sign in with @kumc.edu</p></header>
+    <ul class="acct-tools">
+      <li><strong>Microsoft Copilot</strong><span>Microsoft</span><a href="https://m365.cloud.microsoft">m365.cloud.microsoft</a></li>
+    </ul>
+    <p class="acct-where">Also behind the Copilot button in Outlook, Teams, and OneDrive.</p>
+    <p class="acct-use sensitive"><span class="glyph" aria-hidden="true">&#10003;</span>Sensitive information allowed</p>
+    <p class="acct-note">A green shield near the top of the chat shows the KUMC sign-in. Copilot on a personal Microsoft account is a personal AI account.</p>
+  </section>
 </div>
-<p>Each has a free tier and paid tiers. The paid tiers raise the usage limits and add the more capable models and tools.</p>
-<p>I recommend creating an account. Your chats are saved so you can return to them, and more of each tool becomes available. An account you create yourself is what this guide calls a <strong>personal AI account</strong>.</p>
-<p>Each tool has a setting, usually under privacy or data controls, that decides whether your chats may be used to train future models. Look at it when you sign up. Whatever you choose, the data rules below stay the same.</p>
-<p><strong>Microsoft Copilot</strong> is available to every faculty member and resident through the @kumc.edu sign-in. This guide calls it KUMC Copilot. Use it for any health system or university information that is sensitive, confidential, or restricted.</p>
+<p>ChatGPT and Gemini will answer a question without an account, and Claude asks you to create one. An account saves your chats, lets you upload files, lets the model create documents and web pages you can share, and lets you connect other apps.</p>
+<p>Any of the three personal tools is a sound place to begin. Pick one and stay with it for a few weeks. Most examples in this guide use Claude, and the methods carry over to the others.</p>
+<p>Each has a setting, usually under privacy or data controls, that decides whether your chats may be used to train future models. Look at it when you sign up. Whatever you choose, the <a href="#data">data rules</a> stay the same.</p>
 
-<h2 id="data">Which tools can see which information</h2>
+<h2 id="chat">What a chat is</h2>
+<p>A chat, sometimes called a thread or a conversation, is one continuous exchange with the model. You write a message, the model replies, and each message after that builds on everything above it. The model works from what is in the current chat, so a new chat starts fresh.</p>
+<p>Start a new chat when you change topics. <a href="{{pre}}core/project-workflow.html">Running larger projects</a> covers what to do when a chat grows long.</p>
+
+<section class="band">
+<h2 id="prompt">Your first prompt</h2>
+<p>A <strong>prompt</strong> is what you type or say to the model: a question, a request, or a set of instructions. Write it the way you would say it to a colleague. It can be long, unpolished, and out of order. <a href="{{pre}}core/context.html">Giving the model context</a> covers what to include.</p>
+<p>The model can also teach you the tool. When you are unsure how to do something, describe what you are trying to accomplish and ask how to go about it. When a step fails or confuses you, paste in what happened and ask again.</p>
+<div class="exchange"><div class="who"><span>A first prompt to try</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I teach [topic] to residents and I am new to this tool. My lecture notes are attached. They are public teaching material. Turn them into a one-page handout. Before you start, ask me what you need to know about the audience and the format. When the handout is done, tell me one step at a time how to save it as a file.</pre></div></div>
+<p>A simple prompt often comes back good enough on the first try. A larger piece of work is a collaboration, often with many rounds of feedback and revision before the output is accurate and good enough to use. <a href="{{pre}}core/iteration.html">Iterate and verify</a> covers that process, and <a href="{{pre}}core/ways-to-use.html">Ways to use an LLM</a> has more ideas to try.</p>
+<p>Keep your first experiments to public material. The next two sections cover what may go into each tool.</p>
+</section>
+
+<h2 id="data">What may go into which tool</h2>
 <p>Before you paste anything, ask what kind of information it is. The answer decides which tool to open.</p>
 <div class="rules-wrap">
 <table class="rules">
   <thead>
-    <tr><th scope="col">Information</th><th scope="col">Personal AI accounts<br><span class="small">ChatGPT, Claude, Gemini, and others</span></th><th scope="col">KUMC Copilot<br><span class="small">@kumc.edu, protection shield showing</span></th></tr>
+    <tr><th scope="col">Information</th><th scope="col">Personal AI accounts<br><span class="small">ChatGPT, Claude, Gemini, and others</span></th><th scope="col">Microsoft Copilot<br><span class="small">@kumc.edu, protection shield showing</span></th></tr>
   </thead>
   <tbody>
     <tr>
       <th scope="row"><strong>Public</strong>Published papers, guidelines, public websites, your own general writing</th>
       <td class="ok"><span class="lab">Personal AI accounts</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10003;</span>Yes</span></td>
-      <td class="ok"><span class="lab">KUMC Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10003;</span>Yes</span></td>
+      <td class="ok"><span class="lab">Microsoft Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10003;</span>Yes</span></td>
     </tr>
     <tr>
       <th scope="row"><strong>Sensitive or confidential</strong>Internal documents, learner evaluations, unpublished research, committee materials</th>
       <td class="nope"><span class="lab">Personal AI accounts</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10005;</span>No</span></td>
-      <td class="ok"><span class="lab">KUMC Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10003;</span>Yes</span></td>
+      <td class="ok"><span class="lab">Microsoft Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10003;</span>Yes</span></td>
     </tr>
     <tr>
       <th scope="row"><strong>Restricted, including PHI</strong>Anything about an identifiable patient</th>
       <td class="nope"><span class="lab">Personal AI accounts</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10005;</span>No</span></td>
-      <td class="cond"><span class="lab">KUMC Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">~</span>Yes, with limits</span><span class="why">Routine, minimum-necessary use</span></td>
+      <td class="cond"><span class="lab">Microsoft Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">~</span>Yes, with limits</span><span class="why">Routine, minimum-necessary use</span></td>
     </tr>
   </tbody>
 </table>
 </div>
 <ul>
-  <li><strong>The sign-in rule.</strong> Enter patient information only in a tool you sign in to with your @kumc.edu account, such as KUMC Copilot, Abridge, Doximity, or UpToDate Expert AI. Without that sign-in, the health system has not vetted the tool for patient information.</li>
-  <li><strong>A personal sign-up leaves the rule unchanged.</strong> Accepting a vendor's terms when you register for a tool such as OpenEvidence gives you a personal account, without the institution's protections. Those tools remain fine for work that involves only public information.</li>
+  <li><strong>The sign-in rule.</strong> Enter patient information only in a tool you sign in to with your @kumc.edu account, such as Microsoft Copilot, Abridge, Doximity, or UpToDate Expert AI. Without that sign-in, the health system has not vetted the tool for patient information. A tool has that sign-in when it sends you to the KUMC sign-in page, where you enter your KUMC password.</li>
+  <li><strong>Signing up yourself makes it a personal account.</strong> This is true whichever email address you used, including your @kumc.edu one, and it applies to clinical tools such as OpenEvidence. Those tools remain fine for work that involves only public information.</li>
   <li><strong>Unsure?</strong> Ask before you paste. KU's AI taskforce takes questions at <span class="mono">ai_taskforce@ku.edu</span>.</li>
-  <li><strong>This table is a summary.</strong> It is one person's reading of the guidance. Where it differs from official KU Medical Center or health system guidance, the official guidance governs.</li>
 </ul>
 <details>
   <summary>More rules and sources</summary>
@@ -70,11 +94,10 @@
     </ul>
   </div>
 </details>
-<div class="note"><p><strong>On a KU computer?</strong> Gemini and NotebookLM open on KU computers, and they are still personal accounts: public information only, the same as any other personal AI tool.</p></div>
-<div class="note"><p><strong>Working within standard KUMC Copilot.</strong> Copilot Chat, the version most people have, keeps a project in a single chat with the files you upload to it. That suits smaller pieces of sensitive work, and the chat's context window limits how large a project can grow. A premium Microsoft 365 Copilot license removes much of that limit by working with your OneDrive files directly. If you are working on a large project that uses only public information and you lack the premium tier, a personal subscription may serve you better. It adds connectors to other apps, access to files on your desktop, and a larger context window. To request the premium tier, contact IT.</p></div>
+<div class="note"><p><strong>On a KU computer?</strong> Gemini and NotebookLM open on KU computers, and they are still personal AI accounts: public information only.</p></div>
 
-<h2>A general question or a real patient?</h2>
-<p>This distinction decides which tool to open for a clinical question.</p>
+<h2 id="patient">A general question or a real patient?</h2>
+<p>Ask where the details came from. If you could have written the question without ever meeting the patient, it is a general question and any tool may be used. If the details come from a chart or an encounter, it is patient information.</p>
 <div class="compare">
   <div class="side strong">
     <div class="label">General question: any tool</div>
@@ -82,29 +105,18 @@
     <div class="result"><p>A textbook-style question. It describes a kind of presentation and could apply to thousands of people, so it contains no health system data.</p></div>
   </div>
   <div class="side">
-    <div class="label">Real patient: @kumc.edu tools only</div>
+    <div class="label">Real patient: KUMC tools only</div>
     <div class="prompt">34-year-old man with Marfan syndrome and an aortic root repair in 2019, here with tearing chest pain since 6 am. Troponin 0.09, D-dimer 2,340, CT report pasted below. What am I missing?</div>
     <div class="result"><p>No name, and still one person: an exact age, a rare history, a surgery year, and specific results taken from the chart.</p></div>
   </div>
 </div>
-<p>The principle: if the details are enough to point to a specific person, the question stays out of personal AI tools. Identifiability is hard to judge from the inside, because an exact age, an unusual history, and specific results can identify someone without a name.</p>
-<p>A practical test is to ask where the details came from. If you could have written the question without ever meeting the patient, it is a general question. If the details come from a chart or an encounter, use a tool you sign in to with your @kumc.edu account, or rewrite the question as a textbook would pose it and leave the encounter out.</p>
-<div class="draft"><p><span class="draft-label">Author's reading</span>The health system policy allows general AI tools "provided that no sensitive, confidential or restricted data is entered." It does not address de-identified cases directly. The reading above is deliberately conservative, since KUMC Copilot is available for real cases. The Data Classification policy and the Compliance team have the final word.</p></div>
-
-<h2 id="chat">What a chat is</h2>
-<p>A chat, sometimes called a thread or a conversation, is one continuous exchange with the model. You write a message, the model replies, and each message after that builds on everything above it. The model works from what is in the current chat, so a new chat starts fresh.</p>
-<p>Start a new chat when you change topics. <a href="{{pre}}core/project-workflow.html">Running larger projects</a> covers what to do when a chat grows long.</p>
-
-<section class="band">
-<h2>If you are unsure, ask the model</h2>
-<p>The tool can teach you how to use it. When you are unsure how to do something, including how to work the tool itself, describe what you are trying to accomplish and ask the model how to go about it. Try what it suggests and look at the result. When something fails or confuses you, paste in what happened and ask again.</p>
-<p>A simple request often comes back good enough on the first try. In Outlook, for example, you can ask Copilot whether any emails from last week still need a reply. A complex task is a collaboration, often with many rounds of feedback and revision before the output is accurate and good enough to use. <a href="{{pre}}core/iteration.html">Iterate and verify</a> covers that process.</p>
-<p>You can explore before you bring real work. <a href="{{pre}}core/ways-to-use.html">Ways to use an LLM</a> has ideas to try.</p>
-</section>
+<p>An exact age, an unusual history, and specific results can point to one person without a name. When the details come from a real patient, use a tool you sign in to with your @kumc.edu account, or rewrite the question as a textbook would pose it and leave the encounter out.</p>
+<div class="draft"><p><span class="draft-label">Author's reading</span>The table and the test above are one person's reading of the guidance. The health system policy allows general AI tools "provided that no sensitive, confidential or restricted data is entered." It does not address de-identified cases directly, and the reading here is deliberately conservative, since Microsoft Copilot is available for real cases. Where this page differs from official KU Medical Center or health system guidance, the official guidance governs. The Data Classification policy and the Compliance team have the final word.</p></div>
 
 <h2>You own what you use and share</h2>
+<p>The model can do a large share of the drafting, organizing, and building. The decisions about what is correct and what goes out under your name stay with you.</p>
 <ul>
   <li><strong>Verify before you use.</strong> Check any fact, number, source, or conclusion you plan to rely on against where it came from. Leave out what you are unable to verify.</li>
-  <li><strong>Hold what you share to your own standard.</strong> Anything that goes out under your name meets the same standard as work you wrote or built by hand, and you can explain every part of it.</li>
+  <li><strong>Hold what you share to your own standard.</strong> Hold anything that goes out under your name to the standard of work you wrote or built by hand, and be able to explain every part of it.</li>
   <li><strong>High-stakes decisions stay with a person.</strong> Decisions that affect a patient's care or someone's employment, education, or discipline are made by a qualified person. AI can inform them.</li>
 </ul>

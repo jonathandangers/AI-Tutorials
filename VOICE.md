@@ -21,8 +21,13 @@ Read this before writing or editing any page in `src/`.
 - Public teaching material is the default example for personal AI accounts. Grants, unpublished research, learner evaluations, and anything from a real patient belong to KUMC tools in every example.
 
 ## Terms
-- **the model** for what you talk to; **AI tool** for a product
+- **LLM** for Claude, ChatGPT, Gemini, and Microsoft Copilot as a class; **the model** for what you talk to; **AI tool** for any product
+- **personal AI account** for an account the reader created; **KUMC tools** for anything behind the @kumc.edu sign-in
+- **Microsoft Copilot**, never "KUMC Copilot"
 - **chat**, not thread or conversation
+- **prompt** for what the reader types or says to the model, defined in Start here; "request" is fine as a plain synonym
+- **learning mode**, not practice mode
+- **the feedback loop** (Iterate and verify) and **the stage loop** (Running larger projects), never "the loop" alone
 - **project home**, **project description**, **current state**, **approved outputs**, **reference files**
 - Refer to modules by title, not number, so links survive reordering.
 

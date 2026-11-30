@@ -1,4 +1,4 @@
-<p class="eyebrow">Module 06</p>
+<p class="eyebrow">Module {{num}}</p>
 <h1>Running larger projects</h1>
 
 <div class="pocket">
@@ -11,13 +11,13 @@
   </ul>
 </div>
 
-<p>This module is for work that takes more than one sitting: a lecture series, a teaching website, a curriculum, a database. The first half explains how chats and memory behave. The second half is a six-step workflow built on that.</p>
+<p>This module is for work that takes more than one sitting: a lecture series, a teaching website, a curriculum, a database. The first half explains how chats and memory behave. The second half is a six-step workflow built on that, with one loop inside it.</p>
 
 <div class="note"><p><strong>A single chat is often enough.</strong> An email, a summary, a quick question, or a first brainstorm can start and finish in one chat. Set up a project home once the work will span several sessions, or once losing the chat would cost you something.</p></div>
 
 <h2>How chats and memory behave</h2>
-<p>The model works from what is in the current chat, as <a href="{{pre}}core/start-here.html#chat">Start here</a> describes. As the chat grows, there is more for it to process. That consumes more of your plan's usage, and in a very long chat the model can lose track of which instruction is the current one.</p>
-<p>Start a new chat when you change topics. For long-running work, start fresh when the existing chat has become unwieldy. Before you leave, export what you approved to the project home: the finished output and an updated current-state document. The next chat starts from those, so nothing depends on the old one.</p>
+<p>The model works from what is in the current chat, as <a href="{{pre}}core/start-here.html#chat">Start here</a> describes. As the chat grows, there is more for it to process. The amount a model can hold in one chat is its <strong>context window</strong>. A long chat consumes more of your plan's usage, and in a very long one the model can lose track of which instruction is the current one.</p>
+<p>For long-running work, start a fresh chat when the existing one has become unwieldy. Before you leave, export what you approved to the project home: the finished output and an updated current-state document. The next chat starts from those, so nothing depends on the old one.</p>
 
 <h3>Four layers of memory</h3>
 <figure class="dg">
@@ -52,56 +52,8 @@
 <figcaption>Each layer down lasts longer. Anything worth keeping is exported from the chat to the project home, which you control.</figcaption>
 </figure>
 <p>Platform memory and platform projects are helpful, and they live inside one vendor's product. The project home is a folder you control. It survives a long chat, gives you a clean place to restart, lets you hand the work to another model or person, and keeps trusted outputs separate from the exploratory conversation that produced them.</p>
-<p>The platform project and the project home work together. The project's instructions tell the model what the work is and where the current state lives. The home holds what you have approved. Naming the folder in the instructions gives the model no access to it, so upload the current-state document and the files a task needs at the start of each chat, or connect the tool to the folder and confirm it can read the files.</p>
-
-<h2>The loop</h2>
-<p>The example below is a teaching site on eye emergencies, built from existing lecture notes. All of it is public teaching material, so a personal AI account is appropriate.</p>
-<figure class="wf2d static" id="wf2d">
-  <div class="frame">
-    <div class="stage">
-<svg id="wf-svg" viewBox="0 0 480 446" role="img" aria-label="Animated loop for working on a large project, using a teaching site as the example. A project home holds the project description, reference files, the current state, and approved outputs. For each stage a new chat reads the current state, the stage is drafted and revised, you approve the result, it is saved to the home and checked off, and the chat is closed. The loop repeats for Outline, Pages, and Quiz.">
-<g id="home"><rect class="box-home" x="16" y="16" width="448" height="176" rx="6"/><text class="t" x="30" y="44">Project home</text><text class="t-sm" x="450" y="44" text-anchor="end">eye emergencies teaching site</text></g>
-<g class="card" id="brief"><rect class="bg" x="26" y="56" width="264" height="42" rx="5"/><text class="h" x="38" y="74">Project description</text><text class="s" x="38" y="89">goals, audience, requirements</text></g>
-<g class="card quiet" id="refs"><rect class="back" x="308" y="52" width="150" height="42" rx="5"/><rect class="back" x="305" y="54" width="150" height="42" rx="5"/><rect class="bg" x="302" y="56" width="150" height="42" rx="5"/><text class="h" x="314" y="74">Reference files</text><text class="s" x="314" y="89">lecture notes, guidelines</text></g>
-<g class="card" id="state"><rect class="bg" x="26" y="106" width="132" height="74" rx="5"/><text class="h" x="37" y="124">Current state</text><rect class="ck" x="37" y="131" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck0" x="37" y="131" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="140">Outline</text><rect class="ck" x="37" y="146" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck1" x="37" y="146" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="155">Pages</text><rect class="ck" x="37" y="161" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck2" x="37" y="161" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="170">Quiz</text></g>
-<g class="card" id="o0"><rect class="bg" x="170" y="106" width="88" height="74" rx="5"/><text class="h" x="214" y="141" text-anchor="middle">Outline</text><text class="ok" x="214" y="159">approved</text></g>
-<g class="card" id="o1"><rect class="bg" x="268" y="106" width="88" height="74" rx="5"/><text class="h" x="312" y="141" text-anchor="middle">Pages</text><text class="ok" x="312" y="159">approved</text></g>
-<g class="card" id="o2"><rect class="bg" x="366" y="106" width="88" height="74" rx="5"/><text class="h" x="410" y="141" text-anchor="middle">Quiz</text><text class="ok" x="410" y="159">approved</text></g>
-<line id="rd" class="ln" pathLength="1" x1="170" y1="192" x2="170" y2="302"/><path id="rdh" class="ah" d="M165 300L175 300L170 309z"/>
-<line id="xa" class="ln-warm" pathLength="1" x1="310" y1="310" x2="310" y2="274"/>
-<line id="xb" class="ln-warm" pathLength="1" x1="310" y1="250" x2="310" y2="201"/><path id="xbh" class="ah-warm" d="M305 202L315 202L310 193z"/>
-<g id="gate"><circle class="gate" cx="310" cy="262" r="12"/><path id="gcheck" class="gcheck" pathLength="1" d="M304 262.5L308.5 267L316.5 257.5"/></g>
-<text id="l1" class="beat" x="158" y="254" text-anchor="end"><tspan class="n">A </tspan>Read the state</text>
-<text id="l3" class="beat" x="330" y="267"><tspan class="n">C </tspan>You approve</text>
-<text id="l4" class="beat" x="322" y="228"><tspan class="n">D </tspan>Save to home</text>
-<text id="l2" class="beat" x="120" y="354" text-anchor="end"><tspan class="n">B </tspan>Work one</text><text id="l2b" class="beat" x="120" y="370" text-anchor="end">stage</text>
-<text id="l5" class="beat" x="362" y="354"><tspan class="n">E </tspan>Close the</text><text id="l5b" class="beat" x="362" y="370">chat</text>
-<g id="chat"><rect class="box-thread" id="chr" x="130" y="310" width="220" height="100" rx="6"/><text class="t" id="ct0" x="146" y="336">New chat: Outline</text><text class="t" id="ct1" x="146" y="336">New chat: Pages</text><text class="t" id="ct2" x="146" y="336">New chat: Quiz</text><rect class="draft" id="dr0" x="146" y="348" width="168" height="6" rx="3"/><rect class="draft" id="dr1" x="146" y="361" width="188" height="6" rx="3"/><rect class="draft" id="dr2" x="146" y="374" width="120" height="6" rx="3"/><text class="t-sm" x="146" y="400">draft, critique, revise</text></g>
-<text id="foot" class="t-lab" x="240" y="434" text-anchor="middle">one stage per chat, repeat until the plan is done</text>
-<circle id="tok2" class="tok2" cx="378" cy="98" r="4.5" opacity="0"/><circle id="tok" class="tok" cx="92" cy="143" r="6" opacity="0"/><rect id="doc" class="doc" x="0" y="0" width="15" height="19" rx="2" opacity="0"/>
-</svg>
-    </div>
-    <div class="bar">
-      <button type="button" class="play" id="wf-play">Watch the loop</button>
-      <button type="button" class="next" id="wf-next">Next beat</button>
-      <ol class="beats" aria-label="Jump to a beat of the loop">
-        <li><button type="button" data-step="0" aria-label="Beat A, read the current state">A</button></li>
-        <li><button type="button" data-step="1" aria-label="Beat B, work one stage">B</button></li>
-        <li><button type="button" data-step="2" aria-label="Beat C, you approve">C</button></li>
-        <li><button type="button" data-step="3" aria-label="Beat D, save to the home">D</button></li>
-        <li><button type="button" data-step="4" aria-label="Beat E, close the chat">E</button></li>
-      </ol>
-    </div>
-    <p class="now" id="wf-now" aria-live="polite"></p>
-  </div>
-  <ul class="legend">
-    <li><span class="sw thread"></span>Chat, temporary</li>
-    <li><span class="sw durable"></span>Project home, durable</li>
-    <li><span class="sw read"></span>Reads state</li>
-    <li><span class="sw save"></span>Saves to home</li>
-  </ul>
-  <figcaption>One loop, repeated for each stage. The work happens in the chat, and the home keeps what you approved. Press <strong>Watch the loop</strong> to see it run.</figcaption>
-</figure>
+<p>The platform project and the project home work together. The project's instructions tell the model what the work is and where the current state lives. The home holds what you have approved.</p>
+<div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> Copilot Chat, the version most people have, keeps a project in a single chat with the files you upload to it. That suits smaller pieces of sensitive work, and the context window limits how large a project can grow. A premium Microsoft 365 Copilot license removes much of that limit by working with your OneDrive files directly. To request it, contact IT. For a large project that uses only public information, a paid personal AI account may serve you better. It adds connectors to other apps, access to files on your desktop, and a larger context window.</p></div>
 
 <h2>What a project home contains</h2>
 <p>Set this up once. Every later step reads from it or writes to it.</p>
@@ -117,7 +69,83 @@
 </table>
 </div>
 
-<h2>The six steps</h2>
+<h2>The workflow at a glance</h2>
+<p>Steps 1 to 3 happen once. Steps 4 and 5 form the stage loop, repeated for each stage. Step 6 happens once at the end.</p>
+<div class="glance6" role="group" aria-label="The six steps, grouped by when they happen">
+  <section class="g once">
+    <h3>Set up once</h3>
+    <ol>
+      <li value="1"><strong>Create the project home</strong><span>An empty home and a platform project that points to it</span></li>
+      <li value="2"><strong>Describe the project</strong><span>Saves the project description</span></li>
+      <li value="3"><strong>Build a plan</strong><span>Saves the plan in the current state</span></li>
+    </ol>
+  </section>
+  <section class="g repeat">
+    <h3>Repeat for each stage</h3>
+    <ol>
+      <li value="4"><strong>Work one stage in a new chat</strong><span>Saves the approved output and updates the current state</span></li>
+      <li value="5"><strong>Continue from the home</strong><span>The next stage starts in a fresh chat</span></li>
+    </ol>
+    <p class="again">Back to step 4 until every stage has an approved output.</p>
+  </section>
+  <section class="g end">
+    <h3>Finish</h3>
+    <ol>
+      <li value="6"><strong>Review the whole product</strong><span>Read it end to end and check that the pieces fit</span></li>
+    </ol>
+  </section>
+</div>
+
+<h2 id="stage-loop">The stage loop</h2>
+<p>Steps 4 and 5 repeat once for each stage of the plan. The figure shows them in motion for a teaching site on eye emergencies, built from existing lecture notes. All of it is public teaching material, so a personal AI account is appropriate.</p>
+<figure class="wf2d static" id="wf2d">
+  <div class="frame">
+    <div class="stage">
+<svg id="wf-svg" viewBox="0 0 480 446" role="img" aria-label="Animated loop for working on a large project, using a teaching site as the example. A project home holds the project description, reference files, the current state, and approved outputs. For each stage a new chat reads the current state, the stage is drafted and revised, you approve the result, it is saved to the home and checked off, and the chat is closed. The loop repeats for Outline, Pages, and Quiz.">
+<g id="home"><rect class="box-home" x="16" y="16" width="448" height="176" rx="6"/><text class="t" x="30" y="44">Project home</text><text class="t-sm" x="450" y="44" text-anchor="end">eye emergencies teaching site</text></g>
+<g class="card" id="brief"><rect class="bg" x="26" y="56" width="264" height="42" rx="5"/><text class="h" x="38" y="74">Project description</text><text class="s" x="38" y="89">goals, audience, requirements</text></g>
+<g class="card quiet" id="refs"><rect class="back" x="308" y="52" width="150" height="42" rx="5"/><rect class="back" x="305" y="54" width="150" height="42" rx="5"/><rect class="bg" x="302" y="56" width="150" height="42" rx="5"/><text class="h" x="314" y="74">Reference files</text><text class="s" x="314" y="89">lecture notes, guidelines</text></g>
+<g class="card" id="state"><rect class="bg" x="26" y="106" width="132" height="74" rx="5"/><text class="h" x="37" y="124">Current state</text><rect class="ck" x="37" y="131" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck0" x="37" y="131" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="140">Outline</text><rect class="ck" x="37" y="146" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck1" x="37" y="146" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="155">Pages</text><rect class="ck" x="37" y="161" width="9.5" height="9.5" rx="1.5"/><rect class="ck-on" id="ck2" x="37" y="161" width="9.5" height="9.5" rx="1.5"/><text class="r" x="53" y="170">Quiz</text></g>
+<g class="card" id="o0"><rect class="bg" x="170" y="106" width="88" height="74" rx="5"/><text class="h" x="214" y="141" text-anchor="middle">Outline</text><text class="ok" x="214" y="159">approved</text></g>
+<g class="card" id="o1"><rect class="bg" x="268" y="106" width="88" height="74" rx="5"/><text class="h" x="312" y="141" text-anchor="middle">Pages</text><text class="ok" x="312" y="159">approved</text></g>
+<g class="card" id="o2"><rect class="bg" x="366" y="106" width="88" height="74" rx="5"/><text class="h" x="410" y="141" text-anchor="middle">Quiz</text><text class="ok" x="410" y="159">approved</text></g>
+<line id="rd" class="ln" pathLength="1" x1="170" y1="192" x2="170" y2="302"/><path id="rdh" class="ah" d="M165 300L175 300L170 309z"/>
+<line id="xa" class="ln-warm" pathLength="1" x1="310" y1="310" x2="310" y2="274"/>
+<line id="xb" class="ln-warm" pathLength="1" x1="310" y1="250" x2="310" y2="201"/><path id="xbh" class="ah-warm" d="M305 202L315 202L310 193z"/>
+<g id="gate"><circle class="gate" cx="310" cy="262" r="12"/><path id="gcheck" class="gcheck" pathLength="1" d="M304 262.5L308.5 267L316.5 257.5"/></g>
+<text id="l1" class="beat" x="158" y="254" text-anchor="end">Read the state</text>
+<text id="l3" class="beat" x="330" y="267">You approve</text>
+<text id="l4" class="beat" x="322" y="228">Save to home</text>
+<text id="l2" class="beat" x="120" y="354" text-anchor="end">Work one</text><text id="l2b" class="beat" x="120" y="370" text-anchor="end">stage</text>
+<text id="l5" class="beat" x="362" y="354">Close the</text><text id="l5b" class="beat" x="362" y="370">chat</text>
+<g id="chat"><rect class="box-thread" id="chr" x="130" y="310" width="220" height="100" rx="6"/><text class="t" id="ct0" x="146" y="336">New chat: Outline</text><text class="t" id="ct1" x="146" y="336">New chat: Pages</text><text class="t" id="ct2" x="146" y="336">New chat: Quiz</text><rect class="draft" id="dr0" x="146" y="348" width="168" height="6" rx="3"/><rect class="draft" id="dr1" x="146" y="361" width="188" height="6" rx="3"/><rect class="draft" id="dr2" x="146" y="374" width="120" height="6" rx="3"/><text class="t-sm" x="146" y="400">draft, critique, revise</text></g>
+<text id="foot" class="t-lab" x="240" y="434" text-anchor="middle">one stage per chat, repeat until the plan is done</text>
+<circle id="tok2" class="tok2" cx="378" cy="98" r="4.5" opacity="0"/><circle id="tok" class="tok" cx="92" cy="143" r="6" opacity="0"/><rect id="doc" class="doc" x="0" y="0" width="15" height="19" rx="2" opacity="0"/>
+</svg>
+    </div>
+    <div class="bar">
+      <button type="button" class="play" id="wf-play">Watch the loop</button>
+      <button type="button" class="next" id="wf-next">Next beat</button>
+      <ol class="beats" aria-label="Jump to a part of the loop">
+        <li><button type="button" data-step="0" aria-label="Read the current state">Read</button></li>
+        <li><button type="button" data-step="1" aria-label="Work one stage">Work</button></li>
+        <li><button type="button" data-step="2" aria-label="You approve">Approve</button></li>
+        <li><button type="button" data-step="3" aria-label="Save to the home">Save</button></li>
+        <li><button type="button" data-step="4" aria-label="Close the chat">Close</button></li>
+      </ol>
+    </div>
+    <p class="now" id="wf-now" aria-live="polite"></p>
+  </div>
+  <ul class="legend">
+    <li><span class="sw thread"></span>Chat, temporary</li>
+    <li><span class="sw durable"></span>Project home, durable</li>
+    <li><span class="sw read"></span>Reads state</li>
+    <li><span class="sw save"></span>Saves to home</li>
+  </ul>
+  <figcaption>The stage loop, repeated for each stage. The work happens in the chat, and the home keeps what you approved. Press <strong>Watch the loop</strong> to see it run.</figcaption>
+</figure>
+
+<h2>The six steps in detail</h2>
 <ol class="steps">
   <li>
     <h3>Create the project home.</h3>
@@ -160,41 +188,13 @@
   </li>
 </ol>
 
-<h2>The whole workflow at a glance</h2>
-<p>Steps 1 to 3 happen once. Steps 4 and 5 are the loop shown above, repeated for each stage. Step 6 happens once at the end.</p>
-<div class="glance6" role="group" aria-label="The six steps, grouped by when they happen">
-  <section class="g once">
-    <h3>Set up once</h3>
-    <ol>
-      <li value="1"><strong>Create the project home</strong><span>An empty home and a platform project that points to it</span></li>
-      <li value="2"><strong>Describe the project</strong><span>Saves the project description</span></li>
-      <li value="3"><strong>Build a plan</strong><span>Saves the plan in the current state</span></li>
-    </ol>
-  </section>
-  <section class="g repeat">
-    <h3>Repeat for each stage</h3>
-    <ol>
-      <li value="4"><strong>Work one stage in a new chat</strong><span>Saves the approved output and updates the current state</span></li>
-      <li value="5"><strong>Continue from the home</strong><span>The next stage starts in a fresh chat</span></li>
-    </ol>
-    <p class="again">Back to step 4 until every stage has an approved output.</p>
-  </section>
-  <section class="g end">
-    <h3>Finish</h3>
-    <ol>
-      <li value="6"><strong>Review the whole product</strong><span>Read it end to end and check that the pieces fit</span></li>
-    </ol>
-  </section>
-</div>
-
 <h2>When something changes</h2>
-<p>Projects get revised after they are done: a reviewer's comments, a new deadline, a better idea. A revision is one more pass through the same loop.</p>
+<p>Projects get revised after they are done: a reviewer's comments, a new deadline, a better idea. A revision is one more pass through the stage loop.</p>
 <p><strong>Revise one piece.</strong> Open a new chat. Give it the project description, the current state, and the approved output you are changing. When the new version is solid, replace the old one in Approved outputs, then note what changed and why in the current state.</p>
 <p><strong>If the goal changes, start with the project description.</strong> Update it before any other work, then check the plan against it. Every new chat reads the description first, so a stale one points each of them in the wrong direction.</p>
 <p><strong>Keep one approved version.</strong> Replace the old output, so there is never a "final" and a "final v2" side by side. If you want the history, move the old version to an archive folder.</p>
 <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>The project description changed: [what changed]. Using the current state, list which approved outputs are affected and which stages need to be redone, in order.</pre></div></div>
 <p class="small"><strong>Done when:</strong> the project description, the current state, and the approved outputs agree with each other.</p>
-
 
 <h2>See it in practice</h2>
 <ul class="cards">
