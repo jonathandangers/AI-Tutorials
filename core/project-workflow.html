@@ -36,7 +36,7 @@
     <li>New topic, new chat. When a chat grows long, save what you trust and start fresh.</li>
     <li>Keep a project home outside the chat: a folder with the description, the current state, approved outputs, and reference files.</li>
     <li>Work one stage per chat. Approve it, export it, then move on.</li>
-    <li>Instructions you keep retyping belong in project instructions or a skill.</li>
+    <li>Instructions you keep retyping belong in project instructions or a skill, a saved set of instructions you can reuse.</li>
   </ul>
 </div>
 
@@ -60,12 +60,12 @@
   <text class="t-lab" x="52" y="147" text-anchor="middle" transform="rotate(-90 52 147)">more durable</text>
   <rect class="box-thread" x="110" y="20" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="44">Current chat</text>
-  <text class="t-lab" x="632" y="44" text-anchor="end">lasts one conversation</text>
+  <text class="t-lab" x="632" y="44" text-anchor="end">lasts one chat</text>
   <text class="t-sm" x="130" y="63">The task in front of you. It can become long and messy.</text>
   <rect class="box-soft" x="110" y="86" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="110">Platform memory</text>
   <text class="t-lab" x="632" y="110" text-anchor="end">lasts across chats</text>
-  <text class="t-sm" x="130" y="129">Preferences and continuity. Useful, and incomplete as a project record.</text>
+  <text class="t-sm" x="130" y="129">Preferences and continuity. Useful, but incomplete as a project record.</text>
   <rect class="box-ice" x="110" y="152" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="176">Platform project</text>
   <text class="t-lab" x="632" y="176" text-anchor="end">lasts inside one platform</text>
@@ -80,9 +80,9 @@
 </div>
 <figcaption>Each layer down lasts longer. Anything worth keeping is exported from the chat to the project home, which you control.</figcaption>
 </figure>
-<p>Platform memory and platform projects are helpful, and they live inside one vendor's product. The project home is a folder you control. It survives a long chat, gives you a clean place to restart, lets you hand the work to another model or person, and keeps trusted outputs separate from the exploratory conversation that produced them.</p>
+<p>Platform memory and platform projects are helpful, but they live inside one vendor's product. A platform project is a named space inside the tool that holds standing instructions and files and applies them to every new chat started there. Claude and ChatGPT both call it a project. The project home is a folder you control. It survives a long chat, gives you a clean place to restart, lets you hand the work to another model or person, and keeps trusted outputs separate from the exploratory chat that produced them.</p>
 <p>The platform project and the project home work together. The project's instructions tell the model what the work is and where the current state lives. The home holds what you have approved.</p>
-<div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> Copilot Chat, the version most people have, keeps a project in a single chat with the files you upload to it. That suits smaller pieces of sensitive work, and the context window limits how large a project can grow. A premium Microsoft 365 Copilot license removes much of that limit by working with your OneDrive files directly. To request it, contact IT. For a large project that uses only public information, a paid personal AI account may serve you better. It adds connectors to other apps, access to files on your desktop, and a larger context window.</p></div>
+<div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> Copilot Chat, the version most people have, keeps a project in a single chat with the files you upload to it. That suits smaller pieces of sensitive work, but the context window limits how large a project can grow. A premium Microsoft 365 Copilot license removes much of that limit by working with your OneDrive files directly. To request it, contact IT. For a large project that uses only public information, a paid personal AI account may work better. It adds connectors to other apps, access to files on your desktop, and a larger context window.</p></div>
 
 <h2>What a project home contains</h2>
 <p>Set this up once. Every later step reads from it or writes to it.</p>
@@ -154,7 +154,7 @@
     </div>
     <div class="bar">
       <button type="button" class="play" id="wf-play">Watch the loop</button>
-      <button type="button" class="next" id="wf-next">Next beat</button>
+      <button type="button" class="next" id="wf-next">Next part</button>
       <ol class="beats" aria-label="Jump to a part of the loop">
         <li><button type="button" data-step="0" aria-label="Read the current state">Read</button></li>
         <li><button type="button" data-step="1" aria-label="Work one stage">Work</button></li>
@@ -180,6 +180,7 @@
     <h3>Create the project home.</h3>
     <p>Choose the desktop or cloud location where the durable project memory and approved outputs will live. Create the four items above, even if they are empty.</p>
     <p>Then create a platform project (a Claude or ChatGPT project) for the same work. Its instructions say what the project is and where the current state lives. The model still needs the files themselves: upload them to each chat, or connect the tool to the folder and confirm it can read them.</p>
+    <p>Standard Copilot Chat has no platform project. If that is your tool, skip this part and start each chat by uploading the project description, the current state, and the files the stage needs.</p>
     <p class="small"><strong>Done when:</strong> both exist and the project instructions point to the home.</p>
   </li>
   <li>
@@ -192,21 +193,21 @@
   <li>
     <h3>Build and refine a plan.</h3>
     <p>Break the project into stages yourself, or at least choose them. You know the work and where it is likely to go wrong. The model can then organize your stages and check them for gaps. Each stage needs an output and a test for when it is finished.</p>
-    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here are the stages I have in mind: [your list]. Using the project description, organize them. For each: the output it produces, what it depends on, and how I will know it is done. Tell me if a stage is missing or is really two, and flag the one most likely to go wrong.</pre></div></div>
-    <p>If you cannot see the stages yet, ask the model to propose 3–6 and choose from those. Adjust until the plan fits: too many stages, wrong order, a stage that is really two. Save the plan in the current-state document.</p>
-    <p class="small"><strong>Done when:</strong> the plan accurately reflects what you are trying to do and the order you would actually do it.</p>
+    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here are the stages I have in mind: [your list]. Using the project description, organize them. For each: the output it produces, what it depends on, and how I will know it is done. Tell me if a stage is missing or should be split in two, and flag the one most likely to go wrong.</pre></div></div>
+    <p>If you cannot see the stages yet, ask the model to propose 3–6 and choose from those. Adjust until the plan fits: too many stages, wrong order, a stage that should be two. Save the plan in the current-state document.</p>
+    <p class="small"><strong>Done when:</strong> the plan accurately reflects what you are trying to do and the order you would do it.</p>
   </li>
   <li>
     <h3>Work one stage at a time.</h3>
     <p>Open a new chat for the stage inside the platform project. Give it the project description, the current state, and any approved outputs or reference files that stage depends on. Iterate, critique, and verify, as described in <a href="../core/iteration.html">Iterate and verify</a>.</p>
-    <p>When the stage is solid, export it: save the output to Approved outputs and update the current-state document with what was done, what was decided, and what comes next.</p>
+    <p>When the stage is solid, export it: save the output with the approved outputs and update the current-state document with what was done, what was decided, and what comes next.</p>
     <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Update the current-state document: mark this stage done, list the decisions we made and why, and state the next stage and what it needs from this one.</pre></div></div>
-    <p class="small"><strong>Done when:</strong> you would stand behind the output, and the current-state document is accurate without the chat.</p>
+    <p class="small"><strong>Done when:</strong> you would stand behind the output, and the current-state document is accurate and makes sense without the chat.</p>
   </li>
   <li>
     <h3>Continue from the trusted state.</h3>
-    <p>Move to the next stage in a fresh chat. The project instructions and the home carry the state, so the new chat starts already oriented and the old conversation can be left behind.</p>
-    <p>If you notice yourself typing the same instructions at the start of each chat, move them into the project instructions or turn them into a <a href="../core/going-deeper.html">skill</a>.</p>
+    <p>Move to the next stage in a fresh chat. The project instructions and the home carry the state, so the new chat starts already oriented and the old chat can be left behind.</p>
+    <p>If you notice yourself typing the same instructions at the start of each chat, move them into the project instructions or turn them into a <a href="../core/going-deeper.html">skill</a>, a saved set of instructions you can reuse.</p>
     <p class="small"><strong>Done when:</strong> every planned stage has an approved output.</p>
   </li>
   <li>
@@ -219,7 +220,7 @@
 
 <h2>When something changes</h2>
 <p>Projects get revised after they are done: a reviewer's comments, a new deadline, a better idea. A revision is one more pass through the stage loop.</p>
-<p><strong>Revise one piece.</strong> Open a new chat. Give it the project description, the current state, and the approved output you are changing. When the new version is solid, replace the old one in Approved outputs, then note what changed and why in the current state.</p>
+<p><strong>Revise one piece.</strong> Open a new chat. Give it the project description, the current state, and the approved output you are changing. When the new version is solid, replace the old one in the approved outputs, then note what changed and why in the current state.</p>
 <p><strong>If the goal changes, start with the project description.</strong> Update it before any other work, then check the plan against it. Every new chat reads the description first, so a stale one points each of them in the wrong direction.</p>
 <p><strong>Keep one approved version.</strong> Replace the old output, so there is never a "final" and a "final v2" side by side. If you want the history, move the old version to an archive folder.</p>
 <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>The project description changed: [what changed]. Using the current state, list which approved outputs are affected and which stages need to be redone, in order.</pre></div></div>

@@ -9,6 +9,7 @@ Read this before writing or editing any page in `src/`.
 
 ## Sentences
 - State the positive. Lead with what to do. Avoid "not X, but Y", "X is not Y", and "you do not need".
+- Ordinary contrast is fine. Use "but", "yet", "while", or "though" where two facts pull against each other. Joining them with "and" reads as stilted.
 - No aphorisms and no slogan headings. Headings are labels ("Model choice"), and each page's H1 is its plain title.
 - Vary the shape. Lists should have as many items as the content needs, so avoid defaulting to three. Pocket cards run two to four bullets.
 - Leave out emphasis words such as "actually", "really", and "just".

@@ -31,7 +31,7 @@
 <p class="lede">What a long-running project looks like when everything about it lives in one place: a OneDrive folder holds the record, a Copilot workspace holds your instructions, and each task gets its own short chat.</p>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg></div></div></header>
 <article class="page">
-<div class="note"><p><strong>This example shows what is possible.</strong> It assumes a premium Microsoft 365 Copilot license, which can work with your OneDrive files directly. Copilot Chat can do the same work, one chat at a time, with files you upload into the conversation.</p></div>
+<div class="note"><p><strong>This example shows what is possible.</strong> It assumes a premium Microsoft 365 Copilot license, which can work with your OneDrive files directly. Copilot Chat can do the same work, one chat at a time, with files you upload into the chat.</p></div>
 <div class="draft"><p><span class="draft-label">Illustrative</span>Groups and details below are fictional.</p></div>
 
 <h2>How the pieces fit</h2>
@@ -93,8 +93,8 @@
 <div class="case">
   <dl>
     <dt>Goal</dt><dd>Keep 8–14 research groups' status, blockers, and next steps current, and walk into every meeting prepared, without re-reading old emails.</dd>
-    <dt>Project home</dt><dd>A OneDrive folder: a tracker workbook with one row per group, a folder per group for transcripts and notes, and a folder of approved outputs.</dd>
-    <dt>AI workspace</dt><dd>Microsoft Copilot, signed in with @kumc.edu. Standing instructions describe the project and point to the folder; skills hold the prompts you repeat.</dd>
+    <dt>Project home</dt><dd>A OneDrive folder: a tracker workbook with one row per group, which serves as the current state, a folder per group for transcripts and notes, and a folder of approved outputs.</dd>
+    <dt>AI workspace</dt><dd>Microsoft Copilot, signed in with @kumc.edu. This workspace plays the part of the platform project in <a href="../core/project-workflow.html">Running larger projects</a>. Standing instructions describe the project and point to the folder; skills hold the prompts you repeat.</dd>
     <dt>Chats</dt><dd>One per task: prep a meeting, update after one, think through a stalled group, draft an email. Each ends when its output is approved and saved.</dd>
     <dt>Data rules</dt><dd>Research group materials are internal, so they stay in KUMC tools. <a href="../core/start-here.html#data">See Start here</a>.</dd>
     <dt>Checked</dt><dd>Brief compared against the tracker row and the transcripts; any contradiction resolved before the meeting.</dd>
@@ -136,7 +136,7 @@
       <ul>
         <li><strong>The record lives outside the chat.</strong> Any new chat, or any person, can pick up the project from the folder.</li>
         <li><strong>Repeated prompts become skills.</strong> The prep brief asks the same things every time, so nobody rebuilds it.</li>
-        <li><strong>Chats stay short.</strong> One task each, so the model works from the files rather than from a long, noisy conversation.</li>
+        <li><strong>Chats stay short.</strong> One task each, so the model works from the files rather than from a long, noisy chat.</li>
         <li><strong>You approve before anything is saved.</strong> The tracker only changes after you check the proposed update.</li>
       </ul>
     </div>
