@@ -531,6 +531,12 @@ footer.site { margin-top: 3rem; font-size: var(--step--1); color: var(--muted); 
 .wf2d li + li { margin-top: 0; }
 .wf2d .now { font-family: var(--font-body); }
 
+/* ---------- screenshots ---------- */
+.shots { margin: 1.75rem 0 0; }
+.shots .pair { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; }
+.shots figcaption { font-size: var(--step--1); color: var(--muted); margin-top: 0.6rem; }
+
 /* ---------- footer disclaimer ---------- */
 footer.site .disclaimer { display: block; margin-top: 0.4rem; max-width: 46rem; }
 

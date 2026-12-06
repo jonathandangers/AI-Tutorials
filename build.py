@@ -16,6 +16,9 @@ band. Without a marker, the band ends after the first <h1> (and a
 <p class="lede"> directly after it, if there is one).
 
 To add a page: create src/<path>.html and add one line to PAGES below.
+Each page's one-line description (search results and link previews) is read
+from its card on the home page, so the two always match. When a page's content
+changes, set its month in UPDATED.
 To retire a page: remove it from PAGES and add its old path to REDIRECTS,
 so existing links (including the Resident AI Elective site) keep working.
 
@@ -23,6 +26,7 @@ The Resident AI Elective repo imports this file and assets/site.css at
 build time. Keep ICONS, icon(), and the shared CSS classes intact.
 """
 import hashlib
+import html as htmllib
 import re
 from pathlib import Path
 
@@ -30,11 +34,15 @@ ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 
 SITE_NAME = "Practical AI Workflows"
+# Public address of the site. Link previews need a full address for the page and its image.
+SITE_URL = "https://jonathandangers.github.io/AI-Tutorials"
 ELECTIVE_URL = "https://ai-elective.jonathan-dangers.workers.dev"
 # Cloudflare Web Analytics: paste the site token from Cloudflare (Analytics & Logs > Web Analytics).
 # Empty means no analytics script is added.
 CF_ANALYTICS_TOKEN = ""
 AUTHOR = "Jonathan Dangers, MD"
+# A form address or a mailto: link. Adds "Send feedback" to every footer. Empty means no link.
+FEEDBACK_URL = ""
 
 # (path, page title, nav label, group, tag, icon)
 # group None = home. tag: "" | "hidden" (built, but left out of the nav and pager)
@@ -56,7 +64,6 @@ PAGES = [
     ("topics/teaching.html", "Teaching", "Teaching", "topics", "hidden", "book"),
     ("topics/learning.html", "Your own learning", "Your own learning", "topics", "hidden", "route"),
     ("topics/research.html", "Research", "Research", "topics", "hidden", "flask"),
-    ("topics/operations.html", "Operations", "Operations", "topics", "hidden", "table"),
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
     ("examples/research-workshop.html", "Research groups project home", "Research groups", "examples", "", "folder"),
@@ -69,9 +76,34 @@ PAGES = [
 REDIRECTS = {
     "core/project-memory.html": "core/project-workflow.html",
     "topics/when-not-to-use.html": "core/quality.html",
+    "topics/operations.html": "core/project-workflow.html",
     "examples/exercise-tracker.html": "examples/consensus-search.html",
     "examples/newsletter-digest.html": "examples/journal-digest.html",
 }
+
+# Month each page's content last changed, shown in its footer. Set it when you revise a page.
+UPDATED = {
+    "core/start-here.html": "2026-11",
+    "core/ways-to-use.html": "2026-11",
+    "core/context.html": "2026-11",
+    "core/iteration.html": "2026-11",
+    "core/quality.html": "2026-12",
+    "core/project-workflow.html": "2026-11",
+    "core/models.html": "2026-11",
+    "core/connectors.html": "2026-11",
+    "core/going-deeper.html": "2026-11",
+    "topics/clinical.html": "2026-11",
+    "topics/teaching.html": "2026-12",
+    "topics/learning.html": "2026-11",
+    "topics/research.html": "2026-11",
+    "examples/meeting-summary.html": "2026-11",
+    "examples/research-workshop.html": "2026-11",
+    "examples/consensus-search.html": "2026-11",
+    "examples/pubmed-scout.html": "2026-11",
+    "examples/journal-digest.html": "2026-11",
+}
+MONTHS = ("January February March April May June July August September "
+          "October November December").split()
 
 GROUPS = [
     ("core", "Core modules", True),
@@ -187,6 +219,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
+{meta}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
@@ -208,7 +241,7 @@ TEMPLATE = """<!doctype html>
 <article class="page">
 {body}
 {pager}
-<footer class="site">{site} &middot; Created by {author} &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
+<footer class="site">{site} &middot; Created by {author} &middot; Draft v1.8, work in progress{footer_extra}<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
 </main>
 </div>
@@ -262,6 +295,57 @@ def analytics_tag() -> str:
             f"data-cf-beacon='{{\"token\": \"{CF_ANALYTICS_TOKEN}\"}}'></script>\n")
 
 
+def plain(fragment: str) -> str:
+    """Text of an HTML fragment, safe to place inside an attribute."""
+    text = htmllib.unescape(re.sub(r"<[^>]+>", "", fragment))
+    return htmllib.escape(" ".join(text.split()), quote=True)
+
+
+def descriptions() -> dict:
+    """One line per page, read from the home page: its own tagline, and each
+    page's card. A page without a card falls back to its lede, then the tagline."""
+    home = (SRC / "index.html").read_text(encoding="utf-8")
+    tagline = re.search(r'<p class="home-line">(.*?)</p>', home, flags=re.S)
+    out = {"index.html": plain(tagline.group(1)) if tagline else SITE_NAME}
+    for m in re.finditer(r'<a href="([\w./-]+)">.*?<span class="desc">(.*?)</span>', home):
+        out.setdefault(m.group(1), plain(m.group(2)))
+    # A "Coming soon" card has no link, so it is matched to its page by title.
+    by_title = {plain(t): plain(d) for t, d in
+                re.findall(r'<span class="title">(.*?)</span><span class="desc">(.*?)</span>', home)}
+    for path, title, *_ in PAGES:
+        if path not in out:
+            lede = re.search(r'<p class="lede">(.*?)</p>', (SRC / path).read_text(encoding="utf-8"), flags=re.S)
+            out[path] = by_title.get(plain(title)) or (plain(lede.group(1)) if lede else out["index.html"])
+    return out
+
+
+def meta_tags(path: str, title: str, desc: str) -> str:
+    """Description for search results, and Open Graph tags for the preview
+    that Teams, Outlook, and messaging apps show when a link is pasted."""
+    url = SITE_URL + "/" + ("" if path == "index.html" else path)
+    return "\n".join([
+        f'<meta name="description" content="{desc}">',
+        f'<link rel="canonical" href="{url}">',
+        '<meta property="og:type" content="website">',
+        f'<meta property="og:site_name" content="{SITE_NAME}">',
+        f'<meta property="og:title" content="{htmllib.escape(title, quote=True)}">',
+        f'<meta property="og:description" content="{desc}">',
+        f'<meta property="og:url" content="{url}">',
+        f'<meta property="og:image" content="{SITE_URL}/assets/home.jpg">',
+        '<meta name="twitter:card" content="summary_large_image">',
+    ])
+
+
+def footer_extra(path: str) -> str:
+    out = ""
+    if path in UPDATED:
+        year, month = UPDATED[path].split("-")
+        out += f" &middot; Page updated {MONTHS[int(month) - 1]} {year}"
+    if FEEDBACK_URL:
+        out += f' &middot; <a href="{htmllib.escape(FEEDBACK_URL, quote=True)}">Send feedback</a>'
+    return out
+
+
 def render_fragment(text: str, pre: str, path: str = "") -> str:
     text = text.replace("{{pre}}", pre).replace("{{elective}}", ELECTIVE_URL)
     text = text.replace("{{num}}", module_num(path))
@@ -270,6 +354,7 @@ def render_fragment(text: str, pre: str, path: str = "") -> str:
 
 
 def build():
+    descs = descriptions()
     for path, title, _label, _group, _tag, _ic in PAGES:
         pre = prefix_for(path)
         body = render_fragment((SRC / path).read_text(encoding="utf-8"), pre, path)
@@ -286,6 +371,7 @@ def build():
         full_title = title if path == "index.html" else f"{title} · {SITE_NAME}"
         html = TEMPLATE.format(
             title=full_title, pre=pre, site=SITE_NAME, author=AUTHOR,
+            meta=meta_tags(path, title, descs[path]), footer_extra=footer_extra(path),
             nav=nav_html(path), header=header,
             body=body.strip(), pager=pager_html(path), analytics=analytics_tag(),
         )

@@ -4,10 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Teaching · Practical AI Workflows</title>
+<meta name="description" content="Slides, handouts, and quizzes, plus teaching pages and interactive sites built from your own material.">
+<link rel="canonical" href="https://jonathandangers.github.io/AI-Tutorials/topics/teaching.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Practical AI Workflows">
+<meta property="og:title" content="Teaching">
+<meta property="og:description" content="Slides, handouts, and quizzes, plus teaching pages and interactive sites built from your own material.">
+<meta property="og:url" content="https://jonathandangers.github.io/AI-Tutorials/topics/teaching.html">
+<meta property="og:image" content="https://jonathandangers.github.io/AI-Tutorials/assets/home.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=2c5ce925">
+<link rel="stylesheet" href="../assets/site.css?v=466cdf40">
 </head>
 <body class="guide">
 <div class="shell">
@@ -26,22 +35,100 @@
 </aside>
 <main>
 <header class="page-head"><div class="head-inner"><div class="head-text">
-<p class="eyebrow">Topic module &middot; <span class="badge placeholder">Coming soon</span></p>
+<p class="eyebrow">Topic module</p>
 <h1>Teaching</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 6v14"/></svg></div></div></header>
 <article class="page">
-<div class="draft">
-  <p><span class="draft-label">Outline</span>Planned sections. Each topic page follows the same shape: the data rule for this kind of work, three or four uses with one prompt each, and one worked example.</p>
+<div class="draft"><p><span class="draft-label">First draft</span>Written from the author's dictated outline, for the author to revise. Still to come: a before and after of a Word handout, a slide example, a worked example of the Eye Emergencies Hub build, and sections on learner feedback and on teaching learners to use AI.</p></div>
+
+<div class="pocket">
+  <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Presentation slides: outline and speaker notes from your own material</li>
-    <li>Presenting beyond slides: HTML teaching pages and interactive sites, with the eye emergencies hub as the worked example</li>
-    <li>Writing practice questions and checking them</li>
-    <li>Learner feedback: evaluations are confidential and belong in Microsoft Copilot</li>
-    <li>Teaching learners to use AI, and setting expectations for when they may</li>
+    <li>Begin with your own outline and teaching points. The model organizes, checks, and builds from them.</li>
+    <li>Settle the references and the content before you choose a format. Slides, a handout, and a web page can all be built from the same approved content.</li>
+    <li>Read every reference the model found for you before it reaches a learner.</li>
+    <li>Your own lecture notes and published sources may go into any tool. Anything about a learner belongs in Microsoft Copilot.</li>
   </ul>
 </div>
 
-<footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
+<h2 id="data">Data rules for teaching</h2>
+<p>Your own lecture notes, slides, published papers, and guidelines are public information, so any tool may be used. Two kinds of teaching material belong in KUMC tools.</p>
+<ul>
+  <li><strong>Anything about a learner.</strong> Evaluations and written feedback about a resident or student are confidential. Use Microsoft Copilot.</li>
+  <li><strong>A case drawn from a real patient.</strong> Details taken from a chart or an encounter are patient information, even with the name removed. Write the case as a textbook would pose it, or keep the work in a tool you sign in to with @kumc.edu. <a href="../core/start-here.html#patient">Start here</a> shows how to tell the two apart.</li>
+</ul>
+
+<h2 id="workflow">From your outline to a finished session</h2>
+<p>The stages below are the <a href="../core/project-workflow.html#stage-loop">stage loop</a> from Running larger projects, applied to a lecture or a teaching session. Each stage gets its own chat, and each approved piece is saved to the project home before the next chat begins. The format comes last, because every format is built from the same approved content.</p>
+<div class="note"><p><strong>A small job fits in one chat.</strong> A one-page handout from notes you already have can go from outline to finished file in a single chat. Use the full sequence for a new lecture, a lecture series, or a teaching site.</p></div>
+
+<ol class="steps">
+  <li>
+    <h3>Set up the project home.</h3>
+    <p>Create a folder for the session with a project description, a current state, approved outputs, and reference files, as <a href="../core/project-workflow.html">Running larger projects</a> describes. Put the notes, slides, and images you already have in the reference files.</p>
+  </li>
+  <li>
+    <h3>Start with your own thoughts.</h3>
+    <p>Type or dictate what you want to say and the order you would say it in. Include the teaching points that matter most, the cases and examples you like to use, and any phrases you want kept. Then add the audience, the time you have, and the setting. <a href="../core/context.html">Giving the model context</a> lists what else helps.</p>
+    <div class="exchange"><div class="who"><span>Outline from your own thoughts</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Below is what I want to teach in [session] for [audience], in roughly the order I would say it, with the teaching points and examples I want to include. Turn it into a one-page project description and an outline. Keep my order, and keep my wording for the teaching points. Then list what is missing or unclear.</pre></div></div>
+    <p>Correct what it got wrong. Save the project description and the outline to the project home.</p>
+  </li>
+  <li>
+    <h3>Build the reference list.</h3>
+    <p>Open a new chat and attach the outline. Give the model the sources you trust: specific guidelines, websites, textbook chapters, and papers. Where you have no source for a section, the model can search for one.</p>
+    <div class="exchange"><div class="who"><span>Reference list</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Using the attached outline, build a reference list for this session. Begin with the sources I attached or named. For any section without a source, search for a current guideline or review, and label it "found by the model" so I know to read it. For each reference give the citation, a link, and the section of the outline it supports.</pre></div></div>
+    <p>Read each reference the model found. Confirm that it exists, that it is reliable, that it says what the model reported, and that you want it in the session. <a href="../core/iteration.html#hallucinations">Iterate and verify</a> covers these checks. Save the reference list to the project home.</p>
+  </li>
+  <li>
+    <h3>Write the content.</h3>
+    <p>Open a new chat with the project description, the outline, and the reference list, and have the model write out the outline in full. For a long session, work one section at a time. Revise each section until it says what you would say to your learners.</p>
+    <div class="exchange"><div class="who"><span>One section of content</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Using the project description, the outline, and the reference list, write out section [number] of the outline in full. Keep my teaching points and examples. Give the reference for every recommendation, dose, and threshold, and mark any statement the references do not support.</pre></div></div>
+    <p>Save the approved content to the project home.</p>
+  </li>
+  <li>
+    <h3>Choose the output and build it.</h3>
+    <p>Open a new chat for each output and attach the approved content and the outline. Describe what you want: the look, how much belongs on each slide or page, and where the images go. Keep the images in a folder in the project home. Show the model a deck or a page whose design you like, as <a href="../core/quality.html#direction">Quality, slop, and when to skip AI</a> describes. Revise until it is right, then save the file to approved outputs.</p>
+    <p>Before the session, read the finished output against the approved content. Details can change when material moves from one format to another.</p>
+  </li>
+</ol>
+
+<h2 id="outputs">What to build from the content</h2>
+
+<h3>Slides</h3>
+<p>State the limits you want each slide to follow, and ask to see a few slides before the whole deck.</p>
+<div class="exchange"><div class="who"><span>Slides from approved content</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Build slides for this session from the attached content and outline. One idea on each slide, [number] words at most, with the detail in the speaker notes. Use the images in the attached folder where the outline marks them. I like the layout in the attached screenshots, especially [what you like]. Show me the first five slides and wait for my comments before you build the rest.</pre></div></div>
+
+<h3 id="html">Web pages and sites</h3>
+<p>A web page is an HTML file. The model writes it from a plain-language request, it opens in any browser on a phone or a laptop, and you can send it as an attachment or publish it at a link. The range runs from a single page made in one chat to a site built over several sittings.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">What you build</th><th scope="col">An example</th><th scope="col">How to run it</th></tr></thead>
+  <tbody>
+    <tr><td><strong>A document made visual</strong></td><td>A Word handout rebuilt as a page with clear headings, a summary box, and a diagram</td><td>One chat</td></tr>
+    <tr><td><strong>A handout to leave behind</strong></td><td>One page a learner keeps after the session</td><td>One chat</td></tr>
+    <tr><td><strong>A reference page</strong></td><td>An approach or a protocol laid out so the reader finds the step they need</td><td>One chat, with several rounds of feedback</td></tr>
+    <tr><td><strong>A simple website</strong></td><td>Several linked pages, such as the <a href="https://ai-elective.jonathan-dangers.workers.dev">Resident AI Elective</a> site</td><td>A few chats and a project home</td></tr>
+    <tr><td><strong>A teaching site</strong></td><td>Linked lectures, cases, and practice, such as the <a href="https://jonathandangers.github.io/eye-exam-casebook/">Eye Emergencies Hub</a></td><td>The full sequence above, over several sittings</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="exchange"><div class="who"><span>A Word handout as a web page</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached is my handout on [topic] as a Word document. It is public teaching material. Rebuild it as a single web page that is easier to read: clear headings, a summary box at the top, and a table or diagram wherever one helps. Keep every fact and keep my wording for the recommendations. Then tell me, one step at a time, how to save the page and share it.</pre></div></div>
+<p>I built the Eye Emergencies Hub for emergency medicine resident didactics. It holds a lecture on the approach to an eye complaint, a guide to the eight-point eye exam, nine interactive cases, and a slit lamp simulator. The build took several hours, and the lecture content existed before it began.</p>
+<figure class="shots">
+  <div class="pair">
+    <img src="../assets/eye-hub-home.jpg?v=f90805ca" width="2240" height="1520" loading="lazy" alt="Home page of the Eye Emergencies Hub. A lecture card titled Approach to an eye complaint links to three topics: painful or red eye, vision loss, and trauma.">
+    <img src="../assets/eye-hub-case.jpg?v=1d901689" width="2240" height="1520" loading="lazy" alt="An interactive case from the hub. A triage note describes a man who cannot see out of his right eye, followed by eight exam steps the learner can choose and a button labeled Make the call.">
+  </div>
+  <figcaption>The Eye Emergencies Hub: the home page, and the first of its nine interactive cases.</figcaption>
+</figure>
+<p>A site with many files is easier to build with a file agent, which works in the project folder itself. <a href="../core/going-deeper.html">Skills, scheduled tasks, and file agents</a> covers that.</p>
+
+<h3>Practice questions</h3>
+<p>Have the model write questions from the approved content only, so every answer traces to a reference you have read.</p>
+<div class="exchange"><div class="who"><span>Questions from approved content</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Write eight board-style questions from the attached content only. Each needs one best answer, four plausible distractors, and an explanation that names the section of the content it came from. Flag any question whose answer depends on something outside the content.</pre></div></div>
+<p>Answer each question yourself before you read the key. Check the keyed answer against the reference, and cut any question with two defensible answers.</p>
+
+<footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress &middot; Page updated December 2026<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
 </main>
 </div>
