@@ -56,6 +56,7 @@ PAGES = [
     ("topics/teaching.html", "Teaching", "Teaching", "topics", "hidden", "book"),
     ("topics/learning.html", "Your own learning", "Your own learning", "topics", "hidden", "route"),
     ("topics/research.html", "Research", "Research", "topics", "hidden", "flask"),
+    ("topics/literature-search.html", "Literature search", "Literature search", "topics", "hidden", "research"),
     ("topics/operations.html", "Operations", "Operations", "topics", "hidden", "table"),
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),

@@ -1,0 +1,108 @@
+<p class="eyebrow">Topic module</p>
+<h1>Literature search</h1>
+
+<div class="draft"><p><span class="draft-label">First draft</span>Combined from the author's literature search guide (August 2026) and office hours notes (December 2026). Tool features and access change quickly, so confirm them when you use a tool.</p></div>
+
+<div class="pocket">
+  <p class="eyebrow">Pocket card</p>
+  <ul>
+    <li>Search with a tool that retrieves papers and links to each one.</li>
+    <li>Use semantic search for discovery, and a Boolean and MeSH search when the search becomes part of your methods.</li>
+    <li>Save what you find in Zotero. Open and read every source you plan to cite.</li>
+    <li>Appraise the paper yourself first, then use the model as a second reader.</li>
+  </ul>
+</div>
+
+<p>AI tools reduce the effort of finding and navigating evidence. Spend the saved effort on searching more often, approaching a question from several angles, and examining more of the literature. Rigor comes from matching the method to the task, cross-checking when completeness matters, documenting what you did, and verifying the results.</p>
+<p>Published papers are public, so a search on a general topic may use any tool. A prompt that describes your own unpublished study follows the test on the <a href="{{pre}}topics/research.html#topic-or-study">Research</a> page.</p>
+
+<h2 id="jobs">Five jobs in a search</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Job</th><th scope="col">What you are trying to do</th><th scope="col">Tools that can help</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Frame the question</strong></td><td>Turn a clinical or research question into searchable concepts, synonyms, PICO elements, and possible MeSH terms</td><td>A general LLM</td></tr>
+    <tr><td><strong>Find relevant literature</strong></td><td>Identify papers that may answer the question, by semantic search, a Boolean and MeSH search, or both</td><td>PubMed, an LLM with the PubMed connector, Consensus, Elicit, Semantic Scholar</td></tr>
+    <tr><td><strong>Follow the evidence trail</strong></td><td>Start from a useful paper and find related, earlier, and later work, including how the paper has been cited</td><td>PubMed, Semantic Scholar, scite, ResearchRabbit, Litmaps</td></tr>
+    <tr><td><strong>Compare and organize studies</strong></td><td>Pull the same information from several papers so that differences in population, methods, outcomes, and results are easier to see</td><td>Elicit, Consensus, a general LLM</td></tr>
+    <tr><td><strong>Judge the evidence</strong></td><td>Decide whether the findings are valid, important, and applicable, and identify limitations and other interpretations</td><td>You first, then an LLM as a second reader</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="semantic">Semantic search and Boolean search</h2>
+<p>The two kinds of search solve different problems.</p>
+<div class="compare">
+  <div class="side">
+    <div class="label">Semantic search</div>
+    <div class="prompt">In adult ED patients with acute atrial fibrillation, how do rate-control and rhythm-control strategies compare?</div>
+    <div class="result"><p>You describe the question in natural language, and the tool searches by meaning. It suits discovery and unfamiliar terminology.</p></div>
+  </div>
+  <div class="side">
+    <div class="label">Boolean and MeSH search</div>
+    <div class="prompt">("Atrial Fibrillation"[MeSH] OR atrial fibrillation[tiab]) AND ("Emergency Service, Hospital"[MeSH] OR emergency department[tiab]) AND (rate control[tiab] OR rhythm control[tiab])</div>
+    <div class="result"><p>You define the concepts and how they relate, with explicit terms, fields, and logic. It can be inspected and rerun, which matters when the search becomes part of your methods.</p></div>
+  </div>
+</div>
+<p>Use semantic search freely for orientation and discovery. For a systematic or publishable review, document the databases, dates, queries, filters, and process, and treat semantic search as a supplement to that method. A Dykes librarian can help you build the search.</p>
+
+<h2 id="setup">Set up once</h2>
+<ol class="steps">
+  <li><strong>Connect PubMed.</strong> In Claude, open the connectors list, search for PubMed, and add it. ChatGPT has a PubMed connector as well, so you can try both and keep the one you prefer. <a href="{{pre}}core/connectors.html">Connectors</a> explains what a connector does.</li>
+  <li><strong>Install Zotero.</strong> The free app and its browser connector come from <a href="https://www.zotero.org/download/">zotero.org/download</a>. The connector adds a Zotero button to your browser.</li>
+  <li><strong>Sign in to Dykes Library.</strong> With your KUMC login active, paywalled articles open and Zotero can save the PDF.</li>
+</ol>
+
+<h2 id="run">Run a search</h2>
+<ul>
+  <li><strong>Describe what you want in plain words.</strong> Give the background, the question, and who you are studying. Type it or dictate it, as in a <a href="{{pre}}core/context.html#brain-dump">brain-dump</a>.</li>
+  <li><strong>Search one subtopic at a time.</strong> For a project on a teaching method, that might be one search on whether the method works, one on its use in your specialty, and one on how it has been measured.</li>
+  <li><strong>Ask for a link and a one-line summary with every result.</strong> The summary tells you which papers are worth opening.</li>
+  <li><strong>Steer it.</strong> Ask for more results, a narrower focus, or what the search missed.</li>
+</ul>
+<div class="exchange"><div class="who"><span>Have the model search PubMed</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Search PubMed for [subtopic] in [population]. Give me 15 results in a table with the citation, a link, and one line on what the study found. Only list articles you retrieved from PubMed in this chat. Then tell me what this search probably missed.</pre></div></div>
+<div class="exchange"><div class="who"><span>Run the search yourself in PubMed</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Write a PubMed search for [subtopic] in [population] using MeSH terms and title and abstract keywords. Give me the search string to paste into PubMed, and explain each part in one line.</pre></div></div>
+<p>Terms the model suggests can be wrong or overcomplicated. Check the important ones in PubMed's Search Details, and keep the search simple enough to explain.</p>
+
+<h2 id="save">Follow the trail and save</h2>
+<ul>
+  <li><strong>More like a good one.</strong> Paste a strong article into the chat and ask for more like it. PubMed's Similar articles and Cited by links do the same job.</li>
+  <li><strong>MedEdPORTAL</strong> is indexed in PubMed, so these searches cover it.</li>
+  <li><strong>Consensus</strong> is a free search tool built for research literature. It summarizes what the studies say, which makes it a useful second look. <a href="{{pre}}examples/consensus-search.html">Evidence search with Consensus</a> shows one search from start to finish.</li>
+  <li><strong>Save to Zotero.</strong> With the article open, click the Zotero button to add it and its PDF to a collection. Zotero exports your reference list in any citation style.</li>
+</ul>
+
+<h2 id="tools">Tools and their limits</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">How it helps</th><th scope="col">Limitation</th></tr></thead>
+  <tbody>
+    <tr><td><strong>A general LLM</strong></td><td>Turning a question into searchable concepts</td><td>Suggests PICO elements, keywords, synonyms, and candidate MeSH terms before you search</td><td>Generated terms can be wrong or overcomplicated</td></tr>
+    <tr><td><strong><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a></strong></td><td>Biomedical literature as a home base</td><td>Keywords, Boolean logic, field tags, and MeSH; Search Details; Similar articles and Cited by</td><td>A reproducible search is only as good as the concepts and terms in it. Cited by is incomplete.</td></tr>
+    <tr><td><strong><a href="https://consensus.app/">Consensus</a></strong></td><td>Fast orientation to a research question</td><td>Semantic search from a natural-language question, with summaries and structured study information</td><td>Its summaries and Consensus Meter orient you. A systematic synthesis and your own appraisal are separate work.</td></tr>
+    <tr><td><strong><a href="https://elicit.com/">Elicit</a></strong></td><td>Research-oriented reviews and structured comparison</td><td>Finds papers and extracts the same fields from each into a table</td><td>Screening and extraction by AI need verification. Semantic retrieval is less transparent and less reproducible than a fixed keyword strategy.</td></tr>
+    <tr><td><strong><a href="https://www.semanticscholar.org/">Semantic Scholar</a></strong></td><td>Discovery beyond the biomedical literature</td><td>Searches across scientific fields and shows related papers, citations, and influential work</td><td>Adds little beyond PubMed for a straightforward clinical question. More useful for interdisciplinary topics.</td></tr>
+    <tr><td><strong><a href="https://scite.ai/">scite</a></strong></td><td>Seeing what happened after an important paper</td><td>Shows citation statements in context and labels whether later work supports, contrasts with, or mentions the claim</td><td>The labels and coverage are imperfect. Read the citing study before you rely on a label.</td></tr>
+    <tr><td><strong><a href="https://www.researchrabbit.ai/">ResearchRabbit</a></strong></td><td>Exploring a field from papers you already know</td><td>Uses citation and authorship links to surface related work and show connections between papers</td><td>Most useful once you have good seed papers</td></tr>
+    <tr><td><strong><a href="https://www.litmaps.com/">Litmaps</a></strong></td><td>Citation mapping from starting articles</td><td>Builds visual maps and recommends related papers; can work from an existing reference library</td><td>A citation map shows relationships and says nothing about study quality. Some features need paid access.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>OpenEvidence and UpToDate Expert AI answer a clinical question, which is a different job from building a literature search. <a href="{{pre}}topics/clinical.html">Clinical questions and patient communication</a> covers them.</p>
+
+<h2 id="check">Check what you found</h2>
+<div class="stop"><p><strong>Open every source you plan to cite.</strong> Errors are rare now, and they still happen. Click the link, confirm the article exists, and confirm it says what the summary claims. Then read the paper itself before you cite it.</p></div>
+<p>Some journal licenses restrict uploading full-text articles to AI tools. Ask Dykes Library before you upload subscription content.</p>
+
+<h2 id="appraisal">Critical appraisal</h2>
+<p>Critical appraisal is a skill worth practicing, and it is where you add the most value. Read the paper and form your own judgment first: the study design, the risk of bias, the effect size, how well it applies to your patients or learners, and what the results mean.</p>
+<p>Then use the model as a second reader. Show it your analysis, ask what you are missing, and go back to the article to verify each point it raises.</p>
+<div class="exchange"><div class="who"><span>A second reader</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>The attached paper is one I have read. My appraisal is below. What am I missing? List other limitations or interpretations I should consider, and point to the section of the paper each one comes from so I can check it.
+
+[Paste your appraisal here]</pre></div></div>
+
+<h2>See it in practice</h2>
+<ul class="cards">
+  <li><a href="{{pre}}examples/consensus-search.html">{{icon:search}}<span class="kicker">Connector</span><span class="title">Evidence search with Consensus</span><span class="desc">One clinical question, five papers, and what to check before using them.</span></a></li>
+  <li><a href="{{pre}}examples/pubmed-scout.html">{{icon:calendar}}<span class="kicker">Scheduled task</span><span class="title">PubMed scout</span><span class="desc">Weekly literature surveillance delivered to your inbox.</span></a></li>
+</ul>
