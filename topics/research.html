@@ -35,7 +35,7 @@
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Write your own question and plan first, then bring them to the model for structure and critique.</li>
+    <li>Write your own question and plan first. Then bring them to the model, and use your judgment to accept or reject each suggestion it makes.</li>
     <li>Search with a tool that retrieves real papers. Open and read every source you plan to cite.</li>
     <li>Published literature may go into any tool. Anything about your own study belongs in Microsoft Copilot, and patient-level data goes through Research Informatics.</li>
     <li>Disclose AI use as your IRB, funder, and journal require.</li>
@@ -64,8 +64,8 @@
 
   <rect class="box-ice" x="12" y="116" width="696" height="84" rx="6"/>
   <text class="t-lab" x="692" y="140" text-anchor="end">any tool: published papers are public</text>
-  <text class="t-sm" x="692" y="162" text-anchor="end">PubMed and Consensus connectors, Zotero,</text>
-  <text class="t-sm" x="692" y="179" text-anchor="end">and your Dykes Library sign-in.</text>
+  <text class="t-sm" x="692" y="162" text-anchor="end">PubMed and Consensus connectors,</text>
+  <text class="t-sm" x="692" y="179" text-anchor="end">a reference manager, and your Dykes Library sign-in.</text>
   <rect class="box" x="28" y="134" width="210" height="50" rx="6"/>
   <text class="t-num" x="42" y="156">2</text>
   <text class="t" x="60" y="156">Literature</text>
@@ -150,7 +150,7 @@
 <h2 id="literature">Literature</h2>
 <p><a href="../topics/literature-search.html">Literature search</a> covers the tools, the setup, the prompts, and how to check what you find. Three points apply to a study in particular:</p>
 <ul>
-  <li><strong>One collection for the project.</strong> Save every paper you may cite to a single Zotero collection. Its reference list and your reading notes carry over to the design stage.</li>
+  <li><strong>One place for the project's papers.</strong> Keep every paper you may cite together, for example in one collection in a reference manager. The reference list and your reading notes carry over to the design stage.</li>
   <li><strong>Claims that nothing exists.</strong> When the model reports that no one has studied your question, treat it as a reason to search further. A gap in the literature is established by the search.</li>
   <li><strong>Return to your question.</strong> Reading changes what you want to ask. Revise your notes from the first stage before you move to the design.</li>
 </ul>
@@ -175,7 +175,15 @@ Then, in separate sections:
 Ask me questions where my notes are unclear.
 
 [Paste your notes and reading summary here]</pre></div></div>
-<p>Revise, and gather more information where the critique exposed a gap, before you settle on a design. The critique also prepares you for the conversation with your mentor and a statistician, who know your setting.</p>
+<h3 id="judge">Judge each suggestion</h3>
+<p>The model returns more ideas than one study can use, and it states each of them with the same confidence. Deciding which ones belong in your study is your work. Go through them one at a time.</p>
+<ul>
+  <li><strong>Accept</strong> a suggestion when it fits your question, your setting, and the data you can reach, and you could defend it to a reviewer.</li>
+  <li><strong>Reject</strong> one that widens the study beyond what you can carry out, or that answers a question you did not ask.</li>
+  <li><strong>Ask</strong> about any suggestion you do not understand before you decide. Leave out any method you are unable to explain.</li>
+  <li><strong>Check</strong> any fact a suggestion depends on, such as a validated instrument or a published method, against its source.</li>
+</ul>
+<p>Revise the plan with what you kept, and gather more information where the critique exposed a gap, before you settle on a design. The revised plan is also what you bring to your mentor and a statistician, who know your setting.</p>
 
 <h3>Reporting guideline</h3>
 <p>Once the design is chosen, find its reporting guideline and plan against it before the work begins: CONSORT for randomized trials, STROBE for observational studies, PRISMA for systematic reviews, SQUIRE for quality improvement. Ask the model which guideline fits, then download the current checklist from the <a href="https://www.equator-network.org/">EQUATOR Network</a>, since the model may recall an older version.</p>
@@ -191,7 +199,7 @@ Ask me questions where my notes are unclear.
   <li><strong>Show your writing.</strong> Attach a sample or two of your own. If you write these often, a writing skill for medical research saves repeating the instructions. See <a href="../core/going-deeper.html">Skills, scheduled tasks, and file agents</a>.</li>
   <li><strong>Keep only what you have read, understand, and need.</strong> Cut any passage that is longer than its job requires.</li>
 </ul>
-<p>Both documents carry rules about AI use. They are listed under <a href="#disclosure">Disclosure, authorship, and peer review</a>.</p>
+<p>Before you use AI on a protocol or a consent document, consult your local IRB's guidelines to learn whether it is permitted and what you need to disclose. Funders have their own rules, listed under <a href="#disclosure">Disclosure, authorship, and peer review</a>.</p>
 
 <h2 id="analysis">Analysis</h2>
 <p>The model can write statistical syntax from a description of your variables, with no data in the chat. Give it the variable names, types, and coding, name your software, and run the syntax where the data is stored.</p>
@@ -202,22 +210,45 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
 <ul>
   <li><strong>Plan before the data.</strong> Ask the model to help draft the analysis plan and to explain the reasoning behind the sample size. Review both with a statistician.</li>
   <li><strong>Check the output.</strong> Recompute two or three values another way, as in the table under <a href="../core/iteration.html">Iterate and verify</a>.</li>
+  <li><strong>Have a statistician verify the final analysis.</strong> Syntax that runs without an error can still apply the wrong test or break an assumption. A statistician confirms the method and the results before they go into a manuscript.</li>
 </ul>
 
 <h2 id="manuscript">Manuscript and abstract</h2>
-<p>Think through your results, what you learned, and your conclusions before you open the chat. Then give the model the full context: your literature notes, the project description, the skeleton, the results, and those conclusions.</p>
-<ul>
-  <li><strong>Proofreading.</strong> Ask for a list of suggested changes with the reason for each, so that every edit is yours to accept.</li>
-  <li><strong>Drafting.</strong> The model can draft sections from your material. Plan to review, edit, and revise every sentence of what it writes.</li>
-  <li><strong>Consistency.</strong> Have it compare each number in the text with the tables, then check each cited sentence against its source yourself.</li>
-</ul>
+<p>Think through your results, what you learned, and your conclusions first. How much the model does after that is your choice. The options run from no AI at all to a full draft.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Option</th><th scope="col">What the model does</th><th scope="col">What it asks of you</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Write it yourself</strong></td><td>Nothing</td><td>The writing, start to finish</td></tr>
+    <tr><td><strong>Write it yourself, then ask for a proofread</strong></td><td>Proofreads your text and suggests changes for you to consider</td><td>A decision on each suggestion. The words stay yours.</td></tr>
+    <tr><td><strong>Have the model draft it</strong></td><td>Writes a draft from the material and instructions you supply</td><td>Careful planning, full context, specific instructions, and then review and editing of every sentence</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Proofreading</h3>
+<p>Ask for a list of suggested changes with the reason for each, so that every edit is yours to accept or reject.</p>
 <div class="exchange"><div class="who"><span>Proofread as a list of changes · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Proofread the attached manuscript and leave the text as it is. Give me a numbered list of suggested edits: the original wording, the suggested wording, and the reason. Then list any number in the text that differs from the tables, and any sentence whose citation I should check against the source.</pre></div></div>
+
+<h3>A draft from the model</h3>
+<p>A usable draft depends on what you give the model before it writes:</p>
+<ul>
+  <li>the reporting guideline and the skeleton built from it</li>
+  <li>your content: the literature notes, the project description, the methods as carried out, and the results</li>
+  <li>your reasoning and your conclusions, written out</li>
+  <li>the journal's author guidelines, including word limits</li>
+  <li>specific instructions for the section: its purpose, its length, and a sample of your own writing for style</li>
+</ul>
+<div class="exchange"><div class="who"><span>Draft one section · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the [STROBE] checklist, the journal's author guidelines, my manuscript skeleton, my results tables, and my notes on what the results mean and what I conclude.
+
+Draft the [Discussion] section. Use only the attached material, and follow my conclusions as I wrote them. Mark with [CHECK] any sentence that goes beyond my notes. Keep it under [number] words, in the style of the attached sample of my writing.</pre></div></div>
+<p>Then review and edit every sentence. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer.</p>
 
 <h2 id="disclosure">Disclosure, authorship, and peer review</h2>
 <ul>
   <li><strong>Journals.</strong> The <a href="https://www.icmje.org/recommendations/">ICMJE recommendations</a> ask authors to disclose how AI was used, exclude AI tools from authorship, and hold the authors responsible for everything in the paper. Read the instructions of the journal or conference you are submitting to.</li>
   <li><strong>Funders.</strong> NIH notice <a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html">NOT-OD-25-132</a> states that applications, or sections of them, substantially developed by AI will not be considered the applicant's original ideas.</li>
-  <li><strong>Your IRB.</strong> Ask what it expects when AI helped with a protocol or a consent document.</li>
+  <li><strong>Your IRB.</strong> Consult your local IRB's guidelines on AI use before you draft a protocol or a consent document with it.</li>
   <li><strong>Peer review.</strong> A manuscript or grant you are reviewing is confidential, so it stays out of AI tools. NIH prohibits its reviewers from using generative AI on applications (<a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149</a>).</li>
 </ul>
 

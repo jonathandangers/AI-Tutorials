@@ -7,8 +7,8 @@
   <p class="eyebrow">Pocket card</p>
   <ul>
     <li>Search with a tool that retrieves papers and links to each one.</li>
-    <li>Use semantic search for discovery, and a Boolean and MeSH search when the search becomes part of your methods.</li>
-    <li>Save what you find in Zotero. Open and read every source you plan to cite.</li>
+    <li>Ask in plain language to explore a topic. Use a written PubMed search string when you need to repeat the search or report it.</li>
+    <li>Verify every source directly: that the paper exists, who wrote it and when, and what it found.</li>
     <li>Appraise the paper yourself first, then use the model as a second reader.</li>
   </ul>
 </div>
@@ -30,27 +30,26 @@
 </table>
 </div>
 
-<h2 id="semantic">Semantic search and Boolean search</h2>
-<p>The two kinds of search solve different problems.</p>
+<h2 id="semantic">Two ways to search</h2>
+<p>You can ask a question in plain language, or you can write out a search string. They solve different problems.</p>
 <div class="compare">
   <div class="side">
-    <div class="label">Semantic search</div>
+    <div class="label">Plain-language search</div>
     <div class="prompt">In adult ED patients with acute atrial fibrillation, how do rate-control and rhythm-control strategies compare?</div>
-    <div class="result"><p>You describe the question in natural language, and the tool searches by meaning. It suits discovery and unfamiliar terminology.</p></div>
+    <div class="result"><p>Also called semantic search. You describe the question, and the tool searches by meaning. Consensus, Elicit, and an LLM with a PubMed connector work this way. It suits exploring a topic and learning its terminology.</p></div>
   </div>
   <div class="side">
-    <div class="label">Boolean and MeSH search</div>
+    <div class="label">PubMed search string</div>
     <div class="prompt">("Atrial Fibrillation"[MeSH] OR atrial fibrillation[tiab]) AND ("Emergency Service, Hospital"[MeSH] OR emergency department[tiab]) AND (rate control[tiab] OR rhythm control[tiab])</div>
-    <div class="result"><p>You define the concepts and how they relate, with explicit terms, fields, and logic. It can be inspected and rerun, which matters when the search becomes part of your methods.</p></div>
+    <div class="result"><p>Also called a Boolean or MeSH search. You name each concept and join them with AND and OR. Anyone can read the string and run the same search again, which matters when you have to report how you searched.</p></div>
   </div>
 </div>
-<p>Use semantic search freely for orientation and discovery. For a systematic or publishable review, document the databases, dates, queries, filters, and process, and treat semantic search as a supplement to that method. A Dykes librarian can help you build the search.</p>
+<p>Use plain-language search freely to explore. For a systematic or publishable review, document the databases, dates, search strings, filters, and process, and treat plain-language search as a supplement to that method. A Dykes librarian can help you build the search.</p>
 
 <h2 id="setup">Set up once</h2>
 <ol class="steps">
   <li><strong>Connect PubMed.</strong> In Claude, open the connectors list, search for PubMed, and add it. ChatGPT has a PubMed connector as well, so you can try both and keep the one you prefer. <a href="{{pre}}core/connectors.html">Connectors</a> explains what a connector does.</li>
-  <li><strong>Install Zotero.</strong> The free app and its browser connector come from <a href="https://www.zotero.org/download/">zotero.org/download</a>. The connector adds a Zotero button to your browser.</li>
-  <li><strong>Sign in to Dykes Library.</strong> With your KUMC login active, paywalled articles open and Zotero can save the PDF.</li>
+  <li><strong>Sign in to Dykes Library.</strong> With your KUMC login active, paywalled articles open in full.</li>
 </ol>
 
 <h2 id="run">Run a search</h2>
@@ -64,12 +63,18 @@
 <div class="exchange"><div class="who"><span>Run the search yourself in PubMed</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Write a PubMed search for [subtopic] in [population] using MeSH terms and title and abstract keywords. Give me the search string to paste into PubMed, and explain each part in one line.</pre></div></div>
 <p>Terms the model suggests can be wrong or overcomplicated. Check the important ones in PubMed's Search Details, and keep the search simple enough to explain.</p>
 
-<h2 id="save">Follow the trail and save</h2>
+<h2 id="trail">Follow the evidence trail</h2>
 <ul>
-  <li><strong>More like a good one.</strong> Paste a strong article into the chat and ask for more like it. PubMed's Similar articles and Cited by links do the same job.</li>
-  <li><strong>MedEdPORTAL</strong> is indexed in PubMed, so these searches cover it.</li>
-  <li><strong>Consensus</strong> is a free search tool built for research literature. It summarizes what the studies say, which makes it a useful second look. <a href="{{pre}}examples/consensus-search.html">Evidence search with Consensus</a> shows one search from start to finish.</li>
-  <li><strong>Save to Zotero.</strong> With the article open, click the Zotero button to add it and its PDF to a collection. Zotero exports your reference list in any citation style.</li>
+  <li><strong>Start from a strong paper.</strong> Paste an article that fits your question into the chat and ask for related work: earlier studies it builds on, later studies that cite it, and papers on the same question. PubMed's Similar articles and Cited by links do the same job.</li>
+  <li><strong>Take a second look with Consensus.</strong> Consensus is a free search tool built for research literature. It summarizes what the studies say, which makes it a useful cross-check on a PubMed search. <a href="{{pre}}examples/consensus-search.html">Evidence search with Consensus</a> shows one search from start to finish.</li>
+</ul>
+
+<h2 id="save">Keep what you find</h2>
+<p>A reference manager stores each paper with its PDF, groups papers by project, and formats your reference list. It is optional, and there are several, including EndNote and Mendeley. Zotero is one free choice:</p>
+<ul>
+  <li>Install the app and its browser connector from <a href="https://www.zotero.org/download/">zotero.org/download</a>.</li>
+  <li>With an article open, click the Zotero button in your browser to save the article and its PDF to a collection.</li>
+  <li>Export the reference list in the citation style your journal uses.</li>
 </ul>
 
 <h2 id="tools">Tools and their limits</h2>
@@ -91,7 +96,14 @@
 <p>OpenEvidence and UpToDate Expert AI answer a clinical question, which is a different job from building a literature search. <a href="{{pre}}topics/clinical.html">Clinical questions and patient communication</a> covers them.</p>
 
 <h2 id="check">Check what you found</h2>
-<div class="stop"><p><strong>Open every source you plan to cite.</strong> Errors are rare now, and they still happen. Click the link, confirm the article exists, and confirm it says what the summary claims. Then read the paper itself before you cite it.</p></div>
+<div class="stop"><p><strong>Verify every source directly.</strong> Complete fabrications of studies are less common now, but they still happen. A real paper can also come back with the wrong authors, journal, or date, and sometimes with a summary that misstates what it found.</p></div>
+<p>For each source you plan to cite:</p>
+<ul>
+  <li>Open the link and confirm the paper exists.</li>
+  <li>Check the authors, the journal, and the year against the record.</li>
+  <li>Compare the model's summary with the abstract, and with the full text for any claim you will rely on.</li>
+  <li>Read the paper before you cite it.</li>
+</ul>
 <p>Some journal licenses restrict uploading full-text articles to AI tools. Ask Dykes Library before you upload subscription content.</p>
 
 <h2 id="appraisal">Critical appraisal</h2>
