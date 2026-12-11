@@ -221,7 +221,7 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
   <tbody>
     <tr><td><strong>Write it yourself</strong></td><td>Nothing</td><td>The writing, start to finish</td></tr>
     <tr><td><strong>Write it yourself, then ask for a proofread</strong></td><td>Proofreads your text and suggests changes for you to consider</td><td>A decision on each suggestion. The words stay yours.</td></tr>
-    <tr><td><strong>Have the model draft it</strong></td><td>Writes a draft from the material and instructions you supply</td><td>Careful planning, full context, specific instructions, and then review and editing of every sentence</td></tr>
+    <tr><td><strong>Have the model draft it</strong></td><td>Writes a draft from the material and instructions you supply</td><td>Careful planning, full context, specific instructions, and then substantial editing and revision</td></tr>
   </tbody>
 </table>
 </div>
@@ -230,8 +230,8 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
 <p>Ask for a list of suggested changes with the reason for each, so that every edit is yours to accept or reject.</p>
 <div class="exchange"><div class="who"><span>Proofread as a list of changes · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Proofread the attached manuscript and leave the text as it is. Give me a numbered list of suggested edits: the original wording, the suggested wording, and the reason. Then list any number in the text that differs from the tables, and any sentence whose citation I should check against the source.</pre></div></div>
 
-<h3>A draft from the model</h3>
-<p>A usable draft depends on what you give the model before it writes:</p>
+<h3 id="model-draft">A draft from the model</h3>
+<p>Use this option with caution, and plan to edit and revise the draft substantially. A usable draft depends on what you give the model before it writes:</p>
 <ul>
   <li>the reporting guideline and the skeleton built from it</li>
   <li>your content: the literature notes, the project description, the methods as carried out, and the results</li>
@@ -242,7 +242,7 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
 <div class="exchange"><div class="who"><span>Draft one section · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the [STROBE] checklist, the journal's author guidelines, my manuscript skeleton, my results tables, and my notes on what the results mean and what I conclude.
 
 Draft the [Discussion] section. Use only the attached material, and follow my conclusions as I wrote them. Mark with [CHECK] any sentence that goes beyond my notes. Keep it under [number] words, in the style of the attached sample of my writing.</pre></div></div>
-<p>Then review and edit every sentence. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer. Text the model drafted may be identifiable as AI-written, as <a href="#detection">Watermarks and AI detectors</a> explains.</p>
+<p>Then review every sentence, and edit and revise until the text reads as yours. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer. Journals and funders may screen submissions for AI-written text, as <a href="#detection">Watermarks and AI detectors</a> explains.</p>
 
 <h2 id="disclosure">Disclosure, authorship, and peer review</h2>
 <ul>
@@ -253,12 +253,12 @@ Draft the [Discussion] section. Use only the attached material, and follow my co
 </ul>
 
 <h3 id="detection">Watermarks and AI detectors</h3>
-<p>These rules exist to keep reviewers from being flooded with submissions that AI produced from start to finish. Two kinds of tool are used to look for such text.</p>
+<p>These rules exist to keep reviewers from being flooded with submissions that AI produced from start to finish. Journals and funders may check what they receive with two kinds of tool.</p>
 <ul>
   <li><strong>Watermarks.</strong> Since August 2026, newer Claude models add a statistical watermark to the text they write, and Anthropic reports that other major developers are adding their own. The mark is invisible to a reader. It sits in the words Claude chose, so a draft Claude wrote carries it, while a light proofread of your own text may leave too little to detect. Detection requires Anthropic's tool, which is in private preview for eligible organizations such as regulators, researchers, and educational organizations. <a href="https://www.anthropic.com/news/claude-text-watermark">Anthropic's announcement</a> has the details.</li>
-  <li><strong>AI detectors.</strong> Other tools estimate AI authorship from the style of the writing. NIH states that it uses detection technology on applications. These tools flag human writing as well: in a 2023 study, seven detectors labeled more than half of a set of TOEFL essays by non-native English writers as AI-generated (Liang et al., <em>Patterns</em>, <a href="https://doi.org/10.1016/j.patter.2023.100779">doi:10.1016/j.patter.2023.100779</a>).</li>
+  <li><strong>AI detectors.</strong> Other tools estimate AI authorship from the style of the writing, and a publisher may run submissions through one. NIH states that it uses detection technology on applications. These tools flag human writing as well: in a 2023 study, seven detectors labeled more than half of a set of TOEFL essays by non-native English writers as AI-generated (Liang et al., <em>Patterns</em>, <a href="https://doi.org/10.1016/j.patter.2023.100779">doi:10.1016/j.patter.2023.100779</a>).</li>
 </ul>
-<p>If you run your own draft through a detector, read the score as a rough signal. A low score tells you nothing about whether the ideas are yours, and a high score can come back on text you wrote yourself. The same caution applies when you read a score on a learner's work. The dependable standard is the one the rules describe: the ideas, the analysis, and the conclusions are yours, and you disclose where AI helped.</p>
+<p>For your own work, this is a reason for caution with the option of having the model <a href="#model-draft">draft the manuscript</a>. Plan to edit and revise that draft substantially, so that the submitted text carries your judgment and your wording, and disclose where AI helped.</p>
 
 <h2>See it in practice</h2>
 <ul class="cards">
