@@ -30,7 +30,7 @@
 <h1>Research</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg></div></div></header>
 <article class="page">
-<div class="draft"><p><span class="draft-label">First draft</span>A starting version for the author to revise. The tool placements follow the data rules in Start here. Confirm the NIH notices, the ICMJE recommendations, and Dykes Library's position on uploading publisher PDFs before this page is published.</p></div>
+<div class="draft"><p><span class="draft-label">First draft</span>A starting version for the author to revise. The tool placements follow the data rules in Start here. Confirm the ICMJE summary and the watermark details before this page is published.</p></div>
 
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
@@ -242,7 +242,7 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
 <div class="exchange"><div class="who"><span>Draft one section · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the [STROBE] checklist, the journal's author guidelines, my manuscript skeleton, my results tables, and my notes on what the results mean and what I conclude.
 
 Draft the [Discussion] section. Use only the attached material, and follow my conclusions as I wrote them. Mark with [CHECK] any sentence that goes beyond my notes. Keep it under [number] words, in the style of the attached sample of my writing.</pre></div></div>
-<p>Then review and edit every sentence. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer.</p>
+<p>Then review and edit every sentence. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer. Text the model drafted may be identifiable as AI-written, as <a href="#detection">Watermarks and AI detectors</a> explains.</p>
 
 <h2 id="disclosure">Disclosure, authorship, and peer review</h2>
 <ul>
@@ -251,6 +251,14 @@ Draft the [Discussion] section. Use only the attached material, and follow my co
   <li><strong>Your IRB.</strong> Consult your local IRB's guidelines on AI use before you draft a protocol or a consent document with it.</li>
   <li><strong>Peer review.</strong> A manuscript or grant you are reviewing is confidential, so it stays out of AI tools. NIH prohibits its reviewers from using generative AI on applications (<a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149</a>).</li>
 </ul>
+
+<h3 id="detection">Watermarks and AI detectors</h3>
+<p>These rules exist to keep reviewers from being flooded with submissions that AI produced from start to finish. Two kinds of tool are used to look for such text.</p>
+<ul>
+  <li><strong>Watermarks.</strong> Since August 2026, newer Claude models add a statistical watermark to the text they write, and Anthropic reports that other major developers are adding their own. The mark is invisible to a reader. It sits in the words Claude chose, so a draft Claude wrote carries it, while a light proofread of your own text may leave too little to detect. Detection requires Anthropic's tool, which is in private preview for eligible organizations such as regulators, researchers, and educational organizations. <a href="https://www.anthropic.com/news/claude-text-watermark">Anthropic's announcement</a> has the details.</li>
+  <li><strong>AI detectors.</strong> Other tools estimate AI authorship from the style of the writing. NIH states that it uses detection technology on applications. These tools flag human writing as well: in a 2023 study, seven detectors labeled more than half of a set of TOEFL essays by non-native English writers as AI-generated (Liang et al., <em>Patterns</em>, <a href="https://doi.org/10.1016/j.patter.2023.100779">doi:10.1016/j.patter.2023.100779</a>).</li>
+</ul>
+<p>If you run your own draft through a detector, read the score as a rough signal. A low score tells you nothing about whether the ideas are yours, and a high score can come back on text you wrote yourself. The same caution applies when you read a score on a learner's work. The dependable standard is the one the rules describe: the ideas, the analysis, and the conclusions are yours, and you disclose where AI helped.</p>
 
 <h2>See it in practice</h2>
 <ul class="cards">
