@@ -30,20 +30,17 @@
 <h1>Research</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 14h9"/></svg></div></div></header>
 <article class="page">
-<div class="draft"><p><span class="draft-label">First draft</span>A starting version for the author to revise. The tool placements follow the data rules in Start here. Confirm the ICMJE summary and the watermark details before this page is published.</p></div>
-
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Write your own question and plan first. Then bring them to the model, and apply your own judgment, knowledge, and experience to every suggestion it makes.</li>
-    <li>Search with a tool that retrieves real papers. Open and read every source you plan to cite.</li>
-    <li>Published literature may go into any tool. Anything about your own study belongs in Microsoft Copilot, and patient-level data goes through Research Informatics.</li>
-    <li>Disclose AI use by default, and follow the specific guidelines of the IRB, funder, or journal you are submitting to.</li>
+    <li>Draft your own question and initial plan before you open an AI tool. Weigh every suggestion the model makes against your own clinical and methodological judgment.</li>
+    <li>Search with a tool connected to a literature database, such as PubMed or Consensus, and read every paper you plan to cite.</li>
+    <li>Published papers can go into any tool. Put anything about your own study in Microsoft Copilot, and route patient-level data through Research Informatics.</li>
+    <li>Disclose AI use by default, and check the policies of your IRB, funder, or target journal.</li>
   </ul>
 </div>
 
-<p>Using AI is optional at every stage of a research project, and each stage can be done well without it. This page is for the stages where you choose to use it: what the model can help with, and how to use it with care.</p>
-<p>The page follows the order of a project: your question, the literature, the design, the proposal, the analysis, and the manuscript. The model has a different job in each.</p>
+<p>AI is optional for every part of a research project. If you plan to use it, this page covers where it helps and what to watch for at each stage.</p>
 
 <h2 id="stages">Stages and tools</h2>
 <figure class="dg">
@@ -56,7 +53,7 @@
 
   <rect class="box-soft" x="12" y="12" width="696" height="84" rx="6"/>
   <text class="t-lab" x="692" y="36" text-anchor="end">your own thinking</text>
-  <text class="t-sm" x="692" y="58" text-anchor="end">Clinical need, open questions, the data you can reach,</text>
+  <text class="t-sm" x="692" y="58" text-anchor="end">Clinical need, open questions, the data you can access,</text>
   <text class="t-sm" x="692" y="75" text-anchor="end">and a first sketch of the design.</text>
   <rect class="box" x="28" y="30" width="210" height="50" rx="6"/>
   <text class="t-num" x="42" y="52">1</text>
@@ -112,128 +109,119 @@
   <text class="t-lab" x="451" y="350" text-anchor="middle">patient-level data: Research Informatics</text>
 </svg>
 </div>
-<figcaption>The question starts with you. The literature search may use any tool. From the design onward the prompts describe your study, so the work moves to Microsoft Copilot.</figcaption>
+<figcaption>Move from general tools to Microsoft Copilot as soon as your prompts include details of your own study.</figcaption>
 </figure>
 
-<h3 id="topic-or-study">A general topic or your study?</h3>
-<p>The <a href="../core/start-here.html#data">data rules</a> list unpublished research as sensitive. Ask whether someone outside your team could have written the prompt from the published literature. If so, it is a general topic and any tool may be used. Once the prompt holds your idea, your data source, your design, or your results, it describes your study.</p>
-<p>Illustrative: the same subject on each side of the line.</p>
+<h3 id="topic-or-study">When to switch to Microsoft Copilot</h3>
+<p>The <a href="../core/start-here.html#data">data rules</a> treat unpublished research as sensitive. A prompt that anyone could write from the published literature is a general topic, and any tool is fine. Once a prompt includes your idea, your data source, your study design, or your results, it's about your study and belongs in Microsoft Copilot.</p>
+<p>Illustrative example on the same clinical topic:</p>
 <div class="compare">
   <div class="side strong">
     <div class="label">General topic: any tool</div>
     <div class="prompt">What is known about tranexamic acid and rebleeding in traumatic hyphema? Start with systematic reviews, then the main trials.</div>
-    <div class="result"><p>Anyone could ask this from the published literature. It says nothing about a study.</p></div>
+    <div class="result"><p>Anyone could ask this from the published literature, so it stays a public topic.</p></div>
   </div>
   <div class="side">
     <div class="label">Your study: Microsoft Copilot</div>
     <div class="prompt">We plan a five-year chart review of hyphema patients seen in our emergency department, comparing rebleeding with and without tranexamic acid. Critique the design.</div>
-    <div class="result"><p>An unpublished idea, a data source, and a design. All three belong to the study.</p></div>
+    <div class="result"><p>This shares an unpublished idea, a local data source, and a study design, so it belongs in Copilot.</p></div>
   </div>
 </div>
-<p>Patient-level data has its own rule, listed under More rules and sources in <a href="../core/start-here.html#data">Start here</a>. For a study that outgrows a single Copilot chat, see the note on <a href="../core/project-workflow.html#copilot-limits">larger projects in Microsoft Copilot</a>.</p>
+<p>Patient-level data has its own rule, listed under More rules and sources in <a href="../core/start-here.html#data">Start here</a>. If a study outgrows a single Copilot chat, see the note on <a href="../core/project-workflow.html#copilot-limits">larger projects in Microsoft Copilot</a>.</p>
 
 <h2 id="question">Your question</h2>
-<p>Begin before you open an AI tool. Write down, in any order:</p>
+<p>Start on paper, before you open an AI tool. You know your clinical problems, your patients, and what data you can get locally. A model has none of that, so on its own it gives you generic ideas. Framing a testable question and a feasible design is also a skill you build by doing it. <a href="../core/quality.html">Quality, slop, and when to skip AI</a> has more on work where learning is the point.</p>
+<p>Starting yourself also keeps your study from landing on the same ideas everyone else gets from a chat window. In a 2024 experiment, writers who were given LLM story ideas wrote stories that were rated more creative and that were more similar to each other than stories written without them (Doshi and Hauser, <em>Science Advances</em>, <a href="https://doi.org/10.1126/sciadv.adn5290">doi:10.1126/sciadv.adn5290</a>).</p>
+<p>Jot down, in any order:</p>
 <ul>
   <li>the clinical need or the problem you keep running into</li>
   <li>the questions you want answered</li>
-  <li>the data you can reach, and who controls it</li>
+  <li>what data you have access to, and who owns or approves it</li>
   <li>the gaps you suspect in the literature</li>
 </ul>
-<p>Then sketch a design that is appropriate and feasible: the data source, the primary and secondary outcomes, and the confounding variables. Spend most of your planning time here.</p>
-<p>Three reasons to do this part yourself:</p>
-<ul>
-  <li><strong>Practice.</strong> Framing a question and choosing a design are skills, and they develop by doing. <a href="../core/quality.html">Quality, slop, and when to skip AI</a> covers work where learning is the point.</li>
-  <li><strong>Local knowledge.</strong> You know your field, your patients, and what your institution's data can support. The model has none of that until you write it down.</li>
-  <li><strong>Range.</strong> Ideas produced with an LLM tend to resemble one another. In a 2024 experiment, writers who were given LLM story ideas wrote stories that were rated as more creative and that were more similar to each other than stories written without them (Doshi and Hauser, <em>Science Advances</em>, <a href="https://doi.org/10.1126/sciadv.adn5290">doi:10.1126/sciadv.adn5290</a>). A question that begins with you adds to the range of what gets studied.</li>
-</ul>
+<p>Then sketch a design that's appropriate and feasible: the data source, the primary and secondary outcomes, and the confounding variables. Spend most of your planning time here.</p>
 
 <h2 id="literature">Literature</h2>
-<p><a href="../topics/literature-search.html">Literature search</a> covers the tools, the setup, the prompts, and how to check what you find. Three points apply to a study in particular:</p>
+<ul class="cards">
+  <li><a href="../topics/literature-search.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5"/></svg><span class="kicker">Full module</span><span class="title">Literature search</span><span class="desc">Tools, setup, search prompts, and how to check what you find.</span></a></li>
+</ul>
+<p>For a study, add three habits to what that module covers:</p>
 <ul>
-  <li><strong>One place for the project's papers.</strong> Keep every paper you may cite together, for example in one collection in a reference manager. The reference list and your reading notes carry over to the design stage.</li>
-  <li><strong>Claims that nothing exists.</strong> When the model reports that no one has studied your question, treat it as a reason to search further. A gap in the literature is established by the search.</li>
-  <li><strong>Return to your question.</strong> Reading changes what you want to ask. Revise your notes from the first stage before you move to the design.</li>
+  <li><strong>Keep the project's papers in one place</strong>, such as a collection in a reference manager. The reference list and your reading notes carry over to the design stage.</li>
+  <li><strong>Check claimed literature gaps in PubMed yourself.</strong> Models miss relevant papers and search with narrow terms, so treat "no one has studied this" as a prompt to run a broader search.</li>
+  <li><strong>Go back to your question.</strong> Reading changes what you want to ask, so revise your first-stage notes before you move on to the design.</li>
 </ul>
 
 <h2 id="design">Study design</h2>
-<p>With your notes and your reading in hand, bring both to the model. Ask for four things:</p>
+<p>Once you've written your notes and summarized what you read, bring both into Microsoft Copilot. Ask it to:</p>
 <ul>
-  <li>your notes organized into an outline by subtopic</li>
-  <li>the promising ideas expanded</li>
-  <li>ways to collect the data</li>
-  <li>what you have missed, and difficulties with the plan that you may be unaware of</li>
+  <li>organize your notes into an outline by subtopic</li>
+  <li>expand on the strongest ideas</li>
+  <li>suggest ways to collect the data</li>
+  <li>flag blind spots, threats to validity, and feasibility problems you may have overlooked</li>
 </ul>
-<div class="exchange"><div class="who"><span>Outline and critique · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Below are my notes on a study I am planning and a summary of what I have read so far.
+<div class="exchange"><div class="who"><span>Outline and critique · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Below are my notes on a study I'm planning and a summary of what I've read so far.
 
 First, organize my notes into an outline by subtopic, using only what I wrote.
 
 Then, in separate sections:
 1. Expand on the ideas that look most promising.
 2. Suggest ways to collect the data.
-3. Review the plan as a skeptical methodologist would. List what I have missed, the threats to validity, and practical problems I may be unaware of.
+3. Review the plan as a skeptical methodologist would. List what I've missed, the threats to validity, and practical problems I may have overlooked.
 
 Ask me questions where my notes are unclear.
 
 [Paste your notes and reading summary here]</pre></div></div>
-<h3 id="judge">Apply your own judgment</h3>
-<p>The model's suggestions are raw material. What turns them into a sound design is what you bring to them: your judgment, your taste, your knowledge of the field, and your experience in your own setting. You answer for every choice in the study, including the ones the model proposed, so weigh each suggestion before it goes into the plan.</p>
+
+<h3 id="judge">Evaluating the model's suggestions</h3>
+<p>Copilot will hand back more ideas than one study can use, each stated with the same confidence. Choosing among them takes your judgment, taste, knowledge, and experience, and you're responsible for every choice in the study, including the ones the model suggested. Four checks help.</p>
 <ul>
-  <li><strong>Judgment.</strong> Decide which suggestions serve the question you set out to answer and which would pull the study away from it.</li>
-  <li><strong>Taste.</strong> Prefer the simplest design that answers the question well. The model tends to add outcomes, subgroups, and instruments, and a focused study is usually the stronger one.</li>
-  <li><strong>Knowledge.</strong> Hold each suggestion against what you know of the literature and the methods of your field. Check any fact it depends on, such as a validated instrument or a published method, against its source.</li>
-  <li><strong>Experience.</strong> Ask whether it will work here: with these patients or learners, this data system, and the time and help you have.</li>
+  <li><strong>Keep the scope focused.</strong> Models tend to add extra outcomes, subgroups, and instruments. A simpler design is usually the stronger one.</li>
+  <li><strong>Verify methods and instruments against primary sources.</strong> If a suggestion depends on a validated scale or a published method, open the source and confirm it.</li>
+  <li><strong>Test it against your setting.</strong> Will it work with your patients or learners, your data system, your timeline, and your team?</li>
+  <li><strong>Keep only methods you can explain yourself.</strong> Ask the model to walk you through anything unfamiliar. You'll need to defend every choice to a mentor or a reviewer.</li>
 </ul>
-<p>Keep what passes and reject the rest. When you do not understand a suggestion, ask the model to explain it before you decide, and leave out any method you are unable to explain yourself.</p>
-<p>Revise the plan with what you kept, and gather more information where the critique exposed a gap, before you settle on a design. The revised plan is also what you bring to your mentor and a statistician, who know your setting.</p>
+<p>Revise the plan with what you kept, and fill any gaps the critique exposed, before you settle on a design. Then take the revised plan to your mentor and a statistician.</p>
 
 <h3>Reporting guideline</h3>
-<p>Once the design is chosen, find its reporting guideline and plan against it before the work begins: CONSORT for randomized trials, STROBE for observational studies, PRISMA for systematic reviews, SQUIRE for quality improvement. Ask the model which guideline fits, then download the current checklist from the <a href="https://www.equator-network.org/">EQUATOR Network</a>, since the model may recall an older version.</p>
+<p>Once you settle on a design, find its reporting guideline and plan against it before the work begins: CONSORT for randomized trials, STROBE for observational studies, PRISMA for systematic reviews, SQUIRE for quality improvement. Ask the model which guideline fits, then download the current checklist from the <a href="https://www.equator-network.org/">EQUATOR Network</a>, since the model may remember an older version.</p>
 <div class="exchange"><div class="who"><span>Plan against the checklist · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the [STROBE] checklist and my study plan. Go through the checklist item by item. For each item, tell me whether my plan already covers it, and what I need to decide or collect now so that I can report it later.</pre></div></div>
 
-<h3>Skeleton</h3>
-<p>Have the model lay out a skeleton of the manuscript and the abstract from the checklist: the headings, and a line on what each section will contain. Fill in the specifics as the study proceeds.</p>
+<h3>Manuscript skeleton</h3>
+<p>Have the model lay out a skeleton of the manuscript and the abstract from the checklist: the headings and a line on what each section will contain. Fill in the specifics as the study proceeds.</p>
 
 <h2 id="proposal">IRB protocol and grant application</h2>
-<p>The literature search and the design supply most of what these documents need. The model can help turn them into a draft.</p>
-<ul>
-  <li><strong>Say what the document is for.</strong> Give the purpose, the goals, the audience, the length limits, and the style, as <a href="../core/context.html">Giving the model context</a> describes.</li>
-  <li><strong>Show your writing.</strong> Attach a sample or two of your own. If you write these often, a writing skill for medical research saves repeating the instructions. See <a href="../core/going-deeper.html">Skills</a>.</li>
-  <li><strong>Keep only what you have read, understand, and need.</strong> Cut any passage that is longer than its job requires.</li>
-</ul>
-<p>Before you use AI on a protocol or a consent document, consult your local IRB's guidelines to learn whether it is permitted. Plan to disclose the AI use in either document. <a href="#disclosure">Disclosure, authorship, and peer review</a> covers the rules of funders and journals.</p>
+<p>Your literature search and design supply most of what these documents need, and the model can help turn them into a draft. Tell it what the document is for: the purpose, the audience, the length limits, and the style. <a href="../core/context.html">Giving the model context</a> has more on this. Attach a sample or two of your own writing. If you write these often, a writing skill for medical research saves you from repeating the instructions (see <a href="../core/going-deeper.html">Skills</a>).</p>
+<p>Cut filler, and keep only what you've read, understand, and need to make your case. Check your local IRB's policy before using AI on a protocol or consent form, and plan to disclose any AI use in your submission. <a href="#disclosure">Disclosure, authorship, and peer review</a> covers funder and journal rules.</p>
 
 <h2 id="analysis">Analysis</h2>
-<p>The model can write statistical syntax from a description of your variables, with no data in the chat. Give it the variable names, types, and coding, name your software, and run the syntax where the data is stored.</p>
-<div class="exchange"><div class="who"><span>Syntax from variable names · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I am analyzing a dataset in [R / Stata / SPSS]. The data stays with me. The variables are:
+<p>Describe your variable names, types, and coding, name your software, and have Copilot write the statistical syntax while the dataset stays where it is. Run the code yourself where the data is stored.</p>
+<div class="exchange"><div class="who"><span>Syntax from variable names · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I'm analyzing a dataset in [R / Stata / SPSS]. The data stays with me. The variables are:
 [name, type, and coding for each]
 
 Write syntax to [describe the analysis]. Comment each step so I can follow it, state the assumptions of each test, and tell me which output to check.</pre></div></div>
-<ul>
-  <li><strong>Plan before the data.</strong> Ask the model to help draft the analysis plan and to explain the reasoning behind the sample size. Review both with a statistician.</li>
-  <li><strong>Check the output.</strong> Recompute two or three values another way, as in the table under <a href="../core/iteration.html">Iterate and verify</a>.</li>
-  <li><strong>Have a statistician verify the final analysis.</strong> Syntax that runs without an error can still apply the wrong test or break an assumption. A statistician confirms the method and the results before they go into a manuscript.</li>
-</ul>
+<p>The model can also help you draft the analysis plan and explain the reasoning behind a sample size before any data comes in. Once you have output, spot-check it by recomputing two or three values another way, as in the table under <a href="../core/iteration.html">Iterate and verify</a>.</p>
+<p>Bring in a statistician twice: to review the plan and the sample size before you start, and to verify the final analysis before it goes into a manuscript. Code that runs without an error can still apply the wrong test or violate an assumption.</p>
 
 <h2 id="manuscript">Manuscript and abstract</h2>
-<p>Think through your results, what you learned, and your conclusions first. How much the model does after that is your choice. The options run from no AI at all to a full draft.</p>
+<p>Work through your results and conclusions yourself first. After that, decide how much you want the model involved. The options run from no AI at all to a full draft.</p>
 <div class="table-wrap">
 <table>
   <thead><tr><th scope="col">Option</th><th scope="col">What the model does</th><th scope="col">What it asks of you</th></tr></thead>
   <tbody>
     <tr><td><strong>Write it yourself</strong></td><td>Nothing</td><td>The writing, start to finish</td></tr>
-    <tr><td><strong>Write it yourself, then ask for a proofread</strong></td><td>Proofreads your text and suggests changes for you to consider</td><td>A decision on each suggestion. The words stay yours.</td></tr>
-    <tr><td><strong>Have the model draft it</strong></td><td>Writes a draft from the material and instructions you supply</td><td>Careful planning, full context, specific instructions, and then substantial editing and revision</td></tr>
+    <tr><td><strong>Write it yourself, then ask for a proofread</strong></td><td>Proofreads your text and suggests changes</td><td>A decision on each suggestion. The words stay yours.</td></tr>
+    <tr><td><strong>Have the model draft it</strong></td><td>Writes a draft from your material and instructions</td><td>Detailed notes up front, clear constraints, and substantial editing afterward</td></tr>
   </tbody>
 </table>
 </div>
 
 <h3>Proofreading</h3>
-<p>Ask for a list of suggested changes with the reason for each, so that every edit is yours to accept or reject.</p>
+<p>Ask for a list of suggested changes with the reason for each, so you decide on every edit.</p>
 <div class="exchange"><div class="who"><span>Proofread as a list of changes · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Proofread the attached manuscript and leave the text as it is. Give me a numbered list of suggested edits: the original wording, the suggested wording, and the reason. Then list any number in the text that differs from the tables, and any sentence whose citation I should check against the source.</pre></div></div>
 
-<h3 id="model-draft">A draft from the model</h3>
-<p>Use this option with caution, and plan to edit and revise the draft substantially. A usable draft depends on what you give the model before it writes:</p>
+<h3 id="model-draft">Drafting with the model</h3>
+<p>Use this option with caution. A usable draft depends on what you give the model before it writes:</p>
 <ul>
   <li>the reporting guideline and the skeleton built from it</li>
   <li>your content: the literature notes, the project description, the methods as carried out, and the results</li>
@@ -244,24 +232,24 @@ Write syntax to [describe the analysis]. Comment each step so I can follow it, s
 <div class="exchange"><div class="who"><span>Draft one section · Microsoft Copilot</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the [STROBE] checklist, the journal's author guidelines, my manuscript skeleton, my results tables, and my notes on what the results mean and what I conclude.
 
 Draft the [Discussion] section. Use only the attached material, and follow my conclusions as I wrote them. Mark with [CHECK] any sentence that goes beyond my notes. Keep it under [number] words, in the style of the attached sample of my writing.</pre></div></div>
-<p>Then review every sentence, and edit and revise until the text reads as yours. Compare each number with your tables and each cited claim with its source, and cut anything you would be unable to explain to a reviewer. Journals and funders may screen submissions for AI-written text, as <a href="#detection">Watermarks and AI detectors</a> explains.</p>
+<p>Then go through the draft sentence by sentence and rewrite until it reads as yours. Check each number against your tables and each cited claim against its source, and cut anything you couldn't explain to a reviewer. Journals and funders may screen submissions for AI-written text, which <a href="#detection">Watermarks and AI detectors</a> covers.</p>
 
 <h2 id="disclosure">Disclosure, authorship, and peer review</h2>
-<p>Make disclosure your default. Whenever AI helped with work you submit, say so and say how, whether or not the recipient asks. Then follow the specific guidelines of whoever receives the work, since each sets its own requirements for what to report and where.</p>
+<p>Default to disclosing AI use. Whenever AI helped with work you submit, state what you used and how, even when a form doesn't ask. Beyond that, follow the specific policy of the journal, funder, or IRB receiving the work.</p>
 <ul>
-  <li><strong>Journals.</strong> The <a href="https://www.icmje.org/recommendations/">ICMJE recommendations</a> ask authors to disclose how AI was used, exclude AI tools from authorship, and hold the authors responsible for everything in the paper. Read the instructions of the journal or conference you are submitting to.</li>
+  <li><strong>Journals.</strong> The <a href="https://www.icmje.org/recommendations/">ICMJE recommendations</a> ask authors to disclose how they used AI, exclude AI tools from authorship, and hold authors responsible for everything in the paper. Read the instructions for the journal or conference you're submitting to.</li>
   <li><strong>Funders.</strong> NIH notice <a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html">NOT-OD-25-132</a> states that applications, or sections of them, substantially developed by AI will not be considered the applicant's original ideas.</li>
-  <li><strong>Your IRB.</strong> Consult your local IRB's guidelines on AI use before you draft a protocol or a consent document with it, and disclose the use in your submission.</li>
-  <li><strong>Peer review.</strong> A manuscript or grant you are reviewing is confidential, so it stays out of AI tools. NIH prohibits its reviewers from using generative AI on applications (<a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149</a>).</li>
+  <li><strong>Your IRB.</strong> Check your local IRB's policy on AI use before you draft a protocol or consent form with it.</li>
+  <li><strong>Peer review.</strong> A manuscript or grant you're reviewing is confidential, so keep it out of AI tools. NIH prohibits its reviewers from using generative AI on applications (<a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html">NOT-OD-23-149</a>).</li>
 </ul>
 
 <h3 id="detection">Watermarks and AI detectors</h3>
-<p>These rules exist to keep reviewers from being flooded with submissions that AI produced from start to finish. Journals and funders may check what they receive with two kinds of tool.</p>
+<p>These rules exist to keep reviewers from being flooded with submissions that AI produced from start to finish. Journals and funders may check what they receive with two types of tools.</p>
 <ul>
-  <li><strong>Watermarks.</strong> Since August 2026, newer Claude models add a statistical watermark to the text they write, and Anthropic reports that other major developers are adding their own. The mark is invisible to a reader. It sits in the words Claude chose, so a draft Claude wrote carries it, while a light proofread of your own text may leave too little to detect. Detection requires Anthropic's tool, which is in private preview for eligible organizations such as regulators, researchers, and educational organizations. <a href="https://www.anthropic.com/news/claude-text-watermark">Anthropic's announcement</a> has the details.</li>
-  <li><strong>AI detectors.</strong> Other tools estimate AI authorship from the style of the writing, and a publisher may run submissions through one. NIH states that it uses detection technology on applications. These tools flag human writing as well: in a 2023 study, seven detectors labeled more than half of a set of TOEFL essays by non-native English writers as AI-generated (Liang et al., <em>Patterns</em>, <a href="https://doi.org/10.1016/j.patter.2023.100779">doi:10.1016/j.patter.2023.100779</a>).</li>
+  <li><strong>Watermarks.</strong> Since August 2026, newer Claude models add a statistical watermark to the text they write, and Anthropic reports that other major developers are adding their own. A reader can't see it. The mark sits in the words Claude chose, so a draft Claude wrote carries it, while a light proofread of your own text may leave too little to detect. Detection takes Anthropic's tool, which is in private preview for eligible organizations such as regulators, researchers, and educational organizations. <a href="https://www.anthropic.com/news/claude-text-watermark">Anthropic's announcement</a> has the details.</li>
+  <li><strong>AI detectors.</strong> Other tools estimate AI authorship from writing style, and a publisher may run submissions through one. NIH states that it uses detection technology on applications. These tools also flag human writing: in a 2023 study, seven detectors labeled more than half of a set of TOEFL essays by non-native English writers as AI-generated (Liang et al., <em>Patterns</em>, <a href="https://doi.org/10.1016/j.patter.2023.100779">doi:10.1016/j.patter.2023.100779</a>).</li>
 </ul>
-<p>For your own work, this is a reason for caution with the option of having the model <a href="#model-draft">draft the manuscript</a>. Plan to edit and revise that draft substantially, so that the submitted text carries your judgment and your wording, and disclose where AI helped.</p>
+<p>For manuscripts and grants, this is one reason a light proofread of your own writing carries less risk than submitting a section the model drafted.</p>
 
 <h2>See it in practice</h2>
 <ul class="cards">
