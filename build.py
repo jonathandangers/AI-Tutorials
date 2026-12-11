@@ -56,7 +56,8 @@ PAGES = [
     ("topics/clinical.html", "Clinical questions and patient communication", "Clinical and patient use", "topics", "", "pulse"),
     ("topics/teaching.html", "Teaching", "Teaching", "topics", "hidden", "book"),
     ("topics/learning.html", "Your own learning", "Your own learning", "topics", "hidden", "route"),
-    ("topics/research.html", "Research", "Research", "topics", "hidden", "flask"),
+    ("topics/research.html", "Research", "Research", "topics", "", "flask"),
+    ("topics/literature-search.html", "Literature search", "Literature search", "topics", "", "research"),
     ("topics/operations.html", "Operations", "Operations", "topics", "hidden", "table"),
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
