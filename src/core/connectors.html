@@ -7,12 +7,15 @@
     <li>A connector gives the model access to one service and the actions that service allows.</li>
     <li>Research connectors such as PubMed and Consensus search the literature, so answers start from real papers.</li>
     <li>Connectors follow the data rules. A personal AI account connected to a KUMC system is still a personal account.</li>
+    <li>A scheduled task runs a prompt on a timetable you set. It needs a connector only to reach another service.</li>
   </ul>
 </div>
 
 <h2>What a connector does</h2>
 <p>Copying and pasting works well when you are starting out. A connector removes that step: the model can read from, and sometimes write to, the place where your material already lives. You turn connectors on in the tool's settings, one service at a time, and the service asks you to approve the access.</p>
 <p>With a connector in place you can ask in plain language for things that used to take several steps: find a file, summarize a folder, search the literature on a question, or add an entry to a database.</p>
+<p>The connectors on this page are for personal AI accounts. Microsoft Copilot at KUMC does not currently offer them.</p>
+<a class="demo-btn" href="{{pre}}assets/demo-connectors.mp4" data-title="Connectors: adding PubMed and running a literature search"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:41</span></a>
 
 <h2>Connectors worth knowing about</h2>
 <div class="table-wrap">
@@ -34,8 +37,24 @@
 <h2>Retrieval still needs checking</h2>
 <p>A connector grounds the answer in a real source, which makes invented citations much less likely. The model can still choose the wrong paper or misstate a finding. Open the link and compare the summary with the abstract, as described in <a href="{{pre}}core/iteration.html">Iterate and verify</a>.</p>
 
+<h2 id="scheduled">Scheduled tasks</h2>
+<p>A scheduled task is a prompt the model runs on a timetable you set, with no chat open. It has two parts: the instruction and the schedule. Scheduling and connectors are separate features. A task needs a connector only when it has to reach another service, as the weekly literature search does: PubMed for the search and mail for the delivery.</p>
+<p>Run a task by hand until the result is what you want, then put it on a schedule. Tasks that suit this:</p>
+<ul>
+  <li>A literature search every Monday on the topics you teach</li>
+  <li>A digest of journal and society emails twice a week</li>
+  <li>A quiz from your own material, sent on the days you choose</li>
+  <li>A reminder that arrives with the material already prepared</li>
+</ul>
+<p>Write the instruction with enough detail for the model to do what you ask without you present: what to look for, how much to send, what each item includes, and where to deliver it. Set a ceiling such as "up to 5", so a quiet week produces a short message.</p>
+<p>Start with tasks whose output comes back to you for review. Tasks that send messages to other people or change files on their own can wait until you trust the workflow.</p>
+<p>Every task has to follow the <a href="{{pre}}core/start-here.html#data">data rules</a>. On a personal AI account, schedule work on public information only.</p>
+<a class="demo-btn" href="{{pre}}assets/demo-scheduled-tasks.mp4" data-title="Scheduled tasks: a weekly PubMed search sent by email"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:45</span></a>
+
 <h2>See it in practice</h2>
 <ul class="cards">
+  <li><a href="{{pre}}examples/pubmed-scout.html">{{icon:calendar}}<span class="kicker">Scheduled task</span><span class="title">PubMed scout</span><span class="desc">Weekly literature surveillance delivered to your inbox.</span></a></li>
+  <li><a href="{{pre}}examples/journal-digest.html">{{icon:mail}}<span class="kicker">Scheduled task</span><span class="title">Journal email digest</span><span class="desc">Journal and society emails condensed into one twice-weekly summary.</span></a></li>
   <li><a href="{{pre}}examples/consensus-search.html">{{icon:search}}<span class="kicker">Example</span><span class="title">Evidence search with Consensus</span><span class="desc">One clinical question, five papers, and what to check before using them.</span></a></li>
   <li><a href="{{pre}}examples/research-workshop.html">{{icon:folder}}<span class="kicker">Project home</span><span class="title">Research groups project home</span><span class="desc">OneDrive for the record, Copilot for instructions and skills, one short chat per task.</span></a></li>
 </ul>
