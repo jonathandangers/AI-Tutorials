@@ -50,7 +50,8 @@ PAGES = [
 
     ("core/models.html", "Models, reasoning, and usage", "Models and usage", "deeper", "", "gauge"),
     ("core/connectors.html", "Connectors", "Connectors", "deeper", "", "plug"),
-    ("core/going-deeper.html", "Skills, scheduled tasks, and file agents", "Skills and agents", "deeper", "", "blocks"),
+    ("core/going-deeper.html", "Skills", "Skills", "deeper", "", "blocks"),
+    ("core/on-your-computer.html", "AI that works on your computer", "On your computer", "deeper", "", "folder"),
 
     ("topics/clinical.html", "Clinical questions and patient communication", "Clinical and patient use", "topics", "", "pulse"),
     ("topics/teaching.html", "Teaching", "Teaching", "topics", "hidden", "book"),
