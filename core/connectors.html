@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=fbdd92e1">
+<link rel="stylesheet" href="../assets/site.css?v=7672e242">
 </head>
 <body class="guide">
 <div class="shell">
@@ -43,7 +43,7 @@
 <h2>What a connector does</h2>
 <p>Copying and pasting works well when you are starting out. A connector removes that step: the model can read from, and sometimes write to, the place where your material already lives. You turn connectors on in the tool's settings, one service at a time, and the service asks you to approve the access.</p>
 <p>With a connector in place you can ask in plain language for things that used to take several steps: find a file, summarize a folder, search the literature on a question, or add an entry to a database.</p>
-<p>The connectors on this page are for personal AI accounts. Microsoft Copilot at KUMC does not currently offer them.</p>
+<p>The examples on this page use personal AI accounts. Available connectors depend on the service and your account settings.</p>
 <a class="demo-btn" href="../assets/demo-connectors.mp4?v=cf085a1a" data-title="Connectors: adding PubMed and running a literature search"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:41</span></a>
 
 <h2>Connectors worth knowing about</h2>
@@ -60,7 +60,11 @@
 </table>
 </div>
 
-<div class="stop"><p><strong>Keep personal AI accounts disconnected from KUMC email, OneDrive, and SharePoint.</strong> Connecting them moves institutional information into a tool that is approved for public information only.</p></div>
+<h2 id="access">What you give a connector access to</h2>
+<p>Suppose you want an AI tool to summarize the journal alerts in your inbox. Your prompt may ask it to read five emails. The permission you grant the connector may allow it to read substantially more.</p>
+<p>Check the permissions when you connect a service. Find out whether the tool can read information, make changes, send messages, or delete files.</p>
+<p>Where available, limit access to the specific folders, accounts, or resources the task requires. Disconnect services you have stopped using.</p>
+<div class="stop"><p><strong>Keep personal AI accounts disconnected from KUMC email, OneDrive, SharePoint, and other institutional systems.</strong></p></div>
 <div class="note"><p><strong>Building a tool that uses health system data?</strong> A custom-built AI tool needs approval from the health system's Executive AI Steering Committee before use, the same as a purchased one. Ask before you build.</p></div>
 
 <h2>Retrieval still needs checking</h2>
@@ -76,7 +80,7 @@
   <li>A reminder that arrives with the material already prepared</li>
 </ul>
 <p>Write the instruction with enough detail for the model to do what you ask without you present: what to look for, how much to send, what each item includes, and where to deliver it. Set a ceiling such as "up to 5", so a quiet week produces a short message.</p>
-<p>Start with tasks whose output comes back to you for review. Tasks that send messages to other people or change files on their own can wait until you trust the workflow.</p>
+<p>Start with tasks that return information to you for review. For tasks that change records, publish content, or communicate with other people, build in an approval step and a way to recover from mistakes.</p>
 <p>Every task has to follow the <a href="../core/start-here.html#data">data rules</a>. On a personal AI account, schedule work on public information only.</p>
 <a class="demo-btn" href="../assets/demo-scheduled-tasks.mp4?v=8bd3240c" data-title="Scheduled tasks: a weekly PubMed search sent by email"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:45</span></a>
 

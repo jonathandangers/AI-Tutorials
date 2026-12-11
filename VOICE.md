@@ -18,11 +18,14 @@ Read this before writing or editing any page in `src/`.
 - Use work from academic medicine: building teaching sites and handouts, converting Word notes into visual HTML, keeping several documents in a project consistent, strategic planning, resident learning.
 - Avoid generic office examples (spreadsheet formulas, marketing copy) and outpatient-only tasks (prior authorizations, appeals).
 - Prefer a specific real detail to a general claim. Mark anything invented with an "Illustrative" label.
-- Public teaching material is the default example for personal AI accounts. Grants, unpublished research, learner evaluations, and anything from a real patient belong to KUMC tools in every example.
+- Public teaching material is the default example for personal AI accounts. Use an approved institutional environment for sensitive information. Follow institutional and program requirements for learner information and study-specific requirements for research. Use patient information only in tools and workflows approved for that purpose.
+- Describe Microsoft Copilot through KUMC as an option within approved uses. Distinguish account sign-in, Enterprise Data Protection, and permission for a particular use. Link to Start here for the details.
+- Distinguish discussing published findings from uploading licensed full text. When teaching agents or connectors, consider what they can access and what actions they can take.
+- Link to public guidance or name the internal resource. Keep guest-access links out of the repository.
 
 ## Terms
 - **LLM** for Claude, ChatGPT, Gemini, and Microsoft Copilot as a class; **the model** for what you talk to; **AI tool** for any product
-- **personal AI account** for an account the reader created; **KUMC tools** for anything behind the @kumc.edu sign-in
+- **personal AI account** for an account the reader created; **approved institutional environment** for a service authorized for the data and task in question
 - **Microsoft Copilot**, never "KUMC Copilot"
 - **chat**, not thread or conversation
 - **prompt** for what the reader types or says to the model, defined in Start here; "request" is fine as a plain synonym
