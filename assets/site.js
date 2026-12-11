@@ -59,18 +59,23 @@
     close.type = "button";
     close.className = "close";
     close.textContent = "Close";
-    close.addEventListener("click", function () { player.close(); });
+    // Stop the video at once on Close or a click outside. The dialog's own "close" event
+    // arrives a moment later, by which time another demo may already be open.
+    function stop() {
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+    }
+    function shut() { stop(); player.close(); }
+    close.addEventListener("click", shut);
     bar.appendChild(caption);
     bar.appendChild(close);
     player.appendChild(video);
     player.appendChild(bar);
     // A click on the dimmed area around the player lands on the dialog itself.
-    player.addEventListener("click", function (e) { if (e.target === player) player.close(); });
-    player.addEventListener("close", function () {
-      video.pause();
-      video.removeAttribute("src");
-      video.load();
-    });
+    player.addEventListener("click", function (e) { if (e.target === player) shut(); });
+    // Escape closes the dialog without passing through shut().
+    player.addEventListener("close", function () { if (!player.open) stop(); });
     document.body.appendChild(player);
   }
   document.querySelectorAll("a.demo-btn").forEach(function (a) {
