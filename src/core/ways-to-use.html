@@ -1,21 +1,12 @@
 <p class="eyebrow">Module {{num}}</p>
 <h1>Ways to use an LLM</h1>
 
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>AI adds value in two ways: efficiency on work you already do, and the opportunity to make things that were out of reach.</li>
-    <li>Common roles: thinking partner, tutor, organizer, writer, research assistant, builder.</li>
-    <li>Tell the model whether you want a finished product or want to learn the task yourself.</li>
-    <li>Ask for the output you need, which can be a file: a teaching page, a handout, a table, a quiz.</li>
-  </ul>
-</div>
-
 <h2 id="value">Efficiency and opportunity</h2>
-<p>AI tools add value in two different ways. Knowing which one you are after shapes what you ask for and how you judge the result.</p>
+<p>AI can save you time on repetitive tasks or let you do them more often. If you search the literature a few times a year to stay current on a topic, you could schedule that search to run every week.</p>
+<p>You can also take on projects you might have ruled out. What would you create if you could write code in seconds, produce your own videos, or call on a graphic designer or artist whenever you needed one?</p>
 <div class="compare">
   <div class="side strong">
-    <div class="label">Efficiency: make something easier</div>
+    <div class="label">Efficiency</div>
     <div class="result">
       <p><strong>Work you already do takes less time and effort.</strong></p>
       <ul>
@@ -26,7 +17,7 @@
     </div>
   </div>
   <div class="side strong">
-    <div class="label">Opportunity: make something new</div>
+    <div class="label">Opportunity</div>
     <div class="result">
       <p><strong>Work that was out of reach becomes possible.</strong></p>
       <ul>
@@ -37,58 +28,69 @@
     </div>
   </div>
 </div>
-<p class="small">The efficiency and opportunity framing is drawn from Nathaniel Whittemore (NLW), host of The AI Daily Brief podcast.</p>
-<p>Bring one project of either kind to the rest of this guide. Check the <a href="{{pre}}core/start-here.html#data">data rules</a> for what it involves, and plan anything larger with <a href="{{pre}}core/project-workflow.html">Running larger projects</a>.</p>
+<p class="small">Nathaniel Whittemore (NLW), host of <em>The AI Daily Brief</em>, describes these two uses as efficiency and opportunity.</p>
+<p>Choose a project to try as you work through the guide. Check the <a href="{{pre}}core/start-here.html#data">data rules</a> before sharing any material. For work that spans several chats, see <a href="{{pre}}core/project-workflow.html">Running larger projects</a>.</p>
 
 <h2 id="roles">Common ways to use an LLM</h2>
 <ul class="roles">
-  <li>{{icon:partner}}<h3>Thinking and strategy partner</h3><p>Brainstorm, pressure-test an idea, compare approaches, or look for blind spots in a plan before you commit to it.</p></li>
-  <li>{{icon:tutor}}<h3>Tutor and guide</h3><p>Ask it to teach you something new, or to guide you through a task while you do it. Keep asking follow-up questions until the unclear parts make sense.</p><a class="demo-btn" href="{{pre}}assets/demo-tutor-and-guide.mp4" data-title="Tutor and guide: asking how to make a mini website"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:48</span></a></li>
-  <li>{{icon:organizer}}<h3>Organizer for messy thinking</h3><p>Brain-dump by typing or voice. The model turns it into an outline, plan, email, or table, and you react and revise. <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a> shows how.</p></li>
-  <li>{{icon:writer}}<h3>Writer and editor</h3><p>Draft, shorten, restructure, or adapt a piece for a particular audience. You decide what is worth saying and whether it sounds like you.</p></li>
+  <li>{{icon:partner}}<h3>Thinking and planning</h3><p>Brainstorm, compare approaches, challenge assumptions, or look for gaps in a plan.</p></li>
+  <li>{{icon:tutor}}<h3>Tutoring and guidance</h3><p>Ask for an explanation at your level or for step-by-step help as you work through an unfamiliar task.</p><a class="demo-btn" href="{{pre}}assets/demo-tutor-and-guide.mp4" data-title="Tutor and guide: asking how to make a mini website"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:48</span></a></li>
+  <li>{{icon:organizer}}<h3>Organizing your thoughts</h3><p>Type or dictate your ideas in any order. Ask the model to group them by theme or suggest an outline. See <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a>.</p></li>
+  <li>{{icon:writer}}<h3>Writing and editing</h3><p>Start with your notes or a draft. Ask for help with organization, length, tone, or adapting the material for a different audience.</p></li>
   <li>{{icon:research}}<h3>Research and analysis assistant</h3><p>Search connected sources, synthesize papers, extract data, and critique reasoning.</p></li>
-  <li>{{icon:builder}}<h3>Builder and operator</h3><p>Create files, databases, presentations, websites, and small apps. With the right connections, it can also work inside the systems where your material lives.</p></li>
+  <li>{{icon:builder}}<h3>Builder and operator</h3><p>Create files, databases, presentations, websites, and your own personal apps. With the right connections, the model can also work in the tools you already use.</p></li>
 </ul>
 
 <h2 id="learning">Production or learning?</h2>
-<p>Decide at the start of a session which kind of work you are doing, and tell the model. Models default to production: they hand over answers unless you ask for coaching.</p>
+<p>Is your goal to produce something you’ll use or to get better at the task itself?</p>
+<p>You may want both on the same project. Decide which parts you need to practice. Handing those off to the model costs you the chance to develop a skill or keep it sharp.</p>
 <div class="compare">
   <div class="side strong">
     <div class="label">Production</div>
-    <div class="result">
-      <p><strong>You want a finished product you would sign.</strong> The model does much of the drafting. You shape it, push back, and check it against your standards before it goes anywhere. <a href="{{pre}}core/iteration.html">Iterate and verify</a> covers what checking involves.</p>
-    </div>
+    <div class="result"><p>Give the model your material and describe what you’d like it to make. Review each draft and tell the model what to change. It may take many rounds of revision before you have something you’d put your name on. See <a href="{{pre}}core/iteration.html">Iterate and verify</a>.</p></div>
   </div>
   <div class="side strong">
     <div class="label">Learning</div>
-    <div class="result">
-      <p><strong>You want to get better at the task itself.</strong> You do the work and the model coaches: it asks questions, gives hints, and critiques your attempt. Choose this when the effort is what builds the skill.</p>
-    </div>
+    <div class="result"><p>Make your own attempt first. Ask the model to question your reasoning, give feedback, and help you work through anything you don’t understand.</p></div>
   </div>
 </div>
 
+<h3>Journal club</h3>
+<div class="exchange"><div class="who"><span>Production · Slides</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here’s my analysis and outline for Wednesday’s journal club, along with a few examples of slide designs I like. Let’s turn my outline into a slide deck with a clean design and figures the back row can read. Show me at least three ways to present the main result. I’ll choose a direction before we work on the rest of the deck.</pre></div></div>
+<div class="exchange"><div class="who"><span>Learning · Critical appraisal</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I’d like to get better at critically appraising journal articles. Here are my thoughts on this week’s paper. Where is my reasoning weak? What did I miss? Let’s talk through those points one at a time, then discuss what I could do better next time.</pre></div></div>
+
 <section class="band warm">
 <h2>Learning mode for residents and students</h2>
-<p>In learning mode you have a very bright instructor who is available at any hour, never tires, and is willing to help with anything you bring. It can give feedback on everything you write, produce as many examples of a concept as you need, and build a quiz on any topic at the level you choose. That is a different use from "please do this for me," and for a resident or student it is usually the more valuable one.</p>
-<p>Some tools include a study or learning mode that sets this up for you. In any tool, a few sentences are enough:</p>
-<div class="exchange"><div class="who"><span>Oral-board drill</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Act as an oral boards examiner in emergency medicine. Give me one case at a time. Reveal findings only when I ask for them. Hold your feedback until I commit to a diagnosis and plan, then tell me what I missed and what an examiner would have wanted to hear.</pre></div></div>
-<div class="exchange"><div class="who"><span>Feedback on my own attempt</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I will write my assessment and plan first. Then tell me what is missing or weak, and ask me two questions that test whether I understand why. Leave the rewriting to me.</pre></div></div>
-<div class="exchange"><div class="who"><span>More examples, then a quiz</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Explain acid-base compensation with three worked examples of increasing difficulty. Then quiz me with five questions, one at a time, and give a hint before the answer.</pre></div></div>
+<p>With an AI tutor, you can spend an entire session on the one step you don’t understand. It’s available at any hour and won’t get tired or impatient if you ask the same question five different ways.</p>
+<p>Tell it where you’re getting stuck. It can tailor the explanation to your level and give you as many examples and practice problems as you want.</p>
+<p>Some tools have a study mode. You can also use the prompts below in a regular chat.</p>
+<div class="exchange"><div class="who"><span>Oral exam practice · Ankle injuries</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Quiz me on when to order ankle radiographs. Use only variants 1 and 2 of the linked ACR criteria. If you can’t read them, stop and tell me.
+
+Give me a fictional adult case that fits one variant. Start with the chief complaint and reveal findings as I ask. Once I explain my imaging decision, critique my reasoning and point me to the relevant row in the table.
+
+https://acsearch.acr.org/list/GenerateAppendixPDF?PanelName=Musculoskeletal&amp;TopicId=94</pre></div></div>
+<p>Check your answer against the <a href="https://acsearch.acr.org/list/GenerateAppendixPDF?PanelName=Musculoskeletal&amp;TopicId=94" target="_blank" rel="noopener noreferrer">American College of Radiology’s <em>Acute Trauma to the Ankle</em>, variants 1 and 2</a>.</p>
+<div class="exchange"><div class="who"><span>Feedback on my own attempt</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Give me a fictional case and let me write the assessment and plan. Then tell me what is missing or unclear. Ask me two questions about my reasoning. Leave the rewriting to me.</pre></div></div>
+<div class="exchange"><div class="who"><span>More examples, then a quiz</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Teach me acid-base compensation with three worked examples of increasing difficulty. Then quiz me with five questions, one at a time. Wait for my answer. If I get stuck, give me a hint and let me try again.</pre></div></div>
 </section>
 
 <h2>What you can ask it to make</h2>
-<p>A chat reply is one kind of output. The same request can end in a file you can open, share, or publish.</p>
+<p>An <strong>output</strong> is anything the model produces, from a reply in the chat to a file you can open and edit. Tell the model what you want to make, who will use it, and how. For example, “Turn my lecture notes into a one-page PDF that interns can print and carry on shift.”</p>
 <ul class="roles outputs">
   <li>{{icon:image}}<h3>Teaching pages</h3><p>A visual HTML page built from your Word lecture notes, an interactive case, or a topic hub that links several lectures.</p></li>
-  <li>{{icon:file}}<h3>Handouts</h3><p>A one-page reference for a rotation, a pocket card, or a plain-language patient handout.</p></li>
-  <li>{{icon:slides}}<h3>Slides</h3><p>A slide outline with speaker notes, built from a chapter or your own outline.</p></li>
-  <li>{{icon:quiz}}<h3>Quizzes</h3><p>Board-style questions with explanations, written from material you supply.</p></li>
-  <li>{{icon:table}}<h3>Structured tables</h3><p>A comparison of guidelines, a summary of papers, or a curriculum map.</p></li>
+  <li>{{icon:file}}<h3>Handouts</h3><p>A pocket card for interns or a plain-language handout for patients.</p></li>
+  <li>{{icon:slides}}<h3>Slides</h3><p>A slide deck with speaker notes based on your lecture outline.</p></li>
+  <li>{{icon:quiz}}<h3>Quizzes</h3><p>Questions based on your teaching material, with explanations for each answer choice.</p></li>
+  <li>{{icon:table}}<h3>Structured tables</h3><p>A comparison of guidelines or a curriculum map.</p></li>
   <li>{{icon:calendar}}<h3>Planning documents</h3><p>A project description, a timeline, an agenda, or a meeting summary.</p></li>
   <li>{{icon:blocks}}<h3>Working tools</h3><p>A tracking database, a small website, or a scheduled literature search.</p></li>
 </ul>
-<p>Converting material from one format to another is a strong use. A dense Word document can become a page with headings, diagrams, and a quiz without changing the content.</p>
+<!-- Replace this note with a demo-btn link when the Claude recording is available. -->
+<div class="note"><p><span class="badge placeholder">Coming soon</span> <strong>Video demo</strong> · From Word notes to a PowerPoint presentation in Claude</p></div>
 
-<h3 id="options">Ask for options before you commit</h3>
-<p>Before the model builds anything, ask for several mockups or options and choose among them. Comparing three rough versions takes a few minutes and shows you what you want. This matters most at the start of a large project, where a change of direction later costs far more.</p>
-<div class="exchange"><div class="who"><span>Ask for mockups first</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Before you build anything, show me three different mockups for this: [what you are making]. Keep each one rough so I can compare them. Tell me what each does well and where it falls short, then wait for my choice.</pre></div></div>
+<h3 id="options">Compare a sample before building the rest</h3>
+<p>It’s quicker to revise two slides than to rebuild an entire deck. For slides or a website, compare a few layouts using the same material. Look at the design, the order of information, and how much fits comfortably on each screen.</p>
+<p>For a long document, compare outlines for organization and a few sample paragraphs for style and tone.</p>
+<div class="exchange"><div class="who"><span>Compare three layouts</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I’m building a mobile site on orthopedic injuries for EM interns. Each page has a case, an imaging question, an explanation, and a quiz.
+
+Sketch three phone layouts for my ankle injury case. Show the explanation only after the intern answers. How much would you put on the first screen of each? Wait for my choice before building.</pre></div></div>
