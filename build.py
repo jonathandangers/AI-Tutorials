@@ -85,6 +85,7 @@ GROUPS = [
 
 # 24x24 line icons, drawn in currentColor.
 ICONS = {
+    "northeast": '<path d="M5 19 19 5M6 5h13v13"/>',
     "compass": '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
     "grid": '<rect x="3" y="5" width="5" height="5" rx="1"/><rect x="9.5" y="5" width="5" height="5" rx="1"/><rect x="16" y="5" width="5" height="5" rx="1"/><rect x="3" y="14" width="5" height="5" rx="1"/><rect x="9.5" y="14" width="5" height="5" rx="1"/><rect x="16" y="14" width="5" height="5" rx="1"/>',
     "layers": '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
@@ -137,7 +138,7 @@ def nav_html(current: str) -> str:
     pre = prefix_for(current)
     parts = [
         f'<a class="nav-cta" href="{ELECTIVE_URL}"><span class="k">Resident?</span>'
-        '<span class="t">Explore the AI elective</span><span class="arr" aria-hidden="true">&#8599;</span></a>'
+        f'<span class="t">Explore the AI elective</span>{icon("northeast", "arr")}</a>'
     ]
     for gkey, glabel, numbered in GROUPS:
         items = [p for p in PAGES if p[3] == gkey and p[4] != "hidden"]
