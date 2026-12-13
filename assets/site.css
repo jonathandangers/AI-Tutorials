@@ -409,6 +409,7 @@ footer.site { margin-top: 3rem; font-size: var(--step--1); color: var(--muted); 
 .nav-cta .k { grid-column: 1; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper-ink); }
 .nav-cta .t { grid-column: 1; font-weight: 700; line-height: 1.25; }
 .nav-cta .arr { grid-column: 2; grid-row: 1 / span 2; font-size: 1.15rem; }
+.nav-cta svg.arr { width: 1em; height: 1em; }
 .nav-cta:hover { background: var(--cream-soft); color: var(--navy-deep); }
 
 .hero-cta { margin-top: 1.25rem; }
@@ -556,6 +557,63 @@ footer.site .disclaimer { display: block; margin-top: 0.4rem; max-width: 46rem; 
 .glance6 li strong { display: block; color: var(--navy-deep); line-height: 1.3; }
 .glance6 li span { display: block; font-size: 0.86rem; color: var(--muted); line-height: 1.35; margin-top: 0.15rem; }
 .glance6 .again { margin: 0.8rem 0 0; font-family: var(--font-mono); font-size: 0.78rem; color: var(--copper-ink); }
+
+/* Use the available figure width, including when the sidebar takes up space. */
+.research-flow { container-type: inline-size; }
+.research-steps { display: none; }
+@container (max-width: 40rem) {
+  .research-flow .scroll { display: none; }
+  .research-steps {
+    display: block; margin: 0; padding: 0; list-style: none;
+    font-size: 1rem; line-height: 1.4; counter-reset: stage;
+  }
+  .research-steps li {
+    position: relative; counter-increment: stage; margin: 0; padding: 0.85rem 0.9rem 0.85rem 3.25rem;
+    background: var(--cream-soft); border-radius: 6px;
+  }
+  .research-steps li:first-child { background: var(--sheet); }
+  .research-steps li:nth-child(2) { background: var(--ice); }
+  .research-steps li + li { margin-top: 0.85rem; }
+  .research-steps li:nth-child(n+3):not(:last-child) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+  .research-steps li:nth-child(n+4) {
+    margin-top: 0; border-top: 1px solid var(--tan); border-top-left-radius: 0; border-top-right-radius: 0;
+  }
+  .research-steps li::before {
+    content: counter(stage); position: absolute; left: 0.75rem; top: 0.85rem; z-index: 1;
+    width: 1.75rem; height: 1.75rem; display: grid; place-items: center;
+    border-radius: 50%; background: var(--nav-bg); color: var(--nav-fg); font: 700 0.95rem var(--font-mono);
+  }
+  .research-steps li:not(:last-child)::after {
+    content: ""; position: absolute; left: 1.625rem; top: 2.6rem; bottom: -0.95rem; border-left: 1px solid var(--peri-ink);
+  }
+  .research-steps li:nth-child(-n+2)::after { bottom: -1.75rem; }
+  .research-steps strong { display: block; font: 700 1.08rem/1.4 var(--font-display); }
+  .research-steps .setting, .research-steps .route {
+    display: block; color: var(--copper-ink); font: 600 0.86rem/1.35 var(--font-display); margin-bottom: 0.35rem;
+  }
+  .research-steps .route { margin: 0.4rem 0 0; }
+  .research-steps .feedback, .research-steps .carry {
+    display: block; margin-top: 0.5rem; font: 500 0.9rem/1.4 var(--font-display); color: var(--navy-deep);
+  }
+  .research-steps .feedback svg {
+    display: inline-block; vertical-align: middle; margin-right: 0.4rem; width: 1.1rem; height: 1.1rem;
+    min-width: 0; stroke: currentColor; stroke-width: 1.8; fill: none; stroke-linecap: round; stroke-linejoin: round;
+  }
+}
+
+/* Keep each clinical tool with its use on a phone. */
+@media (max-width: 40rem) {
+  .clinical-tools { border: 0; overflow: visible; }
+  .clinical-tools table, .clinical-tools tbody, .clinical-tools tr, .clinical-tools td {
+    display: block; min-width: 0; width: 100%;
+  }
+  .clinical-tools thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .clinical-tools tr { border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+  .clinical-tools tr + tr { margin-top: 0.85rem; }
+  .clinical-tools tr td { border: 0; padding: 0.7rem 0.9rem; line-height: 1.45; font-size: 1rem; }
+  .clinical-tools tr td:first-child { background: var(--head-bg); font-family: var(--font-display); }
+  .clinical-tools tr td:last-child { background: var(--paper); }
+}
 
 /* ---------- data-rule tiles on a phone: one card per kind of information ---------- */
 .rules td .lab { display: none; }
