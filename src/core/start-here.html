@@ -4,58 +4,59 @@
 <div class="pocket">
   <p class="eyebrow">Pocket card</p>
   <ul>
-    <li>Claude, ChatGPT, and Gemini are available through personal AI accounts. Microsoft Copilot is available through your KUMC account.</li>
-    <li>Keep personal AI accounts to public information. For sensitive information, use an institutional tool approved for the work you are doing.</li>
-    <li>Write a prompt the way you would explain a task to a colleague. Ask the model for help when you are unsure how to proceed.</li>
-    <li>Verify what you use, and hold what you share to your own standard.</li>
+    <li>Use personal AI accounts for public information only.</li>
+    <li>Microsoft Copilot is available through KUMC for approved institutional uses.</li>
+    <li>Describe what you want in plain language.</li>
+    <li>Check the quality and accuracy of anything you share.</li>
   </ul>
 </div>
 
 <h2 id="tools">LLMs and accounts</h2>
-<p>Each tool in this guide is built on a large language model, or LLM: software trained on a very large body of text. You type or talk to it in plain language and it composes a reply. The reply can be an answer, a draft, a summary, a table, or a working web page.</p>
-<p>Each company releases a new version of its LLM, called a model, a few times a year. This guide calls what you are talking to <strong>the model</strong>. Most tools offer a faster model and a more capable one. The default is a reasonable place to begin, and <a href="{{pre}}core/models.html">Models, reasoning, and usage</a> covers the choice.</p>
-<p>Three of the four LLMs here are used through a <strong>personal AI account</strong>, one you sign up for yourself. The fourth, Microsoft Copilot, comes through KUMC.</p>
+<p>A <strong>large language model</strong> (LLM) is a type of AI trained on large amounts of text. It uses patterns in language to generate a response to what you type or say. For example, it can explain a concept, summarize a paper, or suggest ways to teach a case.</p>
+<p>Many AI assistants use LLMs. Three leading options for personal use are <strong>ChatGPT</strong> from OpenAI, <strong>Claude</strong> from Anthropic, and <strong>Gemini</strong> from Google.</p>
+<p>Your KUMC Microsoft 365 account also gives you access to <strong>Microsoft Copilot</strong>, Microsoft’s AI assistant.</p>
+<p>Start with the default model. For help choosing a model, see <a href="{{pre}}core/models.html">Models, reasoning, and usage</a>.</p>
 <div class="accounts">
   <section class="acct">
-    <header><h3>Personal AI account</h3><p>You sign up yourself</p></header>
+    <header><h3>Personal AI account</h3><p>Create your own account</p></header>
     <ul class="acct-tools">
       <li><strong>Claude</strong><span>Anthropic</span><a href="https://claude.ai">claude.ai</a></li>
       <li><strong>ChatGPT</strong><span>OpenAI</span><a href="https://chatgpt.com">chatgpt.com</a></li>
       <li><strong>Gemini</strong><span>Google</span><a href="https://gemini.google.com">gemini.google.com</a></li>
     </ul>
     <p class="acct-use public"><span class="glyph" aria-hidden="true">!</span>Public information only</p>
-    <p class="acct-note">A free account is enough for the core modules. Paid tiers raise the usage limits and add the most capable models.</p>
+    <p class="acct-note">A free account is sufficient for the core modules.</p>
   </section>
   <section class="acct inst">
-    <header><h3>Institutional account</h3><p>You sign in with @kumc.edu</p></header>
+    <header><h3>Institutional account</h3><p>Sign in with @kumc.edu</p></header>
     <ul class="acct-tools">
       <li><strong>Microsoft Copilot</strong><span>Microsoft</span><a href="https://m365.cloud.microsoft">m365.cloud.microsoft</a></li>
     </ul>
-    <p class="acct-where">Also behind the Copilot button in Outlook, Teams, and OneDrive.</p>
+    <p class="acct-where">Also available in Outlook, Teams, and OneDrive.</p>
     <p class="acct-use sensitive"><span class="glyph" aria-hidden="true">&#10003;</span>Sensitive information within approved uses</p>
     <p class="acct-note">Check your @kumc.edu sign-in and look for the shield indicating Enterprise Data Protection.</p>
   </section>
 </div>
-<p>ChatGPT and Gemini will answer a question without an account, and Claude asks you to create one. An account saves your chats, lets you upload files, lets the model create documents and web pages you can share, and lets you connect other apps.</p>
-<p>Any of the three personal tools is a sound place to begin. Pick one and stay with it for a few weeks. Most examples in this guide use Claude, and the methods carry over to the others.</p>
-<p>Each has a setting, usually under privacy or data controls, that decides whether your chats may be used to train future models. Look at it when you sign up. Whatever you choose, the <a href="#data">data rules</a> stay the same.</p>
+<p>I would start with one of these tools and use it regularly for a few weeks. Most examples in this guide use Claude, although the same techniques work in ChatGPT and Gemini.</p>
+<p>Review your account's privacy settings when you sign up. Opting out of model training does not change <a href="#data">what institutional information you may share</a>.</p>
 
-<h2 id="chat">What a chat is</h2>
-<p>A chat, sometimes called a thread or a conversation, is one continuous exchange with the model. You write a message, the model replies, and each message after that builds on everything above it. The model works from what is in the current chat, so a new chat starts fresh.</p>
-<p>Start a new chat when you change topics. <a href="{{pre}}core/project-workflow.html">Running larger projects</a> covers what to do when a chat grows long.</p>
+<h2 id="chat">Chats</h2>
+<p>A <strong>chat</strong>, also called a conversation or thread, is a series of messages between you and the model. The model can refer back to earlier messages and files in that chat, so you can ask follow-up questions or revise a draft without repeating the original instructions.</p>
+<p>Start a new chat when you change topics.</p>
 
 <section class="band">
 <h2 id="prompt">Your first prompt</h2>
-<p>A <strong>prompt</strong> is what you type or say to the model: a question, a request, or a set of instructions. Write it the way you would say it to a colleague. It can be long, unpolished, and out of order. <a href="{{pre}}core/context.html">Giving the model context</a> covers what to include.</p>
-<p>The model can also teach you the tool. When you are unsure how to do something, describe what you are trying to accomplish and ask how to go about it. When a step fails or confuses you, paste in what happened and ask again.</p>
-<div class="exchange"><div class="who"><span>A first prompt to try</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I teach [topic] to residents and I am new to this tool. My lecture notes are attached. They are public teaching material. Turn them into a one-page handout. Before you start, ask me what you need to know about the audience and the format. When the handout is done, tell me one step at a time how to save it as a file.</pre></div></div>
-<p>A simple prompt often comes back good enough on the first try. A larger piece of work is a collaboration, often with many rounds of feedback and revision before the output is accurate and good enough to use. <a href="{{pre}}core/iteration.html">Iterate and verify</a> covers that process, and <a href="{{pre}}core/ways-to-use.html">Ways to use an LLM</a> has more ideas to try.</p>
-<p>Keep your first experiments to public material. The next two sections cover what may go into each tool.</p>
+<p>A <strong>prompt</strong> is what you type or say to the model. Describe what you want in plain language.</p>
+<p>Include what you’ve already decided and where you’d like help. You can dictate your ideas as they come to you. See <a href="{{pre}}core/context.html">Giving the model context</a> for examples.</p>
+<p>If you get stuck, describe what you tried and what happened. In a personal account, share a screenshot only if everything visible in it is public.</p>
+<div class="exchange"><div class="who"><span>A first prompt to try</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I have 15 minutes with our EM interns to teach anchoring. Half the group will get a fictional case labeled “panic attack” and the other half will get the same case labeled “shortness of breath.” I want each intern to write down a differential before anyone sees the other label. Suggest two ways to collect and compare their answers without giving away the exercise.</pre></div></div>
+<div class="exchange"><div class="who"><span>Illustrative follow-up</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>I’ll use index cards. I was going to start the discussion by asking, “How did the label bias your thinking?” That assumes it did. Give me two ways to ask that question without suggesting what the answer should be.</pre></div></div>
+<p>Some tasks take several rounds of revision. Tell the model what to keep and what to change. See <a href="{{pre}}core/iteration.html">Iterate and verify</a>.</p>
 </section>
 
-<h2 id="data">What may go into which tool</h2>
-<p>Before you paste a message, upload a file, or connect another application, consider what information you are sharing and what the tool will have access to.</p>
-<p>The table below summarizes <a href="https://ai.ku.edu/data-use-and-protection">KU guidance for KUMC users</a>. Individual tools, research projects, and clinical workflows may have additional requirements.</p>
+<h2 id="data">Data privacy and institutional requirements</h2>
+<p>The rules below apply to everything you type, dictate, or paste into a chat and to every file you upload. Before you connect an app, check which files and messages the tool can access and what it can do with them.</p>
+<p>The following summarizes <a href="https://ai.ku.edu/data-use-and-protection">KU guidance for KUMC users</a>. Additional requirements may apply to clinical work, research, and individual AI tools.</p>
 <div class="rules-wrap">
 <table class="rules">
   <thead>
@@ -75,19 +76,19 @@
     <tr>
       <th scope="row"><strong>Restricted, including PHI</strong>Identifiable patient information and other regulated data</th>
       <td class="nope"><span class="lab">Personal AI accounts</span><span class="verdict"><span class="glyph" aria-hidden="true">&#10005;</span>No</span></td>
-      <td class="cond"><span class="lab">Microsoft Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">~</span>Yes, with limits</span><span class="why">With additional safeguards and applicable institutional requirements</span></td>
+      <td class="cond"><span class="lab">Microsoft Copilot</span><span class="verdict"><span class="glyph" aria-hidden="true">~</span>Permitted under specified conditions</span><span class="why">See requirements below</span></td>
     </tr>
   </tbody>
 </table>
 </div>
+
 <h3>Using Microsoft Copilot at KUMC</h3>
-<p>Sign in with your @kumc.edu account and confirm that the shield indicating Enterprise Data Protection is present. A personal Microsoft account follows the same rules as other personal AI accounts.</p>
+<p>Use your @kumc.edu account and look for the Enterprise Data Protection shield. With a personal Microsoft account, use public information only.</p>
 <p>KU permits KUMC users to work with restricted data in Microsoft Copilot when Enterprise Data Protection is active, subject to applicable privacy, security, and data governance requirements.</p>
-<p>Individual features can have different protections. For example, <a href="https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection">Microsoft's HIPAA coverage</a> excludes web search queries. Keep patient information out of web searches and external services.</p>
+<p><strong>Web searches are excluded from <a href="https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection">Microsoft's HIPAA coverage</a>.</strong> Keep patient information out of web searches and external services.</p>
 
 <h3>Other institutional AI tools</h3>
-<p>Check the health system's current list of approved AI tools and the permitted uses of each. Institutional sign-in is one indication that you are using an institutional account. Approval also depends on the tool, its configuration, and what you are using it to do.</p>
-<p>Creating your own account with a university email address still makes it a personal account.</p>
+<p>Check the health system's list of approved AI tools and confirm that your configuration and intended use are covered. An account you create independently with your university email address is still a personal account.</p>
 <details>
   <summary>More rules and sources</summary>
   <div class="inner">
@@ -111,28 +112,25 @@
 <div class="note"><p><strong>On a KU computer?</strong> The same rules apply to personal accounts, including Gemini and NotebookLM. Use public information only.</p></div>
 
 <h2 id="patient">A general question or a real patient?</h2>
-<p>Ask where the details came from. Could you have written the question without ever meeting the patient?</p>
+<p>Could you have written the question without ever meeting the patient?</p>
 <p>A general question drawn from medical knowledge can be asked using a personal AI account. If you are bringing details from an actual encounter or chart into the conversation, use a tool approved for that purpose.</p>
 <div class="compare">
   <div class="side strong">
-    <div class="label">General question · Personal AI account</div>
+    <div class="label">Illustrative · General question · Personal AI account</div>
     <div class="prompt">Man in his 30s with pleuritic chest pain and an elevated CRP. Give me a differential, ordered by what I should rule out first.</div>
-    <div class="result"><p>A textbook-style question. It describes a kind of presentation and could apply to thousands of people, so it contains no health system data.</p></div>
+    <div class="result"><p>A hypothetical presentation based on general medical knowledge.</p></div>
   </div>
   <div class="side">
-    <div class="label">Real patient · Approved clinical use only</div>
+    <div class="label">Illustrative · Real patient · Approved clinical use only</div>
     <div class="prompt">34-year-old man with Marfan syndrome and an aortic root repair in 2019, here with tearing chest pain since 6 am. Troponin 0.09, D-dimer 2,340, CT report pasted below. What am I missing?</div>
-    <div class="result"><p>No name, and still one person: an exact age, a rare history, a surgery year, and specific results taken from the chart.</p></div>
+    <div class="result"><p>The combination of history, dates, and test results may identify the patient even without a name.</p></div>
   </div>
 </div>
-<p>Removing a patient's name may leave enough detail to identify the individual. An unusual combination of medical history, dates, procedures, and test results can be revealing.</p>
-<p>When a general question will accomplish the same thing, leave the encounter out and ask the question as a textbook would pose it.</p>
-<div class="draft"><p><span class="draft-label">Author's approach</span>This guide takes a conservative approach to patient information. I keep details from actual encounters out of personal AI accounts, even when obvious identifiers have been removed.</p></div>
 
-<h2 id="responsibility">Your responsibility</h2>
-<p>The model can do a large share of the drafting, organizing, and building. The decisions about what is correct and what goes out under your name stay with you.</p>
+<h2 id="responsibility">Reviewing AI-generated work</h2>
+<p><strong>You are responsible for the quality and accuracy of anything you send.</strong> Hold it to the same standard you would if you had done the work without AI.</p>
 <ul>
-  <li><strong>Verify before you use.</strong> Check any fact, number, source, or conclusion you plan to rely on against where it came from. Leave out what you are unable to verify.</li>
-  <li><strong>Hold what you share to your own standard.</strong> Hold anything that goes out under your name to the standard of work you wrote or built by hand, and be able to explain every part of it.</li>
-  <li><strong>High-stakes decisions stay with a person.</strong> Decisions that affect a patient's care or someone's employment, education, or discipline are made by a qualified person. AI can inform them.</li>
+  <li>Check facts, calculations, and citations against the original sources. Omit claims you cannot verify.</li>
+  <li>Be prepared to explain anything you share under your name.</li>
+  <li>Clinical, employment, educational, and disciplinary decisions remain the responsibility of qualified individuals.</li>
 </ul>
