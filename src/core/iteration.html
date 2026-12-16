@@ -1,23 +1,22 @@
 <p class="eyebrow">Module {{num}}</p>
 <h1>Iterate and verify</h1>
 
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>Treat the first output as a draft to react to. Give specific feedback and repeat until it passes your checks.</li>
-    <li>Models lean toward agreeing with you. Ask for the case against.</li>
-    <li>Models can invent references and facts, called hallucinations, and their knowledge stops at a training date. Open the source for anything that matters.</li>
-  </ul>
-</div>
+<p>When you use a model to create something, treat the first version as a rough draft. How much editing you do depends on the size of the project and the consequences of getting it wrong. If the model turns your notes into an email or an outline, you may read it once and decide it is ready. A larger project can take several hours and span multiple chats as you review each draft, ask for changes, and read through the revisions.</p>
+<p>As you saw in <a href="{{pre}}core/context.html">Giving the model context</a>, the model will fill in what you leave out. Give it an outline for a website and it may write several pages of content you now have to edit. Give it the points you want to make in each section, along with any wording you want to use, and you will usually have much less to edit later.</p>
 
 <h2>The feedback loop</h2>
 <ol class="steps">
   <li><strong>Look closely.</strong> Does it answer the question you asked? Is anything missing, wrong, generic, or out of character?</li>
-  <li><strong>Ask about anything you do not understand.</strong> When the output contains a term, a sentence, or a concept you do not understand, ask the model to explain it. Then decide whether to keep it, change it, or cut it. If it is unclear to you, it will probably be unclear to the reader.</li>
-  <li><strong>Give specific feedback.</strong> "Shorter." "Less formal." "You missed this constraint." "That conclusion does not follow." "Keep A, remove B, reorganize C."</li>
-  <li><strong>Repeat.</strong> Continue until it passes the checks you set for this kind of work.</li>
-  <li><strong>Change perspective when stuck.</strong> Take a break, open a fresh chat from your saved project state, or ask another model to critique the work.</li>
+  <li><strong>Ask about anything you do not understand.</strong> If a term, a sentence, or a concept is unclear to you, ask the model to explain it. Then decide whether to keep it, change it, or cut it. It will probably be unclear to your reader too.</li>
+  <li><strong>Give specific feedback.</strong> Tell the model what you like and want to keep, what you want to change, and why.</li>
+  <li><strong>Read the revision.</strong> Did it fix the problem? Did you lose anything you liked about the earlier draft? This may take several rounds.</li>
+  <li><strong>Change perspective when stuck.</strong> Take a break, start a fresh chat with the latest draft and your goals, or ask another model to critique it.</li>
 </ol>
+
+<p>I usually give feedback in a list.</p>
+<div class="exchange"><div class="who"><span>Illustrative feedback on the eye exam slides</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>1. Keep the layout of the first slide.
+2. On the second slide, I want the residents to look at the photo and tell me what they see. The title gives away the diagnosis. Change it to “What do you see?”
+3. Move the diagnosis and explanation to the next slide.</pre></div></div>
 
 <figure class="dg narrow">
 <div class="scroll">
@@ -60,66 +59,88 @@
   <text class="t-sm" x="32" y="314">a fresh chat · another model · a break</text>
 </svg>
 </div>
-<figcaption>The feedback loop ends when the output passes the checks you set. If you are going in circles, change perspective and look again.</figcaption>
+<figcaption>Include verification in your checks. A revision can read better and still contain the same error.</figcaption>
 </figure>
 
 <h2>Decide what "done" means</h2>
-<p>A model's first draft often reads as polished and fluent at first glance, which makes it easy to use or send without checking its accuracy and quality. It is easiest when you are in a hurry, and on topics you know less well. Decide what done means before you sign off.</p>
-<p>For most work, done means the same few things. Everything in it is accurate. It includes what you want and leaves out the rest. The format, length, tone, and level of detail fit the job. The table adds what that looks like for particular kinds of work.</p>
-<div class="table-wrap">
+<p>A draft that appears polished at first glance can be tempting to send without a closer look, especially when you are in a hurry or know little about the subject.</p>
+<p>Is everything accurate? Does the draft include what you intended and leave out the rest? Do the length, tone, and level of detail fit your audience? If you are working on slides, a handout, or a website, does the design look and feel the way you intended?</p>
+
+<div class="table-wrap clinical-tools">
 <table>
   <thead><tr><th scope="col">Kind of work</th><th scope="col">Done when</th></tr></thead>
   <tbody>
     <tr><td>Meeting summary</td><td>Everything in it is accurate, names included. What you want in it is there, and nothing else is. The format and length suit how it will be used.</td></tr>
     <tr><td>Paper critique</td><td>You understand and agree with every critique in it. Numbers and claims about design match the paper. The length, tone, and level of detail are what you intended.</td></tr>
-    <tr><td>Spreadsheet or calculation</td><td>Two or three values recomputed separately; totals reconcile</td></tr>
-    <tr><td>Teaching material</td><td>Each recommendation matches the current version of the cited guideline, and doses and thresholds are checked against a reliable source. The tone and level fit your learners. The length and detail match what you planned, and generic language, titles, and design are gone.</td></tr>
-    <tr><td>Reference list</td><td>Every citation opens in PubMed, and the summary matches the abstract</td></tr>
+    <tr><td>Spreadsheet or calculation</td><td>Recalculate two or three values independently and reconcile the totals.</td></tr>
+    <tr><td>Teaching material</td><td>Check each recommendation against the current guideline. Verify doses and thresholds against a reliable source. Would your learners understand the explanation? Do the length and level of detail match what you planned? Would you use these titles and slides as written?</td></tr>
+    <tr><td>Reference list</td><td>Open each paper and find the passage, table, or figure that supports the claim you cited it for.</td></tr>
   </tbody>
 </table>
 </div>
 
 <h2>Models tend to agree with you</h2>
-<p>LLMs are trained to be helpful, and that pulls them toward telling you what you seem to want to hear. Pitch a weak idea with enthusiasm and you will often get enthusiasm back. Push back on a correct answer and the model may give in.</p>
-<p>The clinical version is anchoring. Ask "This is costochondritis, right?" about a young man with pleuritic chest pain and you are likely to get a paragraph supporting costochondritis. Ask "What would I regret missing in this presentation?" and the same model raises pulmonary embolism, pericarditis, and pneumothorax. The framing of the question set the answer.</p>
+<p>Pitch a weak idea with enthusiasm and you may get enthusiasm back. Push back on a correct answer and the model may give in.</p>
+
+<p>A leading question can reinforce anchoring. Name your leading diagnosis in the question and the model may build the case for it. Give the findings and ask for a differential before you offer your impression.</p>
+<p><span class="draft-label">Illustrative</span> Two questions about a young man with pleuritic chest pain.</p>
+<div class="compare" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))">
+<div class="side"><div class="label">Leading question</div><div class="prompt">This is costochondritis, right?</div><div class="result">The model may give you a paragraph supporting costochondritis.</div></div>
+<div class="side strong"><div class="label">Open question</div><div class="prompt">What would I regret missing in this presentation?</div><div class="result">The same model may raise pulmonary embolism, pericarditis, and pneumothorax.</div></div>
+</div>
+
 <ul>
-  <li><strong>Ask for the opposing case.</strong> "Argue against this plan as a skeptical program director would."</li>
-  <li><strong>Keep your preference to yourself.</strong> "Here are two options. Which is stronger and why?" draws a more honest answer than "I like option A. Is it good?"</li>
-  <li><strong>Ask open questions about a diagnosis.</strong> Give the findings and ask for a differential before you offer your leading impression.</li>
-  <li><strong>Notice easy agreement.</strong> If the model reversed itself the moment you objected, ask what changed. A specific reason is fine. A reversal with no reason is a warning.</li>
-  <li><strong>Use a second model to find problems.</strong> A fresh model can spot issues the first one missed. Two models agreeing is weak evidence, since they share much of their training and can make the same mistake. Confirmation comes from the source.</li>
+  <li><strong>Ask for the opposing case.</strong> “Review this operations plan and budget from the board’s perspective. What concerns will board members likely raise? Which budget items have we failed to justify? Where is the plan weakest?”</li>
+  <li><strong>Keep your preference to yourself.</strong> “Here are two options. Which is stronger and why?”</li>
+  <li><strong>Ask an open question.</strong> In a practice case, give the findings and ask for a differential before offering your leading impression.</li>
+  <li><strong>Notice easy agreement.</strong> If the model changes its answer as soon as you object, ask what changed. Did it identify an error or simply accept your objection?</li>
+  <li><strong>Ask a second model to look for problems.</strong> It may catch something the first one missed. Both can make the same mistake, so check the original source even if they agree.</li>
 </ul>
 
 <section class="band warm">
-<h2 id="hallucinations">Hallucinations: invented facts and references</h2>
-<p>A model answering from its training can produce a reference, statistic, dose, or quote that looks right and does not exist. This is called a hallucination. One example is an invented citation with real-sounding authors, a plausible journal, a year, and no such paper.</p>
+<h2 id="hallucinations">Hallucinations and unsupported citations</h2>
+<p>A model can invent a statistic, dose, quotation, or an entire reference. This is often called a hallucination. A citation can have plausible authors, a journal, and a publication year even if the paper never existed.</p>
 <ul>
-  <li><strong>Open every reference.</strong> Search the title in PubMed, follow the DOI, or visit the journal's website. If you cannot locate the original source, treat the reference as unverified and leave it out until you can confirm it.</li>
-  <li><strong>Prefer tools that retrieve.</strong> A model searching PubMed or a document you supplied can still misread it, but it starts from something real.</li>
-  <li><strong>Compare the summary with the source.</strong> A real paper can still be summarized wrong. Read the abstract or the relevant section yourself.</li>
-  <li><strong>Raise your bar with the stakes.</strong> A brainstorm can tolerate errors. Clinical content, publications, and anything sent under your name need every fact checked.</li>
+  <li><strong>Prefer tools that retrieve sources.</strong> Ask the model to search PubMed or work from a document you are permitted to share. It can still misread a paper, but you can compare its answer with the text.</li>
+  <li><strong>Open the original.</strong> Ask the model for a direct link to each source. Open each link yourself and confirm that it takes you to the paper the model cited. If you cannot verify the reference, leave it out.</li>
+  <li><strong>Check the claim.</strong> A real paper can still be misquoted. If a slide says an intervention reduced mortality, find the mortality results in the paper. Did the investigators report fewer deaths in the full study population or only in a subgroup?</li>
+  <li><strong>Raise the bar as the stakes rise.</strong> When you are brainstorming, you can wait to check the details until you choose an idea to pursue. For clinical material, publications, and anything you share under your name, check every fact against the original sources.</li>
 </ul>
 </section>
 
 <h2 id="current">Current guidelines and evidence</h2>
-<p>Each model is trained on text up to a cutoff date, often many months before you use it. A guideline revised since then, a drug recall, or a new trial may be missing, and the model will present the older recommendation with full confidence. Older guidance is also over-represented, because years of text describe the previous version.</p>
+<p>A model can confidently quote an older recommendation. Its training may predate a guideline revision, a drug recall, or a new trial.</p>
 <ul>
-  <li><strong>Direct it to the current evidence.</strong> Ask the model to look up the most current guideline or evidence before it answers. If you have the source, attach it and ask the model to work from it.</li>
-  <li><strong>Ask for a reference you can click.</strong> If the answer arrives without one, ask for the guideline, its year, and a link.</li>
-  <li><strong>Check it.</strong> Open the reference and confirm it says what the model reported. Treat doses, thresholds, and screening intervals as items to verify every time.</li>
+  <li>Ask the model to look up the current guideline. If you have a copy you are permitted to share, you can supply it yourself.</li>
+  <li>Ask for the references it used, with a link to each one. For guidelines, ask for the issuing organization and year.</li>
+  <li>Open each link and verify that the source supports what the model said. Check the issuing organization’s website for updates and confirm that the recommendation applies to the population in question.</li>
+  <li>Verify doses, thresholds, and screening intervals every time.</li>
 </ul>
 
 <h2>Know where an answer came from</h2>
-<p>An answer can come from the model's learned knowledge, from material you supplied, or from a tool that retrieves a live source such as PubMed, a website, or a connected drive. These deserve different levels of trust. For important work, ask which source was used, open the underlying material, and confirm that the model's summary matches it.</p>
-<div class="table-wrap">
+
+<div class="table-wrap clinical-tools">
 <table>
-  <thead><tr><th scope="col">Where the answer came from</th><th scope="col">How much to trust it</th><th scope="col">What to check</th></tr></thead>
+  <thead><tr><th scope="col">Source</th><th scope="col">What can go wrong</th><th scope="col">What to check</th></tr></thead>
   <tbody>
-    <tr><td>The model's learned knowledge</td><td>Good for concepts and drafts; unreliable for specific facts; may be out of date</td><td>Any number, name, date, guideline, or reference</td></tr>
-    <tr><td>Material you supplied</td><td>Grounded, but can be misread</td><td>That the summary matches the document</td></tr>
-    <tr><td>A retrieval tool (search, PubMed, connected drive)</td><td>Grounded in a live source</td><td>That it found the right source and read it correctly</td></tr>
+    <tr><td>The model’s training</td><td>A detail may be wrong or out of date.</td><td>Find an independent source for names, numbers, dates, recommendations, and references.</td></tr>
+    <tr><td>A document you supplied</td><td>The model may misread a table or omit a qualification.</td><td>Compare the answer with the original passage, including any footnotes.</td></tr>
+    <tr><td>A search of PubMed, the web, or a connected drive</td><td>The model may find an older version or a study of a different population.</td><td>Open the result. Check the date, relevance, and whether it supports the answer.</td></tr>
   </tbody>
 </table>
 </div>
 
-<div class="note"><p><strong>Correct output can still be generic.</strong> <a href="{{pre}}core/quality.html">Quality, slop, and when to skip AI</a> covers the difference between accurate and worth reading.</p></div>
+<div class="checklist">
+<h2 style="margin-top:0.85rem">Before you share</h2>
+<p>You are responsible for the accuracy and quality of the final version.</p>
+<ul>
+  <li>Have you read the whole thing since the last round of edits?</li>
+  <li>Do you understand everything in it? Could you explain the reasoning behind each conclusion or recommendation?</li>
+  <li>Does it still say what you meant? Did a revision drop an important detail or add a claim you did not intend to make?</li>
+  <li>Have you checked the facts and confirmed that each source supports the claim you cited it for?</li>
+  <li>Would you put your name on this version?</li>
+</ul>
+</div>
+
+<div class="note"><p><strong>Correct output can still be generic, low quality, or unusable.</strong> A slide might be too crowded to read. Another might say little more than “Communication is key.” <a href="{{pre}}core/quality.html">Quality, slop, and when to skip AI</a> covers what to look for before you share your work.</p>
+</div>
