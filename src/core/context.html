@@ -1,26 +1,16 @@
 <p class="eyebrow">Module {{num}}</p>
 <h1>Giving the model context</h1>
 
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>Type or dictate everything you know about the task. The prompt can be unpolished.</li>
-    <li>State the goal, the audience, the constraints, and what the output should look like.</li>
-    <li>Add the material itself, and an example of what you like when you have one.</li>
-    <li>When unsure, ask: "What else would you need from me to do this well?"</li>
-  </ul>
-</div>
-
-<h2 id="brain-dump">Start with a brain-dump</h2>
-<p>A prompt can be long, unpolished, and out of order. Say everything you know about the task as it comes to mind, then ask the model to organize it. React to what comes back: "keep this," "move that," "this is too formal," "I forgot something." You supply the ideas, and the model handles the writing and reorganizing.</p>
-<p>Voice is the fastest way to do this. Most apps have a microphone button, and two minutes of talking produces more context than most people would type. Speak the way you would explain the task to a colleague, false starts included.</p>
-<div class="draft"><p><span class="draft-label">Illustrative</span>A dictated request, left as spoken.</p></div>
-<div class="exchange"><div class="who"><span>Dictated, about a minute</span></div><div class="body"><pre>ok so I need to redo my eye emergencies lecture for the new interns. it's July so they are brand new. last year it ran long, about 70 minutes for a 45 minute slot. the chemical burn part matters most, they have to know to irrigate before anything else. slides and my notes are attached. I want fewer slides and more cases, maybe a quiz at the end, not sure yet. tell me how you would restructure it and what you would cut</pre></div></div>
-<p>That request has no formatting and no outline, and it gives the model the audience, the time limit, the priority, the material, and the question.</p>
+<h2 id="brain-dump">Talk through the task</h2>
+<p>Type or dictate your ideas as they come to you. You can start in the middle, change your mind, or leave a thought unfinished. If you are still sorting out what you want, ask the model to organize what you have so far.</p>
+<p>Dictation may be the easiest way to give a lot of background, especially when you’re away from your computer. In ChatGPT, tap or click the <span style="white-space:nowrap">microphone <span style="display:inline-flex; vertical-align:middle">{{icon:mic}}</span></span> in the message box and start talking.</p>
+<p>Here’s part of what I dictated when I first had the idea for the AI elective website.</p>
+<div class="exchange"><div class="who"><span>From my dictation · lightly edited</span></div><div class="body"><pre>…about software, like one category would be if you frequently onboard people. Now I don't frequently onboard people for the elective, but I'm hoping to several times per year. And so it would be nice to create a little mini website, not for onboarding, but for AI, introduction and assignments. And not that I wouldn't interact with them on this, but it would be sort of like a cool little, I guess gateway into the elective, including maybe an “About this elective” section if people are thinking about it, thinking about signing up for it. And then it could be a lot of little mini assignments about generative AI, including projects and things like that.</pre></div></div>
+<p>I was still figuring out what I wanted as I spoke. Even without a carefully written prompt, the model could pick out both purposes for the site. Residents could explore the elective before signing up and find their assignments and projects once they enrolled.</p>
 
 <h2>What to explain</h2>
-<p>Explain the task the way you would to a capable colleague who just walked into the room. Weak output usually traces back to something the model was never told. Where an instruction or an assumption is missing, the model fills the gap with the generic or the average.</p>
-<p>The list below works as a check on your brain-dump before you send it. A quick question may need only the goal. A document other people will read usually needs most of the list.</p>
+<p>Sometimes a draft is unusable because the model guessed wrong about a detail you left out. If you ask for a handout for residents, it may assume a level of experience your interns don’t have. Without an example or clear instructions, you may get a generic design or a tone that sounds nothing like you.</p>
+<p>Use the checklist below to see what you might have left out. A quick question may need only a sentence. For a larger project, several of these details may matter.</p>
 <div class="checklist">
   <p class="eyebrow">Almost always</p>
   <ul>
@@ -30,37 +20,30 @@
   </ul>
   <p class="eyebrow">When it matters</p>
   <ul>
+    <li><strong>Source material.</strong> Which notes, documents, or slides should the model use, and what should it take from each?</li>
     <li><strong>Important constraints.</strong> Deadlines, rules, and things to avoid.</li>
     <li><strong>Desired format.</strong> Email, table, outline, slides.</li>
     <li><strong>Length and level of detail.</strong> One paragraph or five pages.</li>
     <li><strong>Tone or writing style.</strong> Formal, plain, or matched to a sample of your writing.</li>
+    <li><strong>Visual design.</strong> Describe the look and feel you want for your slides or HTML page. Be specific about the layout, colors, type, and how much content to show at once.</li>
     <li><strong>An example of what you like.</strong> A handout, a slide, a web page, or a piece of your own writing you want the result to resemble. An example carries tone, length, and format faster than a description.</li>
     <li><strong>What you have already tried.</strong> And why it fell short.</li>
   </ul>
 </div>
 
-<h2>The same request, with and without context</h2>
-<p>Illustrative: one meeting transcript, requested two ways.</p>
-<div class="compare">
+<h2>Preparing an eye exam lecture</h2>
+<p><span class="draft-label">Illustrative</span>Here are two ways you might ask for help with the same lecture.</p>
+<div class="compare" style="grid-template-columns:minmax(0, 1fr)">
   <div class="side">
-    <div class="label">One line</div>
-    <div class="prompt">Summarize this meeting transcript.</div>
-    <div class="result">
-      <p>The committee discussed several topics, including scheduling, simulation, and the budget. Members shared updates and agreed to follow up on open items.</p>
-      <span class="verdict">Accurate, and of little use to anyone who missed the meeting.</span>
-    </div>
+    <div class="label">Brief request</div>
+    <div class="prompt" style="border-bottom:0">Can you make slides that walk through the eight-point eye exam step by step?</div>
   </div>
   <div class="side strong">
     <div class="label">With context</div>
-    <div class="prompt">For committee members who missed it. Decisions first, then action items with owners and due dates, then open questions. Under one page. Flag agenda items that were skipped. Agenda attached.</div>
-    <div class="result">
-      <p><strong>Decision:</strong> Simulation moves to the second Thursday.</p>
-      <p><strong>Action:</strong> Draft the new sim schedule. Owner needed.</p>
-      <p><strong>Skipped:</strong> Travel budget (agenda item 4).</p>
-      <span class="verdict">Someone could act on this.</span>
-    </div>
+    <div class="prompt" style="border-bottom:0">I’d like to create a detailed slide presentation on the eight-point eye exam for emergency medicine residents. I have 45 minutes, including questions.<br><br>Use the attached Word document for the content. I’ve also uploaded a previous presentation to show you how much material I like on each slide.<br><br>Check my content for accuracy and completeness against relevant American Academy of Ophthalmology guidelines. Link to the sources you use and flag anything you can’t verify.<br><br>Show me three mockups of the same slide with different designs. Wait for me to choose one before you build the full presentation.</div>
   </div>
 </div>
+<p>If you like the amount of text on your slides but want to try a different layout, say so. Otherwise the model may copy both.</p>
 
 <h2>Ways to add context to your chat</h2>
 <ul class="roles">
@@ -71,15 +54,15 @@
   <li>{{icon:link}}<h3>Share links</h3><p>A public web page or article. If the tool cannot open the link, share your own summary or text you have permission to upload.</p></li>
   <li>{{icon:plug}}<h3>Use connected sources</h3><p>A drive, a literature database, or another app the model can search directly. <a href="{{pre}}core/connectors.html">Connectors</a> covers these.</p></li>
 </ul>
-<p>Every item you add follows the <a href="{{pre}}core/start-here.html#data">data rules</a> in Start here. For an internal meeting transcript, use an approved institutional environment, such as Microsoft Copilot through KUMC when permitted.</p>
+<p>The <a href="{{pre}}core/start-here.html#data">data rules</a> in Start here apply to everything you type, dictate, paste, or upload. For an internal meeting transcript, use an approved institutional environment, such as Microsoft Copilot through KUMC when permitted.</p>
 
 <section class="band warm">
-<h2>Let the model tell you what is missing</h2>
-<p>When you are unsure whether you have given enough, end your request with one question. The model will usually name the missing audience, format, or constraint. Answer, then let it start.</p>
-<div class="exchange"><div class="who"><span>Add to any request</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Before you start: what else would you need from me to do this well?</pre></div></div>
+<h2>Ask what is missing</h2>
+<p>If you are unsure whether you have given enough detail, end your request with a question.</p>
+<div class="exchange"><div class="who"><span>Add to any request</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Before you start, what else would you need from me to do this well?</pre></div></div>
 </section>
 
 <h2>See it in practice</h2>
 <ul class="cards">
-  <li><a href="{{pre}}examples/meeting-summary.html">{{icon:chat}}<span class="kicker">Example</span><span class="title">Meeting summary</span><span class="desc">A transcript plus the agenda, slides, and prior notes produce a record in a format you reuse.</span></a></li>
+  <li><a href="{{pre}}examples/meeting-summary.html">{{icon:chat}}<span class="title">Turn a meeting transcript into a summary with action items</span></a></li>
 </ul>
