@@ -796,3 +796,49 @@ dialog.demo-player::backdrop { background: rgba(20, 27, 40, 0.82); }
   background: #f7e6c2; color: #263247; border: 0; border-radius: 3px; padding: 0.3rem 0.7rem; flex: none;
 }
 .demo-player .close:hover { background: #c4936a; }
+
+/* ---------- screenshot comparisons, mockup grids, and image viewer (Module 05) ---------- */
+.compare.visual-compare .side { grid-template-rows: auto auto 1fr; }
+.compare.visual-compare .result { padding: 0.65rem 0.85rem 0.8rem; }
+.compare.visual-compare .verdict { margin-top: 0; font-weight: 500; line-height: 1.45; }
+.shot-link { display: block; background: var(--sheet); cursor: zoom-in; text-decoration: none; }
+.compare.visual-compare .shot-link { border-bottom: 1px solid var(--rule); }
+.shot-link img { display: block; width: 100%; height: auto; }
+
+.mockups-fig { margin: 1.75rem 0 0; }
+.mockups-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.85rem; }
+.mockup-card {
+  border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; background: var(--paper);
+  display: flex; flex-direction: column;
+}
+.mockup-bar {
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+  padding: 0.38rem 0.65rem; background: var(--sheet); color: var(--navy-deep); border-bottom: 1px solid var(--rule);
+}
+.mockups-fig figcaption { font-size: var(--step--1); color: var(--muted); margin-top: 0.65rem; font-family: var(--font-display); }
+.guide .page-head + .page > .mockups-fig { margin-top: 1.9rem; }
+.guide .page-head + .page > .mockups-fig + :is(p, ul, ol) { margin-top: 1.75rem; }
+@media (max-width: 40rem) {
+  .mockups-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+dialog.img-viewer {
+  border: 0; padding: 0; background: transparent; color: #eef2fa; overflow: visible;
+  width: min(94vw, 66rem); max-width: none; max-height: 92vh;
+}
+dialog.img-viewer::backdrop { background: rgba(20, 27, 40, 0.84); }
+.img-viewer .frame {
+  max-height: calc(92vh - 3.5rem); overflow: auto; border-radius: 6px; background: #ffffff;
+}
+.img-viewer img { display: block; width: 100%; height: auto; }
+.img-viewer .bar {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 0.7rem;
+  font-family: var(--font-display); font-size: 0.95rem;
+}
+.img-viewer .bar p { margin: 0; }
+.img-viewer .close {
+  font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer;
+  background: #f7e6c2; color: #263247; border: 0; border-radius: 3px; padding: 0.3rem 0.7rem; flex: none;
+}
+.img-viewer .close:hover { background: #c4936a; }
+
