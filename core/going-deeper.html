@@ -30,25 +30,99 @@
 <h1>Skills</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg></div></div></header>
 <article class="page">
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>A skill saves instructions you use repeatedly.</li>
-    <li>Keep the master copy in your project home and adapt it for each tool.</li>
-    <li>A personal context portfolio saves you from repeating how you work. It needs upkeep.</li>
-  </ul>
+<p>A skill packages instructions you reuse across chats or projects so every new chat starts with your structure and standards already in place. Meeting summaries, writing guidelines, webpage design rules, and resident quiz formats are strong candidates once you notice yourself giving the same corrections more than once.</p>
+<p>In many platforms and desktop apps (such as Claude, Codex, and Antigravity), a skill is stored as a plain Markdown file, often named <code>SKILL.md</code>, that the model loads when a request matches. In tools without a dedicated skills feature, you can keep the same instructions in project instructions or as saved Microsoft Copilot prompts.</p>
+
+<h2 id="when-to-use">When to use a skill</h2>
+<p>Instructions belong in different places depending on how often you repeat them:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Format</th><th scope="col">Best for</th><th scope="col">Example in academic medicine</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Plain prompt</strong></td><td>A one-off task in a single chat</td><td>Draft one email or brainstorm cases for Friday's conference</td></tr>
+    <tr><td><strong>Project instructions</strong></td><td>Background, audience, and scope for one ongoing project</td><td>Goals, tone, and file layout for an eye emergencies teaching site</td></tr>
+    <tr><td><strong>Skill</strong></td><td>A repeatable workflow or quality standard used across many chats and projects</td><td>Plain writing rules, readable webpage guidelines, monthly meeting summaries, or a board-style quiz format</td></tr>
+  </tbody>
+</table>
 </div>
+<p>A strong skill focuses on one job, stays short enough to scan in a minute, and includes any small checklist or template the model should follow every time.</p>
 
-<p>Come back to this page once a workflow is something you do every week.</p>
-<p>Scheduled tasks are on the <a href="../core/connectors.html#scheduled">Connectors and scheduled tasks</a> page. Claude Code, Codex, and Antigravity are in <a href="../core/on-your-computer.html">AI that works on your computer</a>.</p>
+<h2 id="create-skill">How to create a skill from a chat</h2>
+<p>The easiest way to build a skill is to capture it at the end of a chat that went well, while your edits and preferences are still in front of the model.</p>
 
-<h2>Save instructions you use repeatedly</h2>
-<p>A skill packages recurring instructions and supporting material so the same prompt does not have to be rebuilt each time. Meeting summaries are a good candidate, because you want the same structure, length, and points of attention every month.</p>
-<p>If you work across more than one platform, keep the master copy of the instructions in your project home and adapt it for each tool.</p>
+<figure class="dg">
+<div class="scroll">
+<svg viewBox="0 0 700 185" role="img" aria-label="Four-step workflow for turning a good chat into a reusable skill: finish a real task in a chat, ask the model to draft SKILL.md for preview, keep only rules that transfer and tweak them, and save it to your tool and master folder, then review and refine it periodically.">
+  <defs>
+    <marker id="sk-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker>
+    <marker id="sk-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah-warm"/></marker>
+  </defs>
+  <rect class="box-thread" x="14" y="24" width="144" height="84" rx="6"/>
+  <text class="t-num" x="28" y="45">01</text>
+  <text class="t" x="28" y="65">Finish a chat</text>
+  <text class="t-sm" x="28" y="83">Real work + your</text>
+  <text class="t-sm" x="28" y="98">corrections</text>
+
+  <line class="ln" x1="158" y1="66" x2="186" y2="66" marker-end="url(#sk-a)"/>
+
+  <rect class="box-soft" x="188" y="24" width="144" height="84" rx="6"/>
+  <text class="t-num" x="202" y="45">02</text>
+  <text class="t" x="202" y="65">Draft SKILL.md</text>
+  <text class="t-sm" x="202" y="83">Model extracts</text>
+  <text class="t-sm" x="202" y="98">reusable rules</text>
+
+  <line class="ln" x1="332" y1="66" x2="360" y2="66" marker-end="url(#sk-a)"/>
+
+  <rect class="box-ice" x="362" y="24" width="144" height="84" rx="6"/>
+  <text class="t-num" x="376" y="45">03</text>
+  <text class="t" x="376" y="65">Preview &amp; tweak</text>
+  <text class="t-sm" x="376" y="83">Keep only rules</text>
+  <text class="t-sm" x="376" y="98">that transfer</text>
+
+  <line class="ln" x1="506" y1="66" x2="534" y2="66" marker-end="url(#sk-a)"/>
+
+  <rect class="box-home" x="536" y="24" width="150" height="84" rx="6"/>
+  <text class="t-num" x="550" y="45">04</text>
+  <text class="t" x="550" y="65">Save &amp; reuse</text>
+  <text class="t-sm" x="550" y="83">Install in tool +</text>
+  <text class="t-sm" x="550" y="98">keep master copy</text>
+
+  <path class="ln-warm" d="M611 108 C611 154 434 154 434 112" marker-end="url(#sk-w)"/>
+  <text class="t-lab" x="522" y="166" text-anchor="middle">review periodically &amp; refine</text>
+</svg>
+</div>
+<figcaption>Build skills from real work rather than from a blank page. Review them periodically and fold in new corrections that repeat across chats.</figcaption>
+</figure>
+
+<ol class="steps">
+  <li>
+    <h3>Do the work once in a normal chat</h3>
+    <p>Work through a real task, such as building a teaching webpage or summarizing a committee meeting, until the output matches what you want. The follow-up corrections you gave along the way are the most useful material for the skill.</p>
+  </li>
+  <li>
+    <h3>Ask the model to draft the skill to preview</h3>
+    <p>At the end of that chat, ask the model to pull your reusable instructions into a <code>SKILL.md</code> file right in the chat so you can read it before saving.</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Draft a skill from this chat</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Look at the requests, preferences, and corrections I gave you in this chat. Draft a reusable skill as a SKILL.md file that captures my structure, style, and quality standards so we reach this result faster next time. Leave out anything that will not transfer to other projects I will be working on, and show the full file here for me to preview before saving it.</pre></div></div>
+  </li>
+  <li>
+    <h3>Review and make a quick tweak</h3>
+    <p>Read the draft like a checklist. Cut anything that does not transfer to other projects you will be working on, tighten vague advice into concrete rules, and ask for one or two adjustments until it sounds like your standard.</p>
+  </li>
+  <li>
+    <h3>Save it where you use it</h3>
+    <p>Ask the tool to save the skill to its library (in Claude, Codex, Antigravity, or a desktop app), or paste it into your platform's project instructions or Microsoft Copilot workspace. If you work across more than one platform, keep a master copy in a folder you control so you can move it between tools or share it with a colleague.</p>
+  </li>
+</ol>
+<!-- Optional demo-btn link can be added here when the chat-to-SKILL.md demo video is recorded. -->
+
+<p>Treat a skill as a working draft. When you notice yourself making the same correction across two or three chats, ask the model to fold it back in:</p>
+<div class="exchange"><div class="who"><span>Prompt &middot; Update an existing skill</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Update my [skill name] skill to add this rule: [what to keep or change]. Keep the file concise and show me the revised version before saving.</pre></div></div>
 
 <h2 id="starter-skills">Starter skills for quality</h2>
-<p>If you want to cut down on generic writing or boilerplate webpages, save a short set of standing instructions and reuse them across projects. You can paste either set below into a skill, platform project instructions, or the start of a chat, then adjust them to fit your own preferences.</p>
+<p>If you want to cut down on generic writing or boilerplate webpages, save a short set of standing instructions and reuse them across projects. Paste either set below into a skill, platform project instructions, or the start of a chat, then edit the rules to fit your own preferences.</p>
 
+<h3 id="writing-skill">Plain, direct writing</h3>
+<p>Use this for emails, handouts, and memos where the model tends to add polite openings, hedging, or generic wrap-ups.</p>
 <div class="exchange"><div class="who"><span>Starter skill · Plain, direct writing</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Follow these guidelines whenever you draft or edit writing for me:
 
 1. Lead with the point. Put the main decision, request, or takeaway up front, and pick a format that fits how it will be read (a short email, a list, or a table rather than long paragraphs).
@@ -59,6 +133,8 @@
 6. Take a clear stance when the material supports one. Avoid hedging every claim or ending on broad generalities instead of a concrete recommendation.
 7. Keep my substance and voice. Build from my notes, examples, and judgment. Do not invent personal stories or generic examples on my behalf.</pre></div></div>
 
+<h3 id="webpage-skill">Clear, readable webpages</h3>
+<p>Use this when turning lecture notes or course material into an HTML page, teaching site, or interactive tool so the model previews a calm layout instead of generating a stock template.</p>
 <div class="exchange"><div class="who"><span>Starter skill · Clear, readable webpages</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Follow these guidelines whenever you design or build a webpage, teaching page, or interactive tool for me:
 
 1. Let content drive the layout. Every block on the page must carry information the reader came for. Leave out decorative welcome banners, marketing taglines, generic slogans, and filler cards that push useful content down the screen.
@@ -69,15 +145,33 @@
 6. Keep navigation simple and obvious. A visitor should be able to tell what the page is, who it is for, and where to click within seconds. Keep top-level navigation lean and avoid dead links or empty placeholders unless I ask for them.
 7. Design for how it will be used. Optimize first for the primary screen (phone or desktop) while keeping both clean with no sideways scrolling, strong text contrast, and a working Copy button on any reusable prompt or snippet.</pre></div></div>
 
+<h2 id="clean-safe">Keeping skills clean and safe</h2>
+<ul>
+  <li><strong>Keep each skill concise.</strong> The open Agent Skills standard recommends keeping a <code>SKILL.md</code> file under 500 lines, and most everyday workflow skills work best much shorter (a page or two). Place long templates or reference material in separate files the model reads only when needed. Every time a skill loads, its text counts toward your context window and usage allowance (<a href="../core/models.html#usage">Models, reasoning, and usage</a>), and models follow short, concrete rules more reliably than multi-page manuals.</li>
+  <li><strong>Review skills periodically, even when nothing looks broken.</strong> A skill can keep running smoothly while quietly producing weaker output, accumulating contradictory rules after several edits, or drifting out of step with your work. Re-read your active skills every few months, trim outdated rules, and spot-check output against a baseline to confirm the skill is still helping.</li>
+  <li><strong>Keep sensitive material out of skills.</strong> Because a skill gets reused across many chats, leave out identifiable patient details, learner names, and confidential internal documents. Use anonymized or public templates so the skill stays safe to reuse and share (<a href="../core/start-here.html#data">Start here</a>).</li>
+  <li><strong>Read skills before installing them from elsewhere.</strong> If you borrow a skill from a colleague or online library, read the full file first to confirm what it asks the model to do and whether it calls external tools or connectors.</li>
+</ul>
+
 <section class="band">
-<h2>Personal context portfolio</h2>
-<p>If you use several models, a short document about how you work saves repetition: your roles, recurring preferences, constraints, and writing style. Project instructions can tell the model when to read the relevant part.</p>
-<p>The cost is upkeep. The document only helps while the important parts are current.</p>
+<h2 id="context-portfolio">Personal context portfolio</h2>
+<p>A skill tells the model how to handle one type of task. A personal context portfolio is a short document (usually one page) that describes your roles and working style across tasks, so you can share it with any AI tool or project instead of re-explaining yourself.</p>
+<p>Four things worth including, kept to public or general details on personal accounts:</p>
+<ul>
+  <li><strong>Roles and audiences.</strong> Your teaching settings (interns, senior residents, faculty peers), academic focus, and the groups you write for.</li>
+  <li><strong>Communication defaults.</strong> Preferred tone, length, and format habits, such as leading emails with the request.</li>
+  <li><strong>Common outputs.</strong> The formats you build regularly (handouts, slides, visual teaching pages, meeting notes) and the tools you use.</li>
+  <li><strong>Standing constraints.</strong> Citation habits, institutional boundaries, and decisions you want the model to confirm before drafting.</li>
+</ul>
+<div class="exchange"><div class="who"><span>Prompt &middot; Draft a personal context portfolio</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Interview me to build a one-page personal context document I can reuse across AI tools. Ask me five short questions, one at a time, about my work roles, typical audiences, writing preferences, common projects, and constraints. Keep everything safe for a personal account (no confidential institutional details or identifiable information). Once I answer, draft the document in clear bullet points.</pre></div></div>
+<p>The tradeoff is upkeep. Review the document every few months and remove anything that no longer reflects your current roles or preferences.</p>
 </section>
 
 <h2>See it in practice</h2>
 <ul class="cards">
-  <li><a href="../examples/meeting-summary.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="kicker">Skill</span><span class="title">Meeting summary</span><span class="desc">The instructions that became a skill.</span></a></li>
+  <li><a href="../examples/meeting-summary.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="kicker">Worked example</span><span class="title">Meeting summary</span><span class="desc">The recurring committee prompt that became a skill.</span></a></li>
+  <li><a href="../examples/research-workshop.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg><span class="kicker">Worked example</span><span class="title">Research groups project home</span><span class="desc">OneDrive for the record and Microsoft Copilot with three recurring skills.</span></a></li>
+  <li><a href="../core/quality.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></svg><span class="kicker">Core module</span><span class="title">Quality, slop, and when to skip AI</span><span class="desc">How standing writing and webpage rules prevent generic first drafts.</span></a></li>
 </ul>
 <nav class="pager" aria-label="Page"><a class="prev" href="../core/connectors.html"><span class="dir">Previous</span><span>Connectors and scheduled tasks</span></a><a class="next" href="../core/on-your-computer.html"><span class="dir">Next</span><span>On your computer</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
