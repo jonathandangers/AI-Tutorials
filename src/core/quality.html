@@ -2,86 +2,140 @@
 <h1>Quality, slop, and when to skip AI</h1>
 
 <h2>What slop is</h2>
-<p><a href="{{pre}}core/iteration.html">Iterate and verify</a> asks whether the output is correct. This module asks whether it is worth another person's time.</p>
-<p>Slop is fluent, generic output passed along without the sender's judgment, taste, or specific knowledge added. It reads smoothly, sounds plausible, and could have been written about any department by anyone. Every sentence may be true, and the reader still finishes with nothing they can use, because nobody decided what mattered.</p>
-<p>It takes very little effort to generate a long email, a website, or a slide deck. If you share it without taking the time to review and edit it, you’re asking each reader to do the editing in their head. They have to sort through the filler, work out what you meant, and decide whether there’s anything useful in it. Many will simply stop reading.</p>
+<p>In <a href="{{pre}}core/iteration.html">Iterate and verify</a>, the focus is accuracy. Here, the question is whether the output is worth another person’s time.</p>
+<p>Slop is output that reads smoothly and looks put together, yet has low relevance and lacks the substance to meaningfully move the work forward. It often has a familiar sameness, whether in the wording or in website boilerplate. Every sentence may be true, and the reader still finishes without the detail, answer, or decision they came for.</p>
+<p>It takes very little effort to generate a long email, a website, or a slide deck. When you share it without taking the time to review and edit it, you’re asking each reader to do the editing in their head. They have to sift through filler to work out what you meant and whether anything useful is buried inside. Many people stop reading.</p>
 <ul>
-  <li><strong>An email.</strong> You read three paragraphs about the importance of faculty participation and still have to open the attachment to find out what you’re being asked to do.</li>
-  <li><strong>A website.</strong> A resident looking for tonight’s assignment has to scroll past a stock photo, a welcome message, and a page of jargon about educational excellence.</li>
-  <li><strong>A slide deck.</strong> A lecture on giving feedback includes a slide with three icons labeled “Be timely,” “Be specific,” and “Be actionable.” You leave the lecture still wondering what to say to the resident whose presentations are hard to follow.</li>
+  <li><strong>An email.</strong> Three paragraphs of polite setup and background, with the deadline or request buried at the bottom, or left inside an attachment.</li>
+  <li><strong>A website.</strong> A resident opens a rotation page looking for an assignment and has to scroll past a generic banner and welcome text before getting to anything useful.</li>
+  <li><strong>A slide deck.</strong> Clean slides full of broad advice that everyone already agrees with, without the concrete details or examples the audience needs.</li>
+</ul>
+
+<h3>How it happens</h3>
+<p>Slop usually comes from a few common habits:</p>
+<ul>
+  <li>Giving the model a prompt without enough guidance or your own content, leaving it to fill in the blanks with generic material.</li>
+  <li>Stopping once a draft looks clean instead of spending the time to edit.</li>
+  <li>Most important: sending output you have not read through carefully.</li>
 </ul>
 
 <h2>How to recognize it</h2>
 <p>These signs apply to your own drafts and to what lands in your inbox.</p>
 <ul>
-  <li><strong>Length without content.</strong> Three paragraphs where two sentences would serve.</li>
-  <li><strong>Hedging on every claim.</strong> The piece never commits to a recommendation.</li>
-  <li><strong>No specifics.</strong> No names, numbers, dates, or local detail.</li>
-  <li><strong>Aphorisms.</strong> An aphorism is a short, wise-sounding line that would fit almost any topic, such as "Communication is the foundation of good teamwork." It reads like a conclusion and tells the reader nothing about the case in front of them.</li>
-  <li><strong>The wrong tone for the reader.</strong> Formal language in a note to a friend or a peer.</li>
-  <li><strong>Content the reader has no use for.</strong> An explanation of something they already know.</li>
-  <li><strong>No value added by the sender.</strong> Nothing in it reflects the sender's judgment, experience, or knowledge of the situation. Anyone could have produced it with the same prompt.</li>
+  <li><strong>Low relevance.</strong> The draft explains things your reader already knows, answers a broader question than the one in front of you, or misses what the group needs to decide.</li>
+  <li><strong>Sameness and boilerplate.</strong> Boilerplate is reusable filler text or template design that could sit on almost any page without changing a word. In writing, it looks like predictable openings, tidy wrap-up lines, and the same phrasing repeated across unrelated topics. On websites and slides, it shows up as stock welcome banners, generic icon rows, and decorative sections that get in the way of what someone came to find.</li>
+  <li><strong>Polish without substance.</strong> Clean formatting, neat headings, and a smooth layout can make a draft look finished even when it is missing the dates, numbers, names, or local detail needed to move the work forward.</li>
+  <li><strong>Aphorisms and hedging.</strong> An aphorism is a short, wise-sounding line that would fit almost any topic, such as “Communication is the foundation of good teamwork.” Alongside hedging on every claim, it reads like a conclusion without making a clear recommendation.</li>
+  <li><strong>The wrong tone or format.</strong> Formal language in a note to peers you work with every day, or three long paragraphs where two sentences or a short list would serve better.</li>
+  <li><strong>No value added by the sender.</strong> Nothing in it reflects the sender’s judgment, experience, or knowledge of the situation. Anyone could have produced it with the same prompt.</li>
 </ul>
 
-<h2>An Email to Faculty</h2>
+<h3>What slop looks like in an email</h3>
 <p><span class="draft-label">Illustrative</span></p>
 <div class="compare">
   <div class="side">
-    <div class="label">First draft, forwarded</div>
+    <div class="label">First draft, sent unedited</div>
     <div class="result">
-      <p>I hope this message finds you well. I am writing to share some important updates regarding our upcoming simulation sessions. After careful consideration and valuable input from stakeholders, we have made adjustments designed to enhance the learning experience. Please review the attached details at your earliest convenience.</p>
-      <span class="verdict">Accurate. The reader still has to open the attachment to learn anything, and colleagues are addressed like strangers.</span>
+      <p>I hope this message finds you well. As we prepare for the upcoming semester, we remain committed to providing a high-quality, engaging simulation experience for our residents. After reviewing faculty availability and gathering feedback from the group, we have adjusted the monthly schedule to better support participation. Beginning in January, simulation sessions will transition from the first Tuesday of each month to the second Thursday from 1:00 to 3:00 pm, remaining in our usual location. We appreciate your continued dedication to resident education. Please reach out by Friday if you anticipate any scheduling conflicts so we can coordinate coverage accordingly.</p>
+      <span class="verdict">Every fact is accurate. The reader still has to wade through filler to find the new time, and colleagues are addressed like strangers.</span>
     </div>
   </div>
   <div class="side strong">
     <div class="label">After editing</div>
     <div class="result">
       <p>Hey everyone, starting in January, simulation will move from the first Tuesday of the month to the second Thursday, 1–3 pm. Same room as before. If you have a teaching conflict at that time, please let me know by Friday so I can find coverage. Thanks!</p>
-      <span class="verdict">Shorter, specific, written the way colleagues talk, and it tells the reader what to do.</span>
+      <span class="verdict">Same facts in a third of the words, written the way colleagues talk, with the request clear right away.</span>
     </div>
   </div>
 </div>
 
+<h3>What slop looks like on a webpage</h3>
+<p>These are two of my own sites: an early version of this guide and a personal recipe site. On the first prompt, both came back looking tidy and almost interchangeable: the same cream-and-green palette, generic taglines, and decorative blocks taking up the top of the screen.</p>
+<div class="compare visual-compare">
+  <div class="side">
+    <div class="label">First version · This guide</div>
+    <a class="shot-link" href="{{pre}}assets/quality-workflows-v1.webp" data-title="First version · Practical AI Workflows"><img src="{{pre}}assets/quality-workflows-v1.webp" alt="First-prompt version of Practical AI Workflows with a cream background, large headline reading AI gets interesting when it starts removing friction, and an aphorism strip reading Agency." width="1024" height="640" loading="lazy"></a>
+    <div class="result">
+      <span class="verdict">Polished on the surface, yet full of slogans (“removing friction,” “Not a course in prompting,” “The main variable: Agency”). A visitor still cannot tell who wrote it, who it is for, or where to begin.</span>
+    </div>
+  </div>
+  <div class="side strong">
+    <div class="label">After revision</div>
+    <a class="shot-link" href="{{pre}}assets/quality-workflows-current.webp" data-title="After revision · Practical AI Workflows"><img src="{{pre}}assets/quality-workflows-current.webp" alt="Current Practical AI Workflows home page with a clear title, audience description, author name, and numbered module navigation on the left." width="1024" height="640" loading="lazy"></a>
+    <div class="result">
+      <span class="verdict">Plain title, clear audience, author listed, and the numbered modules visible right away on the left.</span>
+    </div>
+  </div>
+</div>
+<div class="compare visual-compare">
+  <div class="side">
+    <div class="label">First version · Family recipe site</div>
+    <a class="shot-link" href="{{pre}}assets/quality-recipes-v1.webp" data-title="First version · The Family Table"><img src="{{pre}}assets/quality-recipes-v1.webp" alt="First-prompt version of a recipe site titled The Family Table with the same cream-and-green look, taglines like Good food. Familiar favorites., a Made to be shared stamp, and recipes pushed to the bottom." width="1024" height="640" loading="lazy"></a>
+    <div class="result">
+      <span class="verdict">The same cream-and-green look as the AI guide, plus layers of filler copy (“Good food. Familiar favorites,” “Made to be shared,” “A little bit of everything”) that push the recipes off the screen.</span>
+    </div>
+  </div>
+  <div class="side strong">
+    <div class="label">After revision</div>
+    <a class="shot-link" href="{{pre}}assets/quality-recipes-current.webp" data-title="After revision · Nourish recipe site"><img src="{{pre}}assets/quality-recipes-current.webp" alt="Current Nourish recipe site with filler taglines removed and Add recipe, Grocery list, Saved, search, and recipe categories visible immediately." width="1024" height="640" loading="lazy"></a>
+    <div class="result">
+      <span class="verdict">Slogans removed. Adding a recipe, checking the grocery list, searching, and browsing categories are all front and center.</span>
+    </div>
+  </div>
+</div>
+
+<h2>Start with intention</h2>
+<p>The way to avoid slop is intentionality. Before you ask the model to draft or build anything, think carefully through three things: what you want it to accomplish, who will use it, and the most concise, form-friendly way for that information to reach them.</p>
+<p>Once you are clear on those, a few practical habits carry that intention into the finished piece:</p>
+<ul>
+  <li><strong>Pick the right format up front.</strong> Tell the model what container fits how the reader will use it (a short email, a one-page handout, a table, or a checklist) instead of letting it default to three paragraphs of prose or a multi-section webpage.</li>
+  <li><strong>Edit by cutting.</strong> Good editing with AI is mostly subtraction: removing throat-clearing openings, background your audience already knows, and closing summaries that repeat what you already said. You can cut it yourself or tell the model directly, such as “Cut this by a third without losing any dates, decisions, or action items.”</li>
+  <li><strong>Read it out loud, or walk through it as an outline.</strong> Read the output aloud, or trace through its headings and main points as if you were explaining what you intend to a colleague. Stiff wording, filler, and gaps in logic stand out right away.</li>
+</ul>
+
 <h2 id="own-content">Start with your own content</h2>
-<p>One of the easiest ways to improve the quality of the output is to start with as much of your own content as you can, however disorganized.</p>
-<p>This holds for emails, teaching material, reviews of journal articles, presentations, papers, and website builds. Put in your voice, your judgment, and your specific knowledge first, however disorganized, and let the model organize and build from that.</p>
-<p>The more of the substance you supply, the less generic filler you’ll have to edit out later or risk passing along to someone else. <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a> shows how to talk through the task in your own words.</p>
+<p>One of the easiest ways to improve the output is to start with as much of your own content as you can, however disorganized. This holds for emails, teaching material, reviews of journal articles, presentations, papers, and websites. Put in your voice, your judgment, and your specific knowledge first, and let the model organize and build from that. <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a> shows how to talk through the task in your own words.</p>
 <p>In my experience, it takes less time to write a messy email and ask the model to improve the wording and organization than to have it write the email from scratch and then try to fix it. The result usually sounds more like me, too.</p>
-<p>The same thing happens on a larger scale with websites and slide decks. As we saw in <a href="{{pre}}core/iteration.html">Iterate and verify</a>, the model will fill in what you leave out. If you give it only a rough outline of the content, you may spend more time cutting filler and removing material you never intended to include than you would have spent writing out your main points.</p>
+<p>The same thing happens on a larger scale with websites and slide decks. As we saw in <a href="{{pre}}core/iteration.html">Iterate and verify</a>, the model will fill in what you leave out. If you give it only a rough outline, you may spend more time cutting filler and removing material you never intended to include than you would have spent writing out your main points.</p>
 
-<h2 id="direction">Choose a direction before you build</h2>
-<p>The model fills in the gaps in the design, too. Leave the layout, colors, and typefaces up to it and you may get a site that looks like dozens of others. It is much easier to change the layout of one page than to redesign an entire teaching site.</p>
+<h2 id="direction">Show examples and preview early</h2>
+<p>The model fills in gaps in design and style the same way it fills in missing content. Leave the layout, colors, and typefaces up to it and you may get a site that looks like dozens of others. Uploading examples and asking for previews gives the model much more information about what you want, and gives you a chance to steer toward your intention early before you invest time in a full build.</p>
 <ul>
-  <li><strong>Show what you like.</strong> Bring a color palette, a screenshot of a layout that reads well, or a handout in the tone you want. Say what you like in each and what to leave out.</li>
-  <li><strong>Ask for several versions.</strong> Compare three to five quick mockups of the same page. Choose one or combine the parts you like before the model builds the rest.</li>
+  <li><strong>Show what you like, and say why.</strong> Bring a color palette, a screenshot of a layout that reads well, or a handout in the tone you want. Say what to keep and what to leave out: “I like the way this handout uses white space to separate the cases. Keep that spacing, make the type larger, and leave out the dark background.”</li>
+  <li><strong>Preview a small piece first.</strong> Compare a few designs for one slide before creating a 50-slide deck, look at three to five mockups of one page before building a full site, read a paragraph or two to check the writing style before generating a long document, or try a short clip before generating an entire video.</li>
 </ul>
-<div class="exchange"><div class="who"><span>Before a site build</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Show me three to five different layouts for the same page of the teaching site. Use the same content and the attached color palette for each. I like the spacing and plain headings in the attached screenshot. Leave out the dark background. Show me the mockups first and wait for me to choose before building the rest of the site.</pre></div></div>
-<p>The same approach works for writing. Ask for the opening paragraph of a handout in two or three registers, pick one, and have the model continue in it.</p>
-
-<h3>Preview larger projects</h3>
-<p>Examples give the model a sense of what you want. A preview lets you see how it interpreted your instructions and change direction before you invest a lot of time and tokens.</p>
-<ul>
-  <li>Compare a few designs for the same slide before creating a 50-slide deck.</li>
-  <li>Read a paragraph or two to get a feel for the writing style before generating a long document.</li>
-  <li>Look at several website mockups side by side before building the full site.</li>
-  <li>Try a short clip before generating an entire video.</li>
-</ul>
-<p>When you share a reference, tell the model which qualities you want it to emulate. For example, “I like the way this handout uses white space to separate the cases. Keep that spacing, but make the type larger.”</p>
+<div class="exchange"><div class="who"><span>Example prompt · Before a site build</span></div><div class="body"><pre>Show me three to five different layouts for the same page of the teaching site. Use the same content and the attached color palette for each. I like the spacing and plain headings in the attached screenshot. Leave out the dark background. Show me the mockups first and wait for me to choose before building the rest of the site.</pre></div></div>
+<figure class="mockups-fig">
+  <div class="mockups-grid">
+    <div class="mockup-card">
+      <div class="mockup-bar">A · Dusk</div>
+      <a class="shot-link" href="{{pre}}assets/quality-mockup-dusk.webp" data-title="A · Dusk — AI Video Guide mockup"><img src="{{pre}}assets/quality-mockup-dusk.webp" alt="Dusk mockup of the AI Video Guide Next moves page with warm cream background, white numbered step cards, and dark slate cost tiles." width="960" height="1231" loading="lazy"></a>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-bar">B · Ridge</div>
+      <a class="shot-link" href="{{pre}}assets/quality-mockup-ridge.webp" data-title="B · Ridge — AI Video Guide mockup"><img src="{{pre}}assets/quality-mockup-ridge.webp" alt="Ridge mockup of the AI Video Guide Next moves page with dark navy top band, light slate background, white step cards, and sage cost tiles." width="960" height="1231" loading="lazy"></a>
+    </div>
+    <div class="mockup-card">
+      <div class="mockup-bar">C · Night</div>
+      <a class="shot-link" href="{{pre}}assets/quality-mockup-night.webp" data-title="C · Night — AI Video Guide mockup"><img src="{{pre}}assets/quality-mockup-night.webp" alt="Night mockup of the AI Video Guide Next moves page with dark navy background, dark cards, and warm tan cost tiles." width="960" height="1231" loading="lazy"></a>
+    </div>
+  </div>
+  <figcaption>Three mockups of the same page from my AI Video Guide (Dusk, Ridge, and Night), generated to compare color and contrast before building out the rest of the site. Select any mockup to enlarge.</figcaption>
+</figure>
 <p>The <a href="{{pre}}core/start-here.html#data">data rules</a> apply to screenshots and other reference files you upload.</p>
 
 <section class="band"><h2>What to check before you send</h2>
-<p>Match the effort to the project and the audience. A note to yourself may need a quick read. An email to the whole department deserves a careful edit. For a teaching site that residents will use all year, ask a resident to try it before you share it widely.</p>
+<p>Match the effort to the project and the audience. A note to yourself may need a quick read. An email to the whole department deserves a careful edit. For a teaching site that residents will use all year, ask a resident to try it before you share it widely. Once you have <a href="{{pre}}core/iteration.html">checked the facts and sources</a>, run through these questions:</p>
 <div class="checklist"><ul>
   <li><strong>Purpose.</strong> What should the reader understand or be able to do? How easy is it to find what they need?</li>
-  <li><strong>Accuracy.</strong> Have I <a href="{{pre}}core/iteration.html">checked the facts</a> against sources I opened and read?</li>
-  <li><strong>Judgment.</strong> What have I added from my own experience or knowledge of the situation? Have I explained why it matters?</li>
-  <li><strong>Editing.</strong> Does each section lead naturally to the next? What could I cut without losing anything the reader needs?</li>
-  <li><strong>Tone.</strong> Does this sound like the way I would talk to these people?</li>
-  <li><strong>Design.</strong> Is it pleasing to look at? Do the type, spacing, and colors work well together? Does the most important information catch my eye first?</li>
-  <li><strong>Visuals.</strong> Does each image, graph, or diagram help explain something? Can the audience read the labels from the back of the room?</li>
-  <li><strong>Usability.</strong> Have I tried the finished version the way the reader will use it? Open the site on a phone, follow the links, or print a copy of the handout.</li>
-  <li>Would I be proud to put my name on this, and can I answer for every part of it?</li>
-</ul></div></section>
+  <li><strong>Substance.</strong> What have you added from your own judgment or knowledge of the situation? Does this meaningfully move the work forward?</li>
+  <li><strong>Editing.</strong> Does each section lead naturally to the next? What could you cut without losing anything the reader needs?</li>
+  <li><strong>Tone.</strong> Does this sound like the way you would talk to these people?</li>
+  <li><strong>Design and visuals.</strong> Does the format fit how this will be read? Does the most important information stand out first, and can the back row read every label on a slide or figure?</li>
+  <li><strong>Usability.</strong> Have you tried the finished version the way the reader will use it? Open the site on a phone, follow the links, or print a copy of the handout.</li>
+</ul></div>
+<p><strong>Final check:</strong> Would you be proud to put your name on this, and can you answer for every part of it?</p>
+</section>
 
 <h2>When to skip AI</h2>
 <ul>
