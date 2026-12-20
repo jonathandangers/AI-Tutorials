@@ -1,4 +1,4 @@
-/* Animated loop figure in Running larger projects. Needs GSAP, loaded just before this file. */
+/* Animated stage loop figure in Running larger projects. Needs assets/gsap.min.js, loaded just before this file. */
 (function () {
   var fig = document.getElementById('wf2d');
   if (typeof gsap === 'undefined') return;
@@ -9,11 +9,11 @@
   var nowEl = document.getElementById('wf-now');
   var chips = Array.prototype.slice.call(fig.querySelectorAll('.beats button'));
   var BEATS = [
-    { h: 'Read the current state.', p: 'Open a new chat. Give it the project description, the current state, and any reference files this stage needs.' },
-    { h: 'Work one stage.', p: 'Draft, critique, revise. Only this stage, only in this chat.' },
-    { h: 'You approve.', p: 'Nothing leaves the chat until you would stand behind it.' },
-    { h: 'Save to the home.', p: 'The approved output goes in, and the current state is updated.' },
-    { h: 'Close the chat.', p: 'The home has everything worth keeping. The next stage starts in a new chat.' }
+    { h: 'Read the current state.', p: 'Open a fresh chat. Give it the current state, any reference files this stage needs, and the project description if it is not already in project instructions.' },
+    { h: 'Work one stage.', p: 'Draft, critique, and verify. Keep this chat focused on this single stage.' },
+    { h: 'You approve.', p: 'Nothing moves to the project home until you would put your name on it.' },
+    { h: 'Save to the home.', p: 'Save the finished output in Approved outputs and update the current state.' },
+    { h: 'Close the chat.', p: 'The project home holds everything worth keeping. Start the next stage in a fresh chat.' }
   ];
   var INTRO = { h: 'Set up once.', p: 'The project description says what you are making: goals, audience, requirements, and what done looks like. Reference files sit beside it. The plan becomes the current state.' };
   /* beat starts within one loop; the gaps are pauses between beats */
@@ -119,7 +119,7 @@
       nowEl.innerHTML = '<strong>' + d.h + '</strong>' + d.p;
       chips.forEach(function (c, j) { if (j === b) c.setAttribute('aria-current', 'step'); else c.removeAttribute('aria-current'); });
     }
-    playBtn.textContent = !tl.paused() ? 'Pause' : (!played ? 'Watch the loop' : (x >= END - 0.01 ? 'Replay' : 'Play'));
+    playBtn.textContent = !tl.paused() ? 'Pause' : (!played ? 'Watch stage loop' : (x >= END - 0.01 ? 'Replay' : 'Play'));
   }
   function run(from, to) { played = true; stopAt = to; tl.pause(); tl.time(from); tl.play(); sync(); }
   function jump(to) { tl.pause(); tl.time(to - 0.001); shown = -2; sync(); }
@@ -140,6 +140,6 @@
     });
   });
 
-  /* rests on the full picture until the reader presses Watch the loop */
+  /* rests on the full picture until the reader presses Watch stage loop */
   tl.time(END); stopAt = END; sync();
 })();
