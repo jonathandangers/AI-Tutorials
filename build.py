@@ -49,7 +49,7 @@ PAGES = [
     ("core/project-workflow.html", "Running larger projects", "Larger projects", "core", "", "flow"),
 
     ("core/models.html", "Models, reasoning, and usage", "Models and usage", "deeper", "", "gauge"),
-    ("core/connectors.html", "Connectors", "Connectors", "deeper", "", "plug"),
+    ("core/connectors.html", "Connectors and scheduled tasks", "Connectors and scheduled tasks", "deeper", "", "plug"),
     ("core/going-deeper.html", "Skills", "Skills", "deeper", "", "blocks"),
     ("core/on-your-computer.html", "AI that works on your computer", "On your computer", "deeper", "", "folder"),
 

@@ -1,20 +1,12 @@
 <p class="eyebrow">Going deeper</p>
-<h1>Connectors</h1>
+<h1>Connectors and scheduled tasks</h1>
 
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>A connector gives the model access to one service and the actions that service allows.</li>
-    <li>Research connectors such as PubMed and Consensus search the literature, so answers start from real papers.</li>
-    <li>Connectors follow the data rules. A personal AI account connected to a KUMC system is still a personal account.</li>
-    <li>A scheduled task runs a prompt on a timetable you set. It needs a connector only to reach another service.</li>
-  </ul>
-</div>
+<p>Connectors let the model read from, and sometimes write to, services where your material already lives, such as PubMed, Google Drive, or GitHub. Scheduled tasks run a saved prompt on a timetable you set, with or without a connector attached.</p>
+<p>The examples on this page use personal AI accounts on public material. Available connectors and scheduling features vary by platform and often require a paid subscription (<a href="{{pre}}core/models.html#tiers">Models, reasoning, and usage</a>).</p>
 
 <h2>What a connector does</h2>
-<p>Copying and pasting works well when you are starting out. A connector removes that step: the model can read from, and sometimes write to, the place where your material already lives. You turn connectors on in the tool's settings, one service at a time, and the service asks you to approve the access.</p>
-<p>With a connector in place you can ask in plain language for things that used to take several steps: find a file, summarize a folder, search the literature on a question, or add an entry to a database.</p>
-<p>The examples on this page use personal AI accounts. Available connectors depend on the service and your account settings.</p>
+<p>Copying and pasting works well when you are starting out. A connector removes that step by linking your AI tool to an external service. You turn connectors on in the tool's settings, one service at a time, and the service asks you to approve the access.</p>
+<p>With a connector in place, you can ask in plain language for things that used to take several steps: find a file, summarize a folder, search the literature on a question, or add an entry to a database.</p>
 <a class="demo-btn" href="{{pre}}assets/demo-connectors.mp4" data-title="Connectors: adding PubMed and running a literature search"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:41</span></a>
 
 <h2>Connectors worth knowing about</h2>
@@ -26,31 +18,33 @@
     <tr><td><strong>Consensus</strong></td><td>Search peer-reviewed papers by question and report study design and sample size</td><td>A quick view of what the evidence says before you write a slide</td></tr>
     <tr><td><strong>Google Drive</strong></td><td>Find and read files in your personal Drive</td><td>Pull last year's lecture notes into a new teaching page</td></tr>
     <tr><td><strong>GitHub</strong></td><td>Read and update the files of a website or project</td><td>Keep a teaching site's pages versioned and published</td></tr>
-    <tr><td><strong>Notion, mail, calendar</strong></td><td>Read and update notes, messages, and events in personal accounts</td><td>A digest of journal emails; a project tracker you update by asking</td></tr>
+    <tr><td><strong>Personal mail, calendar, and Notion</strong></td><td>Read and update notes, messages, and events in personal accounts</td><td>A digest of journal emails; a project tracker you update by asking</td></tr>
   </tbody>
 </table>
 </div>
 
 <h2 id="access">What you give a connector access to</h2>
 <p>Suppose you want an AI tool to summarize the journal alerts in your inbox. Your prompt may ask it to read five emails. The permission you grant the connector may allow it to read substantially more.</p>
-<p>Check the permissions when you connect a service. Find out whether the tool can read information, make changes, send messages, or delete files.</p>
+<p>Check the permissions when you connect a service. Find out whether the tool can read information, make changes, send messages, or delete files. Be especially cautious about pairing write or send permissions with an inbox or shared drive whose contents come from other people, since text inside an incoming message or shared file can steer the model into unintended actions.</p>
 <p>Where available, limit access to the specific folders, accounts, or resources the task requires. Disconnect services you have stopped using.</p>
 <div class="stop"><p><strong>Keep personal AI accounts disconnected from KUMC email, OneDrive, SharePoint, and other institutional systems.</strong></p></div>
+<p>For institutional work that needs connected files or email, a paid Microsoft 365 Copilot license connects directly to OneDrive, Outlook, and Teams inside the KUMC boundary. Check <a href="{{pre}}core/start-here.html#data">Start here</a> for account sign-in, Enterprise Data Protection, and approved uses.</p>
 <div class="note"><p><strong>Building a tool that uses health system data?</strong> A custom-built AI tool needs approval from the health system's Executive AI Steering Committee before use, the same as a purchased one. Ask before you build.</p></div>
 
 <h2>Retrieval still needs checking</h2>
-<p>A connector grounds the answer in a real source, which makes invented citations much less likely. The model can still choose the wrong paper or misstate a finding. Open the link and compare the summary with the abstract, as described in <a href="{{pre}}core/iteration.html">Iterate and verify</a>.</p>
+<p>A connector grounds the answer in a real source, which makes invented citations much less likely. The model can still choose the wrong paper or misstate a finding, and connectors such as PubMed read abstracts rather than full-text articles. Open the link, compare the summary with the abstract, and read the full paper when methods or clinical details matter (<a href="{{pre}}core/iteration.html">Iterate and verify</a>).</p>
 
 <h2 id="scheduled">Scheduled tasks</h2>
-<p>A scheduled task is a prompt the model runs on a timetable you set, with no chat open. It has two parts: the instruction and the schedule. Scheduling and connectors are separate features. A task needs a connector only when it has to reach another service, as the weekly literature search does: PubMed for the search and mail for the delivery.</p>
-<p>Run a task by hand until the result is what you want, then put it on a schedule. Tasks that suit this:</p>
+<p>A scheduled task is a prompt the model runs on a timetable you set, with no chat open. It has two parts: the instruction and the schedule. Scheduling and connectors are separate features. Without a mail connector, the finished result waits in your AI app for you to review; add connectors only when the task needs another service, such as PubMed for a weekly literature search and Gmail for delivery.</p>
+<p>Tasks that suit a schedule:</p>
 <ul>
   <li>A literature search every Monday on the topics you teach</li>
   <li>A digest of journal and society emails twice a week</li>
   <li>A quiz from your own material, sent on the days you choose</li>
   <li>A reminder that arrives with the material already prepared</li>
 </ul>
-<p>Write the instruction with enough detail for the model to do what you ask without you present: what to look for, how much to send, what each item includes, and where to deliver it. Set a ceiling such as "up to 5", so a quiet week produces a short message.</p>
+<p>Write the instruction with enough detail for the model to run without you present: what to look for, how much to send, what each item includes, and where to deliver it. Set a ceiling such as "up to 5", so a quiet week produces a short message.</p>
+<p>Run the prompt manually first and confirm that the output is reliable before turning on the schedule. Once it is running, check the results periodically to confirm the task is still working as expected and that your topics, filters, and instructions are still current. Scheduled runs count toward your plan's usage limits, so switch routine tasks to a default model once the prompt works well (<a href="{{pre}}core/models.html#managing-usage">Models, reasoning, and usage</a>).</p>
 <p>Start with tasks that return information to you for review. For tasks that change records, publish content, or communicate with other people, build in an approval step and a way to recover from mistakes.</p>
 <p>Every task has to follow the <a href="{{pre}}core/start-here.html#data">data rules</a>. On a personal AI account, schedule work on public information only.</p>
 <a class="demo-btn" href="{{pre}}assets/demo-scheduled-tasks.mp4" data-title="Scheduled tasks: a weekly PubMed search sent by email"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:45</span></a>
