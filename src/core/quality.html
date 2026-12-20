@@ -72,7 +72,7 @@
     <div class="label">First version · Family recipe site</div>
     <a class="shot-link" href="{{pre}}assets/quality-recipes-v1.webp" data-title="First version · The Family Table"><img src="{{pre}}assets/quality-recipes-v1.webp" alt="First-prompt version of a recipe site titled The Family Table with the same cream-and-green look, taglines like Good food. Familiar favorites., a Made to be shared stamp, and recipes pushed to the bottom." width="1024" height="640" loading="lazy"></a>
     <div class="result">
-      <span class="verdict">The same cream-and-green look as the AI guide, plus layers of filler copy (“Good food. Familiar favorites,” “Made to be shared,” “A little bit of everything”) that push the recipes off the screen.</span>
+      <span class="verdict">Passable on first glance, yet all the generic filler (“Good food. Familiar favorites,” “Made to be shared,” “A little bit of everything”) makes the page busy and detracts from usability by pushing the recipes down the screen.</span>
     </div>
   </div>
   <div class="side strong">
@@ -84,26 +84,20 @@
   </div>
 </div>
 
-<h2>Start with intention</h2>
-<p>The way to avoid slop is intentionality. Before you ask the model to draft or build anything, think carefully through three things: what you want it to accomplish, who will use it, and the most concise, form-friendly way for that information to reach them.</p>
-<p>Once you are clear on those, a few practical habits carry that intention into the finished piece:</p>
-<ul>
-  <li><strong>Pick the right format up front.</strong> Tell the model what container fits how the reader will use it (a short email, a one-page handout, a table, or a checklist) instead of letting it default to three paragraphs of prose or a multi-section webpage.</li>
-  <li><strong>Edit by cutting.</strong> Good editing with AI is mostly subtraction: removing throat-clearing openings, background your audience already knows, and closing summaries that repeat what you already said. You can cut it yourself or tell the model directly, such as “Cut this by a third without losing any dates, decisions, or action items.”</li>
-  <li><strong>Read it out loud, or walk through it as an outline.</strong> Read the output aloud, or trace through its headings and main points as if you were explaining what you intend to a colleague. Stiff wording, filler, and gaps in logic stand out right away.</li>
-</ul>
+<h2>Creating quality</h2>
+<p>The way to create quality instead of slop is intentionality. Before you ask the model to draft or build anything, think carefully through three things: what you want it to accomplish, who will use it, and the most concise, form-friendly way for that information to reach them. Tell the model what container fits how the reader will use it (a short email, a one-page handout, a table, or a checklist) instead of letting it default to three paragraphs of prose or a multi-section webpage.</p>
 
-<h2 id="own-content">Start with your own content</h2>
+<h3 id="own-content">Start with your own content</h3>
 <p>One of the easiest ways to improve the output is to start with as much of your own content as you can, however disorganized. This holds for emails, teaching material, reviews of journal articles, presentations, papers, and websites. Put in your voice, your judgment, and your specific knowledge first, and let the model organize and build from that. <a href="{{pre}}core/context.html#brain-dump">Giving the model context</a> shows how to talk through the task in your own words.</p>
 <p>In my experience, it takes less time to write a messy email and ask the model to improve the wording and organization than to have it write the email from scratch and then try to fix it. The result usually sounds more like me, too.</p>
 <p>The same thing happens on a larger scale with websites and slide decks. As we saw in <a href="{{pre}}core/iteration.html">Iterate and verify</a>, the model will fill in what you leave out. If you give it only a rough outline, you may spend more time cutting filler and removing material you never intended to include than you would have spent writing out your main points.</p>
 
-<h2 id="direction">Show examples and preview early</h2>
-<p>The model fills in gaps in design and style the same way it fills in missing content. Leave the layout, colors, and typefaces up to it and you may get a site that looks like dozens of others. Uploading examples and asking for previews gives the model much more information about what you want, and gives you a chance to steer toward your intention early before you invest time in a full build.</p>
-<ul>
-  <li><strong>Show what you like, and say why.</strong> Bring a color palette, a screenshot of a layout that reads well, or a handout in the tone you want. Say what to keep and what to leave out: “I like the way this handout uses white space to separate the cases. Keep that spacing, make the type larger, and leave out the dark background.”</li>
-  <li><strong>Preview a small piece first.</strong> Compare a few designs for one slide before creating a 50-slide deck, look at three to five mockups of one page before building a full site, read a paragraph or two to check the writing style before generating a long document, or try a short clip before generating an entire video.</li>
-</ul>
+<h3 id="direction">Show examples of what you like</h3>
+<p>The model fills in gaps in design and style the same way it fills in missing content. Leave the layout, colors, and tone up to it and you may get a site that looks like dozens of others. Upload a screenshot of a layout that reads well, a color palette, or a handout in the tone you want, and tell the model what to keep and what to leave out: “I like the way this handout uses white space to separate the cases. Keep that spacing, make the type larger, and leave out the dark background.”</p>
+<p>Once you find writing or design instructions that reliably give you better drafts, save them so you do not have to retype them in every chat. <a href="{{pre}}core/going-deeper.html#starter-skills">Skills</a> explains how to reuse instructions across projects and includes starter guides for plain writing and readable webpages.</p>
+
+<h3>Preview before building the rest</h3>
+<p>A small preview shows how the model interpreted your instructions and gives you a chance to steer toward your intention early, before you invest time in a full build. Compare a few designs for one slide before creating a 50-slide deck, look at three to five mockups of one page before building a full site, read a paragraph or two to check the writing style before generating a long document, or try a short clip before generating an entire video.</p>
 <div class="exchange"><div class="who"><span>Example prompt · Before a site build</span></div><div class="body"><pre>Show me three to five different layouts for the same page of the teaching site. Use the same content and the attached color palette for each. I like the spacing and plain headings in the attached screenshot. Leave out the dark background. Show me the mockups first and wait for me to choose before building the rest of the site.</pre></div></div>
 <figure class="mockups-fig">
   <div class="mockups-grid">
@@ -123,6 +117,13 @@
   <figcaption>Three mockups of the same page from my AI Video Guide (Dusk, Ridge, and Night), generated to compare color and contrast before building out the rest of the site. Select any mockup to enlarge.</figcaption>
 </figure>
 <p>The <a href="{{pre}}core/start-here.html#data">data rules</a> apply to screenshots and other reference files you upload.</p>
+
+<h3>Review and edit carefully</h3>
+<p>Read the entire draft before sharing it, even when it looks clean at first glance. Two simple habits catch most problems quickly:</p>
+<ul>
+  <li><strong>Edit by cutting.</strong> Good editing with AI is mostly subtraction: removing stock openings, background your audience already knows, and closing summaries that repeat what you already said. You can cut it yourself or tell the model directly, such as “Cut this by a third without losing any dates, decisions, or action items.”</li>
+  <li><strong>Read it out loud, or walk through it as an outline.</strong> Read the output aloud, or trace through its headings and main points as if you were explaining what you intend to a colleague. Stiff wording, filler, and gaps in logic stand out right away.</li>
+</ul>
 
 <section class="band"><h2>What to check before you send</h2>
 <p>Match the effort to the project and the audience. A note to yourself may need a quick read. An email to the whole department deserves a careful edit. For a teaching site that residents will use all year, ask a resident to try it before you share it widely. Once you have <a href="{{pre}}core/iteration.html">checked the facts and sources</a>, run through these questions:</p>
