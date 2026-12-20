@@ -30,38 +30,70 @@
 <h1>Models, reasoning, and usage</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/></svg></div></div></header>
 <article class="page">
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>Use the most capable model, with more reasoning, for large projects, format conversions, and planning.</li>
-    <li>A fast model is enough for short rewrites and simple questions.</li>
-    <li>Check your usage when it matters, and keep experimenting either way.</li>
-  </ul>
-</div>
+<p>Most AI platforms let you choose which model answers your prompt and how long it spends thinking before responding. For standard questions, short emails, simple revisions, and most automated tasks, the default setting works well. For a larger project, switching to a more capable model saves rework, though it runs slower and draws more from your account's usage limits.</p>
+<p>I use the default model for routine work and reach for the most capable model on any large project. My time matters, and waiting an extra minute for a cleaner result beats spending twenty minutes fixing a weak draft.</p>
 
-<h2>Model choice</h2>
-<p>Most platforms offer a faster, lighter model and a slower, more capable one. The faster model handles short rewrites and simple questions well. The more capable model earns its cost on work with many parts that have to stay consistent.</p>
-<p>Three kinds of work where I reach for the most capable model:</p>
+<h2 id="model-choice">Model capability and reasoning</h2>
+<p>Platforms typically offer a range of models: a fast, lighter option for quick tasks, an everyday default, and a flagship model built for complex work. Many also offer an automatic setting that picks a model for each request, plus a control for reasoning effort (how long the model works through a problem step by step before writing its answer). Some tools combine both choices into a single menu.</p>
+<p>Moving up in capability or reasoning effort brings two tradeoffs:</p>
+<ul>
+  <li><strong>Speed.</strong> A lighter model answers in seconds. A flagship model with extended reasoning can take a minute or more, which slows down quick back-and-forth editing.</li>
+  <li><strong>Usage.</strong> More capable models and longer reasoning draw down your account's usage limits much faster.</li>
+</ul>
+<p>Four kinds of work where the most capable model and higher reasoning usually pay off:</p>
 <ul>
   <li><strong>Large projects across several documents.</strong> A lecture series or a teaching site where a change in one file has to carry through to the others.</li>
   <li><strong>Converting material into a new format.</strong> Turning a Word document of lecture notes into a visual HTML page, or a chapter into slides with speaker notes.</li>
   <li><strong>Strategic planning.</strong> Laying out a curriculum, sequencing a project, or weighing options before committing time to one.</li>
+  <li><strong>Deep critique and complex analysis.</strong> Reviewing a grant draft for weak arguments, checking a teaching case for subtle errors, or synthesizing dense guidelines.</li>
+</ul>
+<p>A more capable model handles structure and nuance better and makes fewer careless mistakes. It can still misstate a guideline or invent a citation, so finished work requires the same checks described in <a href="../core/iteration.html">Iterate and verify</a>.</p>
+
+<h2 id="tiers">Free and paid tiers</h2>
+<p>The <a href="../core/start-here.html#tools">personal AI tools</a> introduced in Start here separate what you get on a free account from what you get on a paid subscription. Your tier affects which models you can choose, how much work you can finish before hitting a limit, and which larger-project features are available.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">Tier</th><th scope="col">Model access</th><th scope="col">Usage and features</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Free</strong></td><td>Defaults to lighter models; limited or no access to flagship models, and sessions may step down to a smaller model once you hit a cap.</td><td>Smallest usage limits and shorter context windows. Sufficient for trying core techniques on public material.</td></tr>
+    <tr><td><strong>Standard paid</strong></td><td>Regular access to default and flagship models, plus higher reasoning modes.</td><td>Substantially higher usage limits, larger context windows, platform projects, and access to <a href="../core/connectors.html">connectors</a> and <a href="../core/on-your-computer.html">desktop apps</a>.</td></tr>
+    <tr><td><strong>Higher-usage paid</strong></td><td>Same frontier models, often with earlier access to new releases or maximum-reasoning modes.</td><td>Multiplied usage allowances built for daily heavy projects, long documents, and desktop apps that run many steps per request.</td></tr>
+  </tbody>
+</table>
+</div>
+<p>If you test a complex task on a free account and get thin or erratic output, check which model answered. People often judge an AI tool on a lightweight free model without seeing what its flagship tier can do.</p>
+<div class="note"><p><strong>Microsoft Copilot at KUMC.</strong> Standard institutional Copilot Chat relies on automatic model routing. A paid Microsoft 365 Copilot license can add a model picker (including options from OpenAI and Anthropic), depending on what IT has enabled for your account. Picking a specific model can carry its own usage limits; switching back to Auto lets you keep working. See <a href="../core/start-here.html#data">Start here</a> for account sign-in, Enterprise Data Protection, and approved uses.</p></div>
+
+<h2 id="usage">How usage limits work</h2>
+<p>AI platforms measure usage in <strong>tokens</strong>, which are small chunks of text (roughly three-quarters of a word in English). Everything the model reads and writes counts toward your usage: your prompt, every earlier message in the chat, attached files, the model's hidden reasoning steps, and its final reply.</p>
+<p>Every plan, free or paid, caps how much usage you can consume within set reset periods. Most platforms combine a short rolling window (often a few hours) with a longer weekly or monthly cap. When you hit a limit mid-project, the platform pauses access to that model until the next reset or shifts you to a lighter model, which can interrupt work you wanted to finish in one sitting.</p>
+<p>Four things draw down a usage limit fastest:</p>
+<ul>
+  <li><strong>Flagship models.</strong> Each turn on the most capable model uses several times more of your allowance than the same turn on a lighter model.</li>
+  <li><strong>High reasoning.</strong> Extended thinking generates large amounts of internal text before the visible reply appears, and that thinking counts against your limit.</li>
+  <li><strong>Long chats.</strong> Each new message re-sends the entire earlier chat and its uploaded files as input. Turn 25 in a long chat costs far more usage than turn 1 in a fresh chat, while also risking degraded quality (<a href="../core/project-workflow.html">Running larger projects</a>).</li>
+  <li><strong>Large files and multi-step tools.</strong> Uploading long PDFs or slide decks, connecting external services, or running an <a href="../core/on-your-computer.html">app on your computer</a> that reads a whole folder makes many token-heavy calls behind the scenes for a single request.</li>
 </ul>
 
-<h2>Reasoning level</h2>
-<p>Many platforms also let you choose how long the model thinks before answering. Give the hard problems above more thinking time. For a simple task, extra reasoning mostly adds waiting.</p>
-
-<h2>Usage</h2>
-<p>Capable models, high reasoning, tool use, and large amounts of context all draw more from your plan's limits. If you are running short, check the usage page and move routine work to the faster model. While you are still learning what a workflow can do, favor trying it over rationing.</p>
+<h2 id="managing-usage">Managing usage</h2>
+<p>When you are learning what a workflow can produce, try the most capable model on real work so you can see its ceiling. Once you use AI regularly, five habits keep limits from interrupting a deadline:</p>
+<ul>
+  <li><strong>Match the model to the job.</strong> Leave routine questions, short emails, simple revisions, and scheduled summaries on the default or fast model. Save the flagship model and high reasoning for complex planning, multi-file work, and hard revisions.</li>
+  <li><strong>Mix models within a project.</strong> Use the most capable model to plan the structure, build a first page, or untangle a difficult section, then switch to the default model for straightforward formatting and cleanup.</li>
+  <li><strong>Start fresh chats and trim attachments.</strong> Open a new chat when you change topics or finish a stage, and attach only the files the current step needs. That protects both your usage allowance and output quality.</li>
+  <li><strong>Check your usage meter before a big push.</strong> Most platforms show how close you are to a reset in settings. Checking before you sit down to build a lecture or overhaul a site helps you pace your flagship turns instead of getting cut off halfway through.</li>
+  <li><strong>Upgrade when limits slow down work you value.</strong> If you regularly hit caps even after moving routine tasks to the default model, a higher subscription tier is usually cheaper than the time lost waiting for resets or repairing weaker drafts.</li>
+</ul>
 
 <section class="band warm">
-<h2>A quick guide</h2>
+<h2 id="quick-guide">A quick guide</h2>
 <div class="table-wrap">
 <table>
   <thead><tr><th scope="col">Task</th><th scope="col">Model</th><th scope="col">Reasoning</th></tr></thead>
   <tbody>
-    <tr><td>Reformat a list, adjust tone, shorten an email</td><td>Fast</td><td>Low or off</td></tr>
-    <tr><td>Summarize a meeting from a transcript and agenda</td><td>Default</td><td>Default</td></tr>
+    <tr><td>Reformat a list, adjust tone, shorten an email</td><td>Fast or default</td><td>Low or off</td></tr>
+    <tr><td>Standard questions, simple revisions, or routine meeting and journal summaries</td><td>Default</td><td>Default</td></tr>
+    <tr><td>Critique a grant draft, teaching case, or dense guideline</td><td>Most capable</td><td>High</td></tr>
     <tr><td>Turn Word lecture notes into a visual teaching page</td><td>Most capable</td><td>High</td></tr>
     <tr><td>Keep several documents in a project consistent after a change</td><td>Most capable</td><td>High</td></tr>
     <tr><td>Plan a curriculum or map out a large project</td><td>Most capable</td><td>High</td></tr>
