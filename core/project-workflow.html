@@ -30,28 +30,18 @@
 <h1>Running larger projects</h1>
 </div><div class="head-mark" aria-hidden="true"><span class="bignum">06</span></div></div></header>
 <article class="page">
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>New topic, new chat. When a chat grows long, save what you trust and start fresh.</li>
-    <li>Keep a project home outside the chat: a folder with the description, the current state, approved outputs, and reference files.</li>
-    <li>Work one stage per chat. Approve it, export it, then move on.</li>
-    <li>Instructions you keep retyping belong in project instructions or a skill.</li>
-  </ul>
-</div>
+<p>This module is for work that takes more than one sitting: a lecture, a teaching website, a resident curriculum, a grant proposal, or an ongoing committee tracker. When a project stretches across several sessions and files, keeping everything in one chat gets messy quickly. Storing finished outputs in a folder outside the chat and working one stage at a time keeps larger work on track.</p>
 
-<p>This module is for work that takes more than one sitting: a lecture series, a teaching website, a curriculum, a database. The first half explains how chats and memory behave. The second half is a six-step workflow built on that, with one loop inside it.</p>
-
-<div class="note"><p><strong>A single chat is often enough.</strong> An email, a summary, a quick question, or a first brainstorm can start and finish in one chat. Set up a project home once the work will span several sessions, or once losing the chat would cost you something.</p></div>
+<div class="note"><p><strong>A single chat is often enough.</strong> An email, a meeting summary, a quick question, or a first brainstorm can start and finish in one chat. Set up a project home once the work will span several sessions, involve several files, or need a record you can return to and share.</p></div>
 
 <h2>How chats and memory behave</h2>
-<p>The model works from what is in the current chat, as <a href="../core/start-here.html#chat">Start here</a> describes. As the chat grows, there is more for it to process. The amount a model can hold in one chat is its <strong>context window</strong>. A long chat consumes more of your plan's usage, and in a very long one the model can lose track of which instruction is the current one.</p>
-<p>For long-running work, start a fresh chat when the existing one has become unwieldy. Before you leave, export what you approved to the project home: the finished output and an updated current-state document. The next chat starts from those, so nothing depends on the old one.</p>
+<p>The model works from what is inside the current chat, as <a href="../core/start-here.html#chat">Start here</a> describes. Everything it holds at once (your messages, its replies, and any uploaded files) shares one <strong>context window</strong>. Output quality degrades substantially as a chat approaches that limit. Old drafts and superseded instructions stay in view, and every extra turn draws more from your usage limit (<a href="../core/models.html">Models, reasoning, and usage</a>). A reliable warning sign is when a draft you are revising starts getting worse instead of better on subsequent passes, bringing back wording you cut or ignoring newer decisions.</p>
+<p>When a stage finishes, or when revisions start moving backward, close the chat and open a fresh one. Save your finished outputs to a folder you control so the next chat starts from clean, accepted files.</p>
 
 <h3>Four layers of memory</h3>
 <figure class="dg">
 <div class="scroll">
-<svg viewBox="0 0 700 290" role="img" aria-label="Four layers of memory, from least to most durable: current chat, platform memory, platform project, and external project home. Approved work moves from the chat down to the external home.">
+<svg viewBox="0 0 700 290" role="img" aria-label="Four layers of memory, from least to most durable: current chat, platform memory, platform project, and project home. Approved work moves from the chat down to the project home.">
   <defs>
     <marker id="mem-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker>
     <marker id="mem-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah-warm"/></marker>
@@ -60,43 +50,44 @@
   <text class="t-lab" x="52" y="147" text-anchor="middle" transform="rotate(-90 52 147)">more durable</text>
   <rect class="box-thread" x="110" y="20" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="44">Current chat</text>
-  <text class="t-lab" x="632" y="44" text-anchor="end">lasts one conversation</text>
-  <text class="t-sm" x="130" y="63">The task in front of you. It can become long and messy.</text>
+  <text class="t-lab" x="632" y="44" text-anchor="end">lasts one chat</text>
+  <text class="t-sm" x="130" y="63">The workbench for one task. Temporary by design.</text>
   <rect class="box-soft" x="110" y="86" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="110">Platform memory</text>
   <text class="t-lab" x="632" y="110" text-anchor="end">lasts across chats</text>
-  <text class="t-sm" x="130" y="129">Preferences and continuity. Useful, and incomplete as a project record.</text>
+  <text class="t-sm" x="130" y="129">Personal preferences (Claude or ChatGPT memory). Incomplete as a project record.</text>
   <rect class="box-ice" x="110" y="152" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="176">Platform project</text>
-  <text class="t-lab" x="632" y="176" text-anchor="end">lasts inside one platform</text>
-  <text class="t-sm" x="130" y="195">Shared instructions, files, and skills for every new chat.</text>
+  <text class="t-lab" x="632" y="176" text-anchor="end">lasts inside one tool</text>
+  <text class="t-sm" x="130" y="195">Claude or ChatGPT Projects, Gemini Gems, or Copilot workspaces: shared instructions and files.</text>
   <rect class="box-home" x="110" y="218" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="242">Project home</text>
   <text class="t-lab" x="632" y="242" text-anchor="end">lasts as long as you keep it</text>
-  <text class="t-sm" x="130" y="261">The durable record: description, current state, approved outputs, reference files.</text>
+  <text class="t-sm" x="130" y="261">Your folder: project description, current state, approved outputs, reference files.</text>
   <path class="ln-warm" d="M652 48 C688 48 688 246 654 246" marker-end="url(#mem-w)"/>
-  <text class="t-lab" x="690" y="147" text-anchor="middle" transform="rotate(90 690 147)">export approved work</text>
+  <text class="t-lab" x="690" y="147" text-anchor="middle" transform="rotate(90 690 147)">save approved work</text>
 </svg>
 </div>
-<figcaption>Each layer down lasts longer. Anything worth keeping is exported from the chat to the project home, which you control.</figcaption>
+<figcaption>Each layer down lasts longer. Anything worth keeping moves out of the chat and into the project home, which you control.</figcaption>
 </figure>
-<p>Platform memory and platform projects are helpful, and they live inside one vendor's product. The project home is a folder you control. It survives a long chat, gives you a clean place to restart, lets you hand the work to another model or person, and keeps trusted outputs separate from the exploratory conversation that produced them.</p>
-<p>The platform project and the project home work together. The project's instructions tell the model what the work is and where the current state lives. The home holds what you have approved.</p>
-<div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> Copilot Chat, the version most people have, keeps a project in a single chat with the files you upload to it. For sensitive work, check that the project and files are approved for this use. The context window limits how large a project can grow. A premium Microsoft 365 Copilot license removes much of that limit by working with your OneDrive files directly. To request it, contact IT. For a large project that uses only public information, a paid personal AI account may serve you better. It adds connectors to other apps, access to files on your desktop, and a larger context window.</p></div>
+<p>Platform memory and platform projects are convenient, though they stay inside one vendor's tool. A project home is a regular folder you control. It lets you start a fresh chat cleanly, switch models or share the folder with a colleague, and keep outputs you have edited and accepted separate from the exploratory chat that produced them.</p>
+<p><strong>How files reach each new chat.</strong> Writing a folder name in project instructions gives the model context, but a web chat can only read files you give it access to. Depending on your tool, you either upload the needed files into each new chat, attach a <a href="../core/connectors.html">connector</a> to a cloud drive (such as OneDrive or Google Drive), or use an <a href="../core/on-your-computer.html">app that works directly in your folder</a>.</p>
+<div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> With Copilot Chat, the institutional version most KUMC users have, keep your project home in OneDrive, open a fresh chat for each stage, and upload the current state and files that stage needs. Confirm that your project and files fit the <a href="../core/start-here.html#data">data rules</a> for Microsoft Copilot (signed in with <code>@kumc.edu</code> and the Enterprise Data Protection shield showing). A paid Microsoft 365 Copilot license lets Copilot read OneDrive files directly instead of relying on manual uploads; contact IT to request one. For large projects that use public information only, a paid personal AI account adds larger context windows, <a href="../core/connectors.html">connectors</a>, and <a href="../core/on-your-computer.html">desktop apps</a> that edit files in place.</p></div>
 
 <h2>What a project home contains</h2>
-<p>Set this up once. Every later step reads from it or writes to it.</p>
+<p>A project home is any folder you control, such as a folder on your computer or in a cloud drive like OneDrive or Google Drive, organized into four parts. Store public teaching material wherever works best for you; keep sensitive institutional work in OneDrive or another approved institutional location (<a href="../core/start-here.html#data">Start here</a>).</p>
 <div class="table-wrap">
 <table>
-  <thead><tr><th scope="col">Item</th><th scope="col">What goes in it</th><th scope="col">Changes</th></tr></thead>
+  <thead><tr><th scope="col">Item</th><th scope="col">What goes in it</th><th scope="col">Updates</th></tr></thead>
   <tbody>
-    <tr><td><strong>Project description</strong></td><td>Goal, audience, requirements, background, constraints, what success looks like</td><td>Rarely</td></tr>
-    <tr><td><strong>Current state</strong></td><td>One page: the plan, what is done, decisions made, what is next</td><td>After every stage</td></tr>
-    <tr><td><strong>Approved outputs</strong></td><td>Finished pieces you have checked and would stand behind</td><td>As stages finish</td></tr>
-    <tr><td><strong>Reference files</strong></td><td>Lecture notes, papers, guidelines, templates, and other documents the work relies on</td><td>As you go</td></tr>
+    <tr><td><strong>Project description</strong></td><td>Goal, audience, requirements, background, constraints, and what success looks like</td><td>Rarely</td></tr>
+    <tr><td><strong>Current state</strong></td><td>One short page: the plan, what is finished, key decisions made, and what comes next</td><td>After every stage</td></tr>
+    <tr><td><strong>Approved outputs</strong></td><td>Finished outputs you have edited, checked, and would put your name on</td><td>As stages finish</td></tr>
+    <tr><td><strong>Reference files</strong></td><td>Lecture notes, guidelines, templates, and other source documents the work relies on</td><td>As needed</td></tr>
   </tbody>
 </table>
 </div>
+<!-- Optional demo-btn link can be added here when a project-home handoff recording is available. -->
 
 <h2>The workflow at a glance</h2>
 <p>Steps 1 to 3 happen once. Steps 4 and 5 form the stage loop, repeated for each stage. Step 6 happens once at the end.</p>
@@ -104,33 +95,33 @@
   <section class="g once">
     <h3>Set up once</h3>
     <ol>
-      <li value="1"><strong>Create the project home</strong><span>An empty home and a platform project that points to it</span></li>
-      <li value="2"><strong>Describe the project</strong><span>Saves the project description</span></li>
-      <li value="3"><strong>Build a plan</strong><span>Saves the plan in the current state</span></li>
+      <li value="1"><strong>Create the project home</strong><span>Make the folder and add your reference files</span></li>
+      <li value="2"><strong>Describe the project</strong><span>Save the description and add it to project instructions</span></li>
+      <li value="3"><strong>Build a plan</strong><span>Save the stages in the current state</span></li>
     </ol>
   </section>
   <section class="g repeat">
-    <h3>Repeat for each stage</h3>
+    <h3>Repeat for each stage &middot; The stage loop</h3>
     <ol>
-      <li value="4"><strong>Work one stage in a new chat</strong><span>Saves the approved output and updates the current state</span></li>
-      <li value="5"><strong>Continue from the home</strong><span>The next stage starts in a fresh chat</span></li>
+      <li value="4"><strong>Work one stage in a fresh chat</strong><span>Load the current state, draft, critique, and verify</span></li>
+      <li value="5"><strong>Approve, save, and close</strong><span>Save the approved output, update the current state, and start fresh</span></li>
     </ol>
-    <p class="again">Back to step 4 until every stage has an approved output.</p>
+    <p class="again">Repeat steps 4 and 5 until every stage has an approved output.</p>
   </section>
   <section class="g end">
     <h3>Finish</h3>
     <ol>
-      <li value="6"><strong>Review the whole product</strong><span>Read it end to end and check that the pieces fit</span></li>
+      <li value="6"><strong>Review the whole product</strong><span>Read end to end and check that the pieces fit together</span></li>
     </ol>
   </section>
 </div>
 
 <h2 id="stage-loop">The stage loop</h2>
-<p>Steps 4 and 5 repeat once for each stage of the plan. The figure shows them in motion for a teaching site on eye emergencies, built from existing lecture notes. All of it is public teaching material, so a personal AI account is appropriate.</p>
+<p>Steps 4 and 5 repeat once for each stage of the plan. The figure shows them in motion for a teaching site on eye emergencies built from existing lecture notes. Because this is public teaching material, a personal AI account is appropriate.</p>
 <figure class="wf2d static" id="wf2d">
   <div class="frame">
     <div class="stage">
-<svg id="wf-svg" viewBox="0 0 480 446" role="img" aria-label="Animated loop for working on a large project, using a teaching site as the example. A project home holds the project description, reference files, the current state, and approved outputs. For each stage a new chat reads the current state, the stage is drafted and revised, you approve the result, it is saved to the home and checked off, and the chat is closed. The loop repeats for Outline, Pages, and Quiz.">
+<svg id="wf-svg" viewBox="0 0 480 446" role="img" aria-label="Animated stage loop for working on a large project, using a teaching site as the example. A project home holds the project description, reference files, the current state, and approved outputs. For each stage a new chat reads the current state, the stage is drafted and revised, you approve the result, it is saved to the home and checked off, and the chat is closed. The stage loop repeats for Outline, Pages, and Quiz.">
 <g id="home"><rect class="box-home" x="16" y="16" width="448" height="176" rx="6"/><text class="t" x="30" y="44">Project home</text><text class="t-sm" x="450" y="44" text-anchor="end">eye emergencies teaching site</text></g>
 <g class="card" id="brief"><rect class="bg" x="26" y="56" width="264" height="42" rx="5"/><text class="h" x="38" y="74">Project description</text><text class="s" x="38" y="89">goals, audience, requirements</text></g>
 <g class="card quiet" id="refs"><rect class="back" x="308" y="52" width="150" height="42" rx="5"/><rect class="back" x="305" y="54" width="150" height="42" rx="5"/><rect class="bg" x="302" y="56" width="150" height="42" rx="5"/><text class="h" x="314" y="74">Reference files</text><text class="s" x="314" y="89">lecture notes, guidelines</text></g>
@@ -153,9 +144,9 @@
 </svg>
     </div>
     <div class="bar">
-      <button type="button" class="play" id="wf-play">Watch the loop</button>
-      <button type="button" class="next" id="wf-next">Next beat</button>
-      <ol class="beats" aria-label="Jump to a part of the loop">
+      <button type="button" class="play" id="wf-play">Watch stage loop</button>
+      <button type="button" class="next" id="wf-next">Next step</button>
+      <ol class="beats" aria-label="Jump to a part of the stage loop">
         <li><button type="button" data-step="0" aria-label="Read the current state">Read</button></li>
         <li><button type="button" data-step="1" aria-label="Work one stage">Work</button></li>
         <li><button type="button" data-step="2" aria-label="You approve">Approve</button></li>
@@ -171,68 +162,67 @@
     <li><span class="sw read"></span>Reads state</li>
     <li><span class="sw save"></span>Saves to home</li>
   </ul>
-  <figcaption>The stage loop, repeated for each stage. The work happens in the chat, and the home keeps what you approved. Press <strong>Watch the loop</strong> to see it run.</figcaption>
+  <figcaption>The stage loop, repeated for each stage. Drafting happens in the chat; the project home keeps what you approved. Press <strong>Watch stage loop</strong> to see it run.</figcaption>
 </figure>
 
 <h2>The six steps in detail</h2>
 <ol class="steps">
   <li>
-    <h3>Create the project home.</h3>
-    <p>Choose the desktop or cloud location where the durable project memory and approved outputs will live. Create the four items above, even if they are empty.</p>
-    <p>Then create a platform project (a Claude or ChatGPT project) for the same work. Its instructions say what the project is and where the current state lives. The model still needs the files themselves: upload them to each chat, or connect the tool to the folder and confirm it can read them.</p>
-    <p class="small"><strong>Done when:</strong> both exist and the project instructions point to the home.</p>
+    <h3>Create the project home</h3>
+    <p>Create a dedicated folder wherever you keep your files (for example, on your computer, in OneDrive, or in another cloud drive) with the four items from the table above, and copy your reference files into it. Keeping copies in one dedicated folder makes it easy to upload the right files (or open the folder in a desktop AI app later) without exposing unrelated documents.</p>
   </li>
   <li>
-    <h3>Describe the project.</h3>
-    <p>Brain-dump the goal, background, constraints, source material, and what a successful final result should look like. Talk or type, and leave it unpolished.</p>
-    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Turn this brain-dump into a one-page project description: goal, audience, requirements, background, constraints, and what success looks like. Then list what is missing or unclear before you could plan the work.</pre></div></div>
-    <p>Answer its questions, fix what it got wrong, and save the project description to the home. Paste the short version into the project instructions.</p>
-    <p class="small"><strong>Done when:</strong> someone else could read the project description and understand what you are making and why.</p>
+    <h3>Describe the project</h3>
+    <p>Talk or type through the goal, audience, background, constraints, source material, and what a good result looks like. Leave it rough (<a href="../core/context.html#brain-dump">Giving the model context</a>).</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Draft the project description</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Turn these notes into a one-page project description: goal, audience, requirements, background, constraints, and what success looks like. Then list what is missing or unclear before we plan the work.</pre></div></div>
+    <p>Answer its questions, correct anything it misread, and save the description in your project home. If you use Claude Projects, ChatGPT Projects, or a Copilot workspace, create the project now and paste a short version of the description into its instructions. If you work in plain chats (such as Copilot Chat), keep the file handy to upload at the start of each stage.</p>
   </li>
   <li>
-    <h3>Build and refine a plan.</h3>
-    <p>Break the project into stages yourself, or at least choose them. You know the work and where it is likely to go wrong. The model can then organize your stages and check them for gaps. Each stage needs an output and a test for when it is finished.</p>
-    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here are the stages I have in mind: [your list]. Using the project description, organize them. For each: the output it produces, what it depends on, and how I will know it is done. Tell me if a stage is missing or is really two, and flag the one most likely to go wrong.</pre></div></div>
-    <p>If you cannot see the stages yet, ask the model to propose 3–6 and choose from those. Adjust until the plan fits: too many stages, wrong order, a stage that is really two. Save the plan in the current-state document.</p>
-    <p class="small"><strong>Done when:</strong> the plan accurately reflects what you are trying to do and the order you would actually do it.</p>
+    <h3>Build and refine a plan</h3>
+    <p>Sketch the stages yourself, or ask the model for three to six options and reshape them. Planning is worth using your most capable model (<a href="../core/models.html">Models, reasoning, and usage</a>): a clean sequence saves hours of rework later.</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Organize the stages</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here are the stages I have in mind: [your list]. Using the project description, organize them. For each stage, list the output it produces, what it depends on, and how I will know it is finished. Tell me if a stage is missing or should be split into two, and flag the one most likely to go wrong.</pre></div></div>
+    <p>Adjust the order until it matches how you work, and save the plan in your current-state file.</p>
   </li>
   <li>
-    <h3>Work one stage at a time.</h3>
-    <p>Open a new chat for the stage inside the platform project. Give it the project description, the current state, and any approved outputs or reference files that stage depends on. Iterate, critique, and verify, as described in <a href="../core/iteration.html">Iterate and verify</a>.</p>
-    <p>When the stage is solid, export it: save the output to Approved outputs and update the current-state document with what was done, what was decided, and what comes next.</p>
-    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Update the current-state document: mark this stage done, list the decisions we made and why, and state the next stage and what it needs from this one.</pre></div></div>
-    <p class="small"><strong>Done when:</strong> you would stand behind the output, and the current-state document is accurate without the chat.</p>
+    <h3>Work one stage in a fresh chat</h3>
+    <p>Open a new chat for the stage and give it the current state plus any approved outputs or reference files this stage relies on (and the project description if it is not already in project instructions).</p>
+    <p>For a large visual or multi-page stage, ask for a small preview first (one slide, one page, or two paragraphs) before building the rest (<a href="../core/quality.html">Quality, slop, and when to skip AI</a>). Iterate, critique, and verify (<a href="../core/iteration.html">Iterate and verify</a>) until the stage is ready to stand on its own.</p>
   </li>
   <li>
-    <h3>Continue from the trusted state.</h3>
-    <p>Move to the next stage in a fresh chat. The project instructions and the home carry the state, so the new chat starts already oriented and the old conversation can be left behind.</p>
-    <p>If you notice yourself typing the same instructions at the start of each chat, move them into the project instructions or turn them into a <a href="../core/going-deeper.html">skill</a>.</p>
-    <p class="small"><strong>Done when:</strong> every planned stage has an approved output.</p>
+    <h3>Approve, save, and update the current state</h3>
+    <p>Save the finished piece into Approved outputs once you have checked it. Before leaving the chat, have the model draft the updated current state, then replace the old text in your current-state file. (In a desktop app that edits your folder directly, ask it to update the file and check the changes.)</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Update current state</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Update the current-state document: mark this stage done, list the key decisions we made and why, and state the next stage along with which files it needs from this one.</pre></div></div>
+    <p>Close the chat and return to step 4 for the next stage. Any instructions you find yourself repeating across stages belong in project instructions or a <a href="../core/going-deeper.html">skill</a>.</p>
   </li>
   <li>
-    <h3>Review the final product as a whole.</h3>
-    <p>Check that the pieces fit together and that you understand and stand behind the finished result. Read it end to end, then ask a model to review it as the intended audience would.</p>
-    <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Read this as [the intended audience]. What is unclear, inconsistent between sections, or unsupported? What would you ask the author?</pre></div></div>
-    <p class="small"><strong>Done when:</strong> you can explain every part without the model, and the important facts have been checked against their sources.</p>
+    <h3>Review the final product as a whole</h3>
+    <p>Working one stage at a time keeps drafts clean, though sections built in separate chats can drift in tone, terminology, or detail. Read the finished work end to end, then open a fresh chat and ask the model to critique it from your audience's perspective.</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Whole-project review</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Read this as [the intended audience]. What is unclear, inconsistent between sections, or unsupported? What questions would you ask the author?</pre></div></div>
+    <p>Finish with the checks in <a href="../core/quality.html">Quality, slop, and when to skip AI</a> so every fact is verified and you can answer for every part without the model.</p>
   </li>
 </ol>
 
+<section class="band warm">
 <h2>When something changes</h2>
-<p>Projects get revised after they are done: a reviewer's comments, a new deadline, a better idea. A revision is one more pass through the stage loop.</p>
-<p><strong>Revise one piece.</strong> Open a new chat. Give it the project description, the current state, and the approved output you are changing. When the new version is solid, replace the old one in Approved outputs, then note what changed and why in the current state.</p>
-<p><strong>If the goal changes, start with the project description.</strong> Update it before any other work, then check the plan against it. Every new chat reads the description first, so a stale one points each of them in the wrong direction.</p>
-<p><strong>Keep one approved version.</strong> Replace the old output, so there is never a "final" and a "final v2" side by side. If you want the history, move the old version to an archive folder.</p>
+<p>Projects get revised after they are finished: reviewer comments, a new guideline, a tighter deadline, or a better idea. Treat a revision as one more pass through the stage loop.</p>
+<ul>
+  <li><strong>Revise one piece.</strong> Open a fresh chat with the project description, the current state, and the approved output you are updating. Once the new version is solid, replace the old file in Approved outputs and note what changed in Current state.</li>
+  <li><strong>Update the project description first if the goal changes.</strong> Every new chat reads the description, so a stale one steers later stages in the wrong direction.</li>
+  <li><strong>Keep one approved version.</strong> Replace the old output so there is never a "final" and a "final v2" side by side. Move older versions to an archive folder if you want the history.</li>
+</ul>
 <div class="exchange"><div class="who"><span>Ask</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>The project description changed: [what changed]. Using the current state, list which approved outputs are affected and which stages need to be redone, in order.</pre></div></div>
-<p class="small"><strong>Done when:</strong> the project description, the current state, and the approved outputs agree with each other.</p>
+</section>
 
-<h2>See it in practice</h2>
+<h2>See it in practice and go deeper</h2>
+<p>This completes the six core modules. From here, see a long-running project home in action or explore tools that reduce manual file uploads and repeated instructions.</p>
 <ul class="cards">
-  <li><a href="../examples/research-workshop.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg><span class="kicker">Example</span><span class="title">Research groups project home</span><span class="desc">The project home running for months across many groups.</span></a></li>
-  <li><a href="../examples/pubmed-scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="kicker">Example</span><span class="title">PubMed scout</span><span class="desc">A recurring workflow that prepares work for you to review.</span></a></li>
+  <li><a href="../examples/research-workshop.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg><span class="kicker">Worked example</span><span class="title">Research groups project home</span><span class="desc">OneDrive for the record, Copilot for standing instructions, and one short chat per task.</span></a></li>
+  <li><a href="../core/on-your-computer.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg><span class="kicker">Going deeper</span><span class="title">AI that works on your computer</span><span class="desc">Apps that open your project folder directly and carry changes across files.</span></a></li>
+  <li><a href="../core/going-deeper.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><span class="kicker">Going deeper</span><span class="title">Skills</span><span class="desc">Save instructions you keep retyping so every new chat starts the way you want.</span></a></li>
 </ul>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="../assets/workflow-loop.js?v=0b7a8479"></script>
+<script src="../assets/gsap.min.js?v=47da594c"></script>
+<script src="../assets/workflow-loop.js?v=971bb419"></script>
 <nav class="pager" aria-label="Page"><a class="prev" href="../core/quality.html"><span class="dir">Previous</span><span>Quality and when to skip AI</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
