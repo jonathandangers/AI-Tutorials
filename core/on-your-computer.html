@@ -30,17 +30,8 @@
 <h1>AI that works on your computer</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></svg></div></div></header>
 <article class="page">
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>Some AI tools are apps you install. With your approval they open a folder, read every file in it, and make changes there.</li>
-    <li>The model still runs on the company's servers. What the app reads is sent there, the same way a chat message is.</li>
-    <li>Claude Code, Codex, and Antigravity are three of these apps.</li>
-    <li>The app can read everything in a folder you open. On a personal AI account, keep those folders to public material.</li>
-  </ul>
-</div>
-
-<p>Come back to this page once a project has outgrown the chat window. In a chat, you upload a file and the model answers in the window. These apps work in the folder itself.</p>
+<p>Some AI tools are desktop apps that work directly inside a folder on your computer rather than inside a browser chat window. In a web chat, you upload files and copy answers out. With a desktop app, you open a project folder and, with your approval, the model reads the files inside and creates or edits them in place.</p>
+<p>Even though the app is installed on your computer, the model still runs on the company's servers. Everything the app reads is sent there the same way a chat message is, so on a personal AI account you should point these apps only at folders of public material.</p>
 
 <h2 id="can-do">What these apps can do</h2>
 <p>You install the app, open a folder, and describe what you want. With your approval, the app can:</p>
@@ -48,7 +39,7 @@
   <li><strong>Read a whole folder.</strong> Every document, slide deck, and image in it, with no uploading.</li>
   <li><strong>Create and edit files in place.</strong> The new page or the corrected handout appears in the folder.</li>
   <li><strong>Carry one change through many files.</strong> A renamed course, a new menu, or a citation style fixed across twenty pages.</li>
-  <li><strong>Install and run software.</strong> Depending on the permissions you grant, the app can download dependencies, run commands, and complete setup tasks on your behalf.</li>
+  <li><strong>Install and run software.</strong> Depending on the permissions you grant, the app can download dependencies, run commands, and handle setup tasks on your behalf, such as converting document formats, building a website, or assembling a demo video.</li>
   <li><strong>Check its own work.</strong> It builds something, looks at the result, and fixes what is wrong before showing you.</li>
   <li><strong>Work through a long plan.</strong> Many steps in a row, stopping where it needs a decision from you.</li>
   <li><strong>Save and publish.</strong> It can keep versions of a project and publish a teaching site.</li>
@@ -65,7 +56,7 @@
   <li>Keep a backup of anything you would have difficulty recreating.</li>
   <li>Review changes before publishing, sharing, or accepting them.</li>
 </ul>
-<p>Some apps ask permission frequently. Others can complete many steps independently, depending on their settings. Know which permissions you have granted before turning one loose on a project.</p>
+<p>Some apps ask permission frequently, while others can complete many steps independently depending on their settings. Start with approval prompts turned on so the app asks before editing files or running commands, and loosen that setting only once you know how it behaves.</p>
 <h3>University and health system work</h3>
 <p>KU has separate guidance for AI tools that can take actions on your behalf. Use institutionally approved tools for university work and consult IT before installing these applications on a managed computer.</p>
 <p>Keep personal AI tools disconnected from institutional accounts, clinical applications, and research systems. An agent with access to your screen or an authenticated browser session may have access to information well beyond the folder you intended to share.</p>
@@ -82,30 +73,29 @@
   </tbody>
 </table>
 </div>
-<p>These apps began as tools for programmers, and elsewhere you will see them called coding agents. The same ability is useful to anyone whose project is a folder of documents.</p>
+<p>These apps began as tools for programmers, and elsewhere you will see them called coding agents. The same ability is useful to anyone whose project is a folder of documents. They can also run regular cloud chats and use connected services alongside your local folders. Most require a paid personal AI account or have tight free caps, and because they read entire folders and run many steps behind the scenes, they draw down usage limits faster than web chat (<a href="../core/models.html#usage">Models, reasoning, and usage</a>).</p>
 
-<h2 id="example">An example: lecture notes to a teaching website</h2>
-<div class="draft"><p><span class="draft-label">Illustrative</span>The prompts below are reconstructed to show the pattern. The author's own prompts and screenshots will replace them.</p></div>
-<p>I had a folder on my laptop with my eye emergencies teaching material: Word documents, slides, and images, all public teaching content with no patient information. I opened the folder in one of these apps and asked for a website.</p>
-<div class="exchange"><div class="who"><span>First request</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>This folder holds my lecture material on eye emergencies. Read all of it. Then propose a structure for a teaching website for residents: one page per topic, a consistent layout, and a short quiz at the end of each page. Show me the plan before you build anything.</pre></div></div>
-<p>The app read the files, proposed a set of pages, and built them after I adjusted the plan. From there the work followed the stage loop in <a href="../core/project-workflow.html">Running larger projects</a>: one topic at a time, with my review before each page was accepted. Because the app can see every file, a change to a shared element such as the navigation carries through all the pages in one request.</p>
-<div class="exchange"><div class="who"><span>A later request</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Compare the chemical burn page with my original Word notes. List anything in the notes that is missing from the page, and anything on the page that the notes do not support.</pre></div></div>
+<h2 id="example">An example: building a teaching website</h2>
+<p>I built an <a href="https://jonathandangers.github.io/eye-exam-casebook/">eye emergencies teaching website</a> for residents from a folder of public teaching material on my laptop: Word documents, slides, and images, with no patient information. Building it took real iteration. It started with a long back-and-forth in the chat to settle on the layout and how the cases should be formatted, followed by plenty of troubleshooting as the first pages came together. From there, I built it in stages following the stage loop in <a href="../core/project-workflow.html">Running larger projects</a>: adding the 8-point eye exam, bringing in the lecture content itself, and going through multiple rounds of editing.</p>
+<p>Working in a desktop app made that iteration practical. When I changed a shared layout decision or updated the navigation, the app carried the change across every page in the folder instead of leaving me to copy and paste edits one file at a time. It also let me check finished pages directly against the original source files in the same folder.</p>
+<div class="exchange"><div class="who"><span>Illustrative &middot; Check a page against source notes</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Compare the chemical burn page with my original Word notes. List anything in the notes that is missing from the page, and anything on the page that the notes do not support.</pre></div></div>
 
 <h2 id="github">Where GitHub fits</h2>
-<p>GitHub is a service for storing a project's files with their full history. For a teaching site it does three jobs:</p>
+<p>You can keep a desktop-app project in a regular folder on your computer or in cloud storage. If you want version history or a free way to publish a teaching site, <strong>GitHub</strong> is one of the most common options, though other hosting and file-sync services exist. For a teaching site, GitHub can handle three jobs:</p>
 <ul>
-  <li><strong>Storage.</strong> The project lives online as well as on your laptop.</li>
+  <li><strong>Storage.</strong> The project lives online as well as on your laptop, in either a private or public repository.</li>
   <li><strong>Versions.</strong> Every change is recorded, so you can see what changed and return to an earlier state.</li>
-  <li><strong>Publishing.</strong> GitHub Pages can serve the folder as a public website at no cost.</li>
+  <li><strong>Publishing.</strong> GitHub Pages can serve a public repository as a website at no cost.</li>
 </ul>
-<p>The app handles the mechanics. You can ask it to "save this version to GitHub with a note about what changed" and it will. This site is published the same way.</p>
+<p>Once you connect GitHub, the model handles the mechanics as you instruct it through the chat. You can ask it to "save this version to GitHub with a note about what changed" and it will run those steps for you. This site is published the same way.</p>
 
-<div class="stop"><p><strong>The data rules apply to folders.</strong> An app on a personal AI account can read everything in the folder you open. Point it only at folders of public material. A public GitHub repository is visible to anyone, so check a folder for patient information, learner evaluations, and internal documents before it goes there.</p></div>
+<div class="stop"><p><strong>Check the whole folder before opening or publishing it.</strong> An app on a personal AI account can read every file in the folder you open, and a public GitHub repository is visible to anyone. Confirm that no patient information, learner evaluations, or internal documents are inside before you point an app at the folder or push it to GitHub.</p></div>
 
 <h2>See it in practice</h2>
 <ul class="cards">
   <li><a href="../core/project-workflow.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h4a2 2 0 0 1 2 2v7"/></svg><span class="kicker">Core module</span><span class="title">Running larger projects</span><span class="desc">The stage loop these apps follow well: one piece at a time, with your review.</span></a></li>
   <li><a href="../core/connectors.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg><span class="kicker">Going deeper</span><span class="title">Connectors and scheduled tasks</span><span class="desc">Reaching the services where the rest of your material lives.</span></a></li>
+  <li><a href="../core/going-deeper.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><span class="kicker">Going deeper</span><span class="title">Skills</span><span class="desc">Save reusable SKILL.md files that these apps load when a task matches.</span></a></li>
 </ul>
 <nav class="pager" aria-label="Page"><a class="prev" href="../core/going-deeper.html"><span class="dir">Previous</span><span>Skills</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
