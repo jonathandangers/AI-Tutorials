@@ -25,58 +25,137 @@
 </aside>
 <main>
 <header class="page-head"><div class="head-inner"><div class="head-text">
-<p class="eyebrow">Worked example &middot; Giving context</p>
+<p class="eyebrow">Worked example</p>
 <h1>Meeting summary</h1>
-<p class="lede">A transcript plus the material around it becomes a meeting record in a format you reuse.</p>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div></div></header>
 <article class="page">
-<div class="draft"><p><span class="draft-label">Illustrative</span>The prompt and output below are illustrative, with fictional details.</p></div>
+<p>Turn a meeting transcript and PowerPoint deck into a structured record you can share with a committee or a full department. For short meetings, a one-page Word document works well. For a long monthly faculty meeting, a self-contained HTML file with a section sidebar, action items up front, recording timestamps, and slide numbers is much easier to read than a 3,000-word document.</p>
+<p>Once you refine the instructions over a few meetings and save them as a skill, generating the summary takes a few minutes. Most of your time goes to reading every detail and confirming that everything is accurate before you share it.</p>
+<a class="demo-btn" href="../assets/demo-meeting-summary.mp4?v=16fdfe00" data-title="Meeting summary: transcript and slides to a navigable HTML record"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:46</span></a>
 
-<div class="case">
-  <dl>
-    <dt>Goal</dt><dd>A useful record of a recurring meeting: decisions, action items with owners, and open questions.</dd>
-    <dt>Tools</dt><dd>Teams Premium for the recording and transcript, then Microsoft Copilot for the summary. This example assumes both steps are approved for the meeting and its contents. Recording follows the health system's policy on multimedia imaging and recording.</dd>
-    <dt>Context added</dt><dd>Exported transcript, agenda, slides, and last meeting's notes.</dd>
-    <dt>Became</dt><dd>A reusable skill once the format stopped changing.</dd>
-    <dt>Checked</dt><dd>Each decision traced to the transcript; no invented owners or dates; skipped agenda items flagged.</dd>
-  </dl>
+<div class="draft"><p><span class="draft-label">Illustrative</span>The sample meeting in the demo video, screenshots, and prompts below uses fictional names, dates, and department updates.</p></div>
 
-  <div class="exchange">
-    <div class="who"><span>Key prompt</span><button class="copy-btn" type="button" data-copy="ms-prompt">Copy</button></div>
-    <div class="body"><pre id="ms-prompt">Attached: the transcript, agenda, and slides from today's education committee meeting, plus last month's notes.
-Write the summary in my usual format: decisions first, then action items as a table (task, owner, due date), then open questions. Under one page. Flag anything on the agenda that was not discussed.</pre></div>
-  </div>
-
-  <div class="exchange">
-    <div class="who"><span>Output excerpt</span><span>trimmed</span></div>
-    <div class="body">
-      <p><strong>Decisions:</strong> Simulation sessions move to the second Thursday starting next block.</p>
-      <p><strong>Not discussed:</strong> Agenda item 4 (conference travel budget).</p>
-    </div>
-  </div>
-
-  <div class="exchange">
-    <div class="who"><span>What I changed</span></div>
-    <div class="body"><pre>Two action items have no owner. Mark them "owner needed" rather than guessing. Drop the attendance list.</pre></div>
-  </div>
+<h2 id="before-you-start">Before you start</h2>
+<p>Put the source files from the meeting in one folder so you can attach them together:</p>
+<ul>
+  <li><strong>Exported transcript with timestamps.</strong> From a Microsoft Teams recording (standard Teams includes transcription when enabled by organizational policy; Teams Premium adds built-in AI recap and is optional for basic transcripts).</li>
+  <li><strong>Meeting slide deck (PowerPoint).</strong> The model uses the slides to get spellings of faculty names, programs, and acronyms right when speech-to-text mangles them, and to pair each subsection with its slide number.</li>
+  <li><strong>Agenda and prior meeting notes (optional).</strong> Helpful for flagging slides that were skipped live and separating new updates from carried-over items.</li>
+</ul>
+<div class="note">
+  <p><strong>Err on the side of caution with data rules.</strong> Internal committee and faculty meetings usually include sensitive institutional information. Keep them inside Microsoft 365: Teams for the recording and transcript, Microsoft Copilot signed in with <code>@kumc.edu</code> (Enterprise Data Protection shield showing) for drafting, and OneDrive to share the finished file (<a href="../core/start-here.html#data">Start here</a>). Recording and Copilot use both assume approval for the meeting and its contents, following the health system's policy on multimedia imaging and recording.</p>
+  <p><strong>Public meetings outside Microsoft 365.</strong> If a meeting covers public information only (no internal, learner, or confidential material), the same workflow works with any speech-to-text tool (such as Otter.ai) and a personal AI account (such as Claude).</p>
 </div>
 
-<h2>What the surrounding material changes</h2>
+<h2 id="walkthrough">Step-by-step walkthrough</h2>
+<ol class="steps">
+  <li>
+    <h3>Attach the files and choose Word or HTML</h3>
+    <p>Upload the transcript and slides (plus agenda and prior notes if used) into a new chat. Tell the model to check spellings against the slides and tag each subsection with its recording timestamp and slide number.</p>
+    <ul>
+      <li><strong>One-page Word document (or email text):</strong> Best for shorter committee meetings or when people expect a familiar <code>.docx</code> attachment.</li>
+      <li><strong>Self-contained HTML file:</strong> Best for long monthly department meetings (2,000 to 3,000+ words) sent to a large group. Built in pure HTML and CSS with no JavaScript so it opens cleanly from OneDrive, puts action items up front, and lets readers switch sections from a numbered sidebar or Previous/Next buttons.</li>
+    </ul>
+    <div class="exchange">
+      <div class="who"><span>Prompt &middot; One-page Word document</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Attached: the Teams recording transcript and PowerPoint slides from today's meeting (plus last month's summary).
+
+Write a one-page summary ready for Word (.docx) in plain language:
+- Put Action Items first as a table (topic, action or update, target date).
+- Follow with Key Decisions and Section Highlights, labeling each item with the recording timestamp and slide number (for example, "00:08:30 · Slide 6").
+- Add short boxes for slides not discussed live and open questions for next month.
+- Use the PowerPoint slides for exact spellings of names, programs, and acronyms. Rely only on the attached files.</pre></div>
+    </div>
+    <div class="exchange">
+      <div class="who"><span>Prompt &middot; Self-contained HTML summary for a long meeting</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Attached: the Teams recording transcript and PowerPoint slides from today's monthly faculty meeting (plus last month's summary).
+
+Create a self-contained HTML summary (one file, pure HTML and CSS with no external links or JavaScript) I can upload to OneDrive and share with faculty:
+- Put Action Items first as Section 1: a scannable two-column list (topic on the left, concise takeaway or deadline on the right) so busy readers see what applies to them right away.
+- Organize the remaining topics into numbered sidebar sections, with Previous and Next section buttons at the bottom of each page.
+- Label every subsection card with the recording timestamp and matching slide number (for example, "00:08:30 · Slide 6"), and mark slides skipped during the meeting as "not discussed live."
+- Use the PowerPoint slides for exact spellings of names, programs, and acronyms. Rely only on the attached files.</pre></div>
+    </div>
+    <figure class="mockups-fig">
+      <div class="mockups-grid">
+        <div class="mockup-card">
+          <div class="mockup-bar">Word &middot; One-page summary</div>
+          <a class="shot-link" href="../assets/meeting-summary-word.webp?v=538d02c0" data-title="Illustrative Word summary: one-page .docx with Action items table, timestamps, and skipped slides"><img src="../assets/meeting-summary-word.webp?v=538d02c0" alt="Illustrative one-page Word document meeting summary showing Action items table up front, Key decisions with timestamp and slide labels, and Not discussed live callout." width="1240" height="840" loading="lazy"></a>
+        </div>
+        <div class="mockup-card">
+          <div class="mockup-bar">HTML &middot; Action items first</div>
+          <a class="shot-link" href="../assets/meeting-summary-actions.webp?v=6bb3e015" data-title="Illustrative HTML summary: Section 1 Action items up front with numbered sidebar"><img src="../assets/meeting-summary-actions.webp?v=6bb3e015" alt="Illustrative HTML faculty meeting summary showing numbered left sidebar and two-column Action items list up front." width="1240" height="840" loading="lazy"></a>
+        </div>
+        <div class="mockup-card">
+          <div class="mockup-bar">HTML &middot; Cards &amp; timestamps</div>
+          <a class="shot-link" href="../assets/meeting-summary-operations.webp?v=87d4b931" data-title="Illustrative HTML summary: Section 3 Clinical operations cards with timestamps, slide numbers, and skipped-slide pill"><img src="../assets/meeting-summary-operations.webp?v=87d4b931" alt="Illustrative HTML faculty meeting summary showing Clinical operations topic cards with timestamp and slide number pills, a not discussed live badge, and Previous and Next section buttons." width="1240" height="840" loading="lazy"></a>
+        </div>
+      </div>
+      <figcaption>The same hypothetical May 2027 meeting formatted as a one-page Word document (left) and as a self-contained HTML file for a larger group (center and right). Select any image to enlarge.</figcaption>
+    </figure>
+  </li>
+  <li>
+    <h3>Refine the detail and layout over your first few meetings</h3>
+    <p>The first pass is rarely finished on its own. Give concrete corrections on what to drop, how concise to keep each bullet, and how to handle missing owners or skipped slides:</p>
+    <div class="exchange">
+      <div class="who"><span>Follow-up prompt</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Three adjustments:
+1. Drop the attendance list and leave out guessed owners. If an action item has no named owner in the transcript, write "Owner needed."
+2. Keep each action item to one or two direct sentences, preserving exact dates and thresholds from the slides.
+3. Make sure every sidebar link and Previous/Next button switches cleanly between sections on both desktop and phone.</pre></div>
+    </div>
+    <p>Plan on direct prompting and feedback like this for the first several meetings. Those corrections become the rules for your reusable skill.</p>
+  </li>
+  <li>
+    <h3>Read every detail and click every button before sharing</h3>
+    <p>Once your workflow is established, generating the summary takes a few minutes. Spend the bulk of your time on verification before uploading the file to OneDrive and sharing the link.</p>
+    <div class="checklist">
+      <ul>
+        <li><strong>Read the entire summary end to end.</strong> Confirm decisions were agreed to (rather than floated as ideas) and every deadline, clinical cutoff, and owner matches what was said.</li>
+        <li><strong>Check spellings and numbers against the slides.</strong> Pairing the slides with the transcript resolves most mangled names; use the timestamp badge to open the recording only when a passage is garbled or ambiguous.</li>
+        <li><strong>Click every sidebar link and Previous/Next button (for HTML).</strong> Confirm each section opens the right panel and reads cleanly on both a laptop and a phone.</li>
+        <li><strong>Confirm audience and OneDrive permissions.</strong> Remove side remarks that belong outside shared minutes, and restrict the OneDrive link to intended participants.</li>
+      </ul>
+    </div>
+  </li>
+</ol>
+
+<h2 id="why-extra-files">Why slides and prior notes matter</h2>
+<p>A transcript captures what was spoken, while the slide deck and prior notes supply exact spellings, slide references, and continuity from month to month.</p>
 <div class="compare">
   <div class="side">
     <div class="label">Transcript only</div>
     <div class="prompt">Summarize this transcript in my usual format.</div>
-    <div class="result"><p>Decisions and action items, but no way to know what was skipped, and items already settled last month reappear as new.</p><span class="verdict">Plausible, incomplete.</span></div>
+    <div class="result"><p>Carries over speech-to-text spelling errors for faculty names and acronyms, misses slides that were skipped live, and repeats last month's decisions as new.</p><span class="verdict">Plausible, incomplete.</span></div>
   </div>
   <div class="side strong">
-    <div class="label">Transcript + agenda + last notes</div>
-    <div class="prompt">Same request, with the agenda and last month's notes attached.</div>
-    <div class="result"><p>Flags the agenda item that was never discussed and separates new decisions from ones carried over.</p><span class="verdict">A record you can trust.</span></div>
+    <div class="label">Transcript + slides + prior notes</div>
+    <div class="prompt">Same request, with the slides and last month's summary attached.</div>
+    <div class="result"><p>Pulls exact spellings and numbers from the slides, tags every subsection with a timestamp and slide number, flags skipped slides, and separates carried-over updates.</p><span class="verdict">Faster to verify and easier to navigate.</span></div>
   </div>
 </div>
 
-<h2>Takeaway</h2>
-<p>The surrounding material does more than the transcript alone: the agenda tells the model what was supposed to happen, and last month's notes tell it what was already decided. Once the same instructions repeated every month, they became a skill.</p>
+<h2 id="reuse">Turn it into a skill</h2>
+<p>After several meetings, your feedback stops changing. At the end of a chat that produced a strong summary, ask the model to package your formatting, detail level, spelling rules, and HTML layout into a reusable skill or saved Microsoft Copilot prompt (<a href="../core/going-deeper.html#create-skill">Skills</a>). Leave out confidential meeting details so the template stays clean.</p>
+<div class="exchange">
+  <div class="who"><span>Saved prompt / skill &middot; Monthly meeting summary</span><button class="copy-btn" type="button">Copy</button></div>
+  <div class="body"><pre>Create a meeting summary from the attached transcript, PowerPoint slides, and optional prior notes.
+
+Rules:
+1. Put Action Items first as Section 1 in a scannable two-column list (topic on the left, direct takeaway or deadline on the right). Write "Owner needed" when an action item has no named owner.
+2. When building a self-contained HTML file, use pure HTML and CSS (no external links or JavaScript), a numbered left sidebar by section, and Previous/Next section buttons at the bottom of each page.
+3. Label every subsection card with its recording timestamp and slide number (for example, "00:08:30 · Slide 6"), and mark skipped slides as "not discussed live."
+4. Use the PowerPoint slides for exact spellings of names, programs, and acronyms.
+5. Separate carried-over updates from new decisions and omit the attendance list.
+6. Rely only on the attached files and flag any garbled passage that needs a check against the recording.</pre></div>
+</div>
+
+<h2 id="related">Related modules</h2>
+<ul class="cards">
+  <li><a href="../core/context.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="kicker">Core module</span><span class="title">Giving the model context</span><span class="desc">How source files and examples improve drafts.</span></a></li>
+  <li><a href="../core/iteration.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M18.5 2.5v4h-4"/></svg><span class="kicker">Core module</span><span class="title">Iterate and verify</span><span class="desc">Giving targeted corrections and verifying drafts against sources.</span></a></li>
+  <li><a href="../core/going-deeper.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg><span class="kicker">Going deeper</span><span class="title">Skills</span><span class="desc">Capture a finished workflow so next month takes minutes.</span></a></li>
+</ul>
 <nav class="pager" aria-label="Page"><a class="next" href="../examples/research-workshop.html"><span class="dir">Next</span><span>Research groups</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
