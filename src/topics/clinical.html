@@ -1,54 +1,85 @@
 <p class="eyebrow">Topic module</p>
 <h1>Clinical questions and patient communication</h1>
 
-<div class="pocket">
-  <p class="eyebrow">Pocket card</p>
-  <ul>
-    <li>For a clinical question, prefer a tool that searches the literature and shows its sources.</li>
-    <li>General medical questions can be explored with personal AI accounts. Use patient information only in tools and workflows approved for that purpose.</li>
-    <li>For patient-facing writing, specify the reading level, length, and actions the patient needs to take. Check every instruction yourself.</li>
-  </ul>
-</div>
+<p>At work, institutional tools such as UpToDate Expert AI and Abridge already handle much of point-of-care lookup and discharge writing. This module covers how to choose the right tool for patient privacy, how to phrase and verify a clinical question, and what to check before handing AI-drafted instructions to a patient.</p>
 
-<h2>Looking something up at the point of care</h2>
-<p>Clinical lookup is the most familiar use of AI in medicine, and the one where an error costs the most. Two choices matter: which tool, and how the question is phrased.</p>
+<h2 id="tools">Looking something up at the point of care</h2>
+<p>Match the tool to whether your question includes details from a real patient encounter.</p>
 <div class="table-wrap clinical-tools">
 <table>
-  <thead><tr><th scope="col">Tool</th><th scope="col">Useful for</th></tr></thead>
+  <thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Patient info?</th></tr></thead>
   <tbody>
-    <tr><td><strong>UpToDate Expert AI</strong></td><td>Clinical questions answered from UpToDate's reviewed content</td></tr>
-    <tr><td><strong>Microsoft Copilot through KUMC</strong></td><td>Drafting, organizing, and summarizing material within approved uses</td></tr>
-    <tr><td><strong>OpenEvidence</strong></td><td>General clinical questions answered from the medical literature</td></tr>
-    <tr><td><strong>Consensus and PubMed connectors</strong></td><td>Finding and summarizing relevant studies</td></tr>
-    <tr><td><strong>General chat models</strong></td><td>Explaining concepts, exploring a differential, and developing teaching cases</td></tr>
+    <tr>
+      <td><strong>UpToDate Expert AI</strong><br><span class="small">Institutional account</span></td>
+      <td>Point-of-care questions answered from UpToDate's reviewed content, including encounter context when linked with Abridge</td>
+      <td><span class="yes">Yes &middot; work account</span><br><span class="small">Approved clinical use</span></td>
+    </tr>
+    <tr>
+      <td><strong>Abridge</strong><br><span class="small">Institutional clinical workflow</span></td>
+      <td>Clinical documentation, patient-facing discharge summaries, and built-in encounter chat where enabled</td>
+      <td><span class="yes">Yes &middot; clinical workflow</span><br><span class="small">Approved clinical use</span></td>
+    </tr>
+    <tr>
+      <td><strong>Microsoft Copilot through KUMC</strong></td>
+      <td>Drafting, organizing, and summarizing text within approved uses (<a href="{{pre}}core/start-here.html#data">Start here</a>)</td>
+      <td><span class="cond">Conditional</span><br><span class="small">@kumc.edu shield on; keep PHI out of web search</span></td>
+    </tr>
+    <tr>
+      <td><strong>OpenEvidence</strong></td>
+      <td>Fast general clinical questions answered from primary literature and guidelines</td>
+      <td><span class="no">No patient info</span><br><span class="small">General questions only</span></td>
+    </tr>
+    <tr>
+      <td><strong>Consensus and PubMed connectors</strong></td>
+      <td>Finding, comparing, and checking studies (<a href="{{pre}}topics/literature-search.html">Literature search</a>)</td>
+      <td><span class="no">No patient info</span><br><span class="small">General questions only</span></td>
+    </tr>
+    <tr>
+      <td><strong>General LLMs</strong><br><span class="small">Personal accounts</span></td>
+      <td>Explaining concepts, exploring a broad differential, and building teaching cases</td>
+      <td><span class="no">No patient info</span><br><span class="small">Public info only</span></td>
+    </tr>
   </tbody>
 </table>
 </div>
-<div class="note"><p><strong>Working with patient information.</strong> These tools differ in their intended uses, institutional agreements, and data protections. Consult the health system's current AI guidance before including information from a patient encounter. The examples in this module can all be completed using general medical information.</p></div>
+<div class="stop"><p><strong>Keep encounter details out of OpenEvidence and personal accounts.</strong> A combination of rare history, dates, and test results can identify a patient even without a name. Before typing into a non-institutional tool, ask: <em>Could I have written this question without ever meeting the patient?</em> (<a href="{{pre}}core/start-here.html#patient">Start here</a>). Always confirm current health system AI guidance for approved clinical tools.</p></div>
 
-<h3>Phrasing a clinical question</h3>
+<h2 id="questions">Phrasing and checking a clinical question</h2>
 <ul>
-  <li><strong>Ask open questions.</strong> Give the findings and ask for a differential or the options. A question that names your leading diagnosis tends to get agreement back; <a href="{{pre}}core/iteration.html">Iterate and verify</a> explains why.</li>
-  <li><strong>Ask for the source and its date.</strong> "Which guideline is this from, and what year?" Then open it. Recommendations change after a model's training ends.</li>
+  <li><strong>Give the findings before your working diagnosis.</strong> Ask for a differential or management options first. If you name your leading impression up front, the model will often argue for it (<a href="{{pre}}core/iteration.html">Iterate and verify</a>).</li>
+  <li><strong>Ask for the source, its date, and where sources disagree.</strong> "Which guideline is this from, and what year?" Then open it (<a href="{{pre}}core/iteration.html#current">Current guidelines and evidence</a>).</li>
   <li><strong>Verify doses, thresholds, and intervals every time.</strong> These are the details a model is most likely to state confidently and get wrong.</li>
-  <li><strong>Use the answer to direct your reading.</strong> The tool points you to the relevant guideline or trial faster than a manual search. The clinical decision stays with you and the primary source.</li>
+  <li><strong>Check local protocols.</strong> UpToDate, OpenEvidence, and general LLMs do not know your hospital's antibiogram, formulary, or institutional pathways.</li>
+  <li><strong>Use the answer to direct your reading.</strong> The tool gets you to the right topic, guideline, or trial faster. The clinical decision stays with you and the primary source.</li>
 </ul>
-<div class="exchange"><div class="who"><span>A general question, well phrased</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Adult with a chemical splash to the eye, alkali suspected. Summarize current recommendations for irrigation: fluid, volume, duration, and the pH endpoint. Name the guideline or review each point comes from and its year, and tell me where sources disagree.</pre></div></div>
+<div class="note"><p><strong>Click through even in clinical AI tools.</strong> UpToDate Expert AI and OpenEvidence reduce fabricated references, yet a summary can still drop a caveat, renal adjustment, or pediatric exception. Open the linked topic or study before acting on a dose or edge-case recommendation.</p></div>
 
 <section class="band">
-<h2>Writing for patients</h2>
-<p>Models are good at turning clinical language into plain language, and at producing the same content at several reading levels or in another format. Common uses include discharge instructions, a handout explaining a diagnosis, and return precautions written as a short list.</p>
-<p>Give the model four things: the reading level, the length, what the patient needs to do, and when to come back.</p>
-<div class="exchange"><div class="who"><span>Plain-language instructions</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Write discharge instructions for an adult with a corneal abrasion. Sixth-grade reading level, under 200 words, short sentences. Sections: what this is, what to do at home, what to avoid, when to come back right away. Use the medication plan I give below and add nothing to it.</pre></div></div>
-<p>For practice, use a fictional medication plan. If you add details from a patient's care, follow the <a href="{{pre}}core/start-here.html#patient">guidance for real encounters</a> in Start here.</p>
+<h2 id="patients">Writing for patients</h2>
+<p><strong>For a real patient encounter, use Abridge.</strong> When you are charting or discharging a patient, Abridge already has the encounter context inside an approved clinical workflow and can draft patient-facing discharge instructions without moving patient information into another tool. (If you draft patient-specific text outside Abridge, use an approved institutional tool and follow the guidance in <a href="{{pre}}core/start-here.html#patient">Start here</a>.)</p>
+<p><strong>For reusable handouts, any LLM works well.</strong> When you want a plain-language handout for a common diagnosis to save as an EHR template or SmartPhrase, draft it with general medical details only. Give the model four things: the reading level, the length, what the patient needs to do, and when to come back.</p>
+<div class="exchange"><div class="who"><span>Reusable plain-language handout</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Write a reusable discharge handout for an adult with a corneal abrasion. Sixth-grade reading level, under 200 words, short sentences. Sections: what this is, what to do at home, what to avoid, when to come back right away. Use the standard plan and return precautions below and add nothing to them.
+
+Standard plan: [enter your usual drops/ointment and follow-up plan]
+Return precautions: [enter your exact red-flag symptoms and timeframe]</pre></div></div>
 <h3>Before it reaches a patient</h3>
+<p>These checks apply whether Abridge drafted the summary or you built a reusable handout:</p>
+<div class="checklist">
 <ul>
   <li>Read every instruction against your own plan. The model may add advice you did not give, or soften a return precaution.</li>
-  <li>Check medication names, doses, and durations against the order.</li>
-  <li>Translations need review by a qualified interpreter or a fluent clinician before use.</li>
+  <li>Check medication names, doses, durations, and follow-up timing against the order.</li>
+  <li>Use institutional translation resources for non-English instructions, or have a qualified interpreter or fluent clinician review any translated draft before use.</li>
   <li>Follow your department's process for what becomes part of the record.</li>
 </ul>
+</div>
 </section>
 
-<h2>Where the judgment stays</h2>
-<p>The health system's policy places final responsibility for decisions that affect a patient's care with a qualified person. In practice: the tool can widen a differential, find the guideline, and draft the handout. Choosing the diagnosis, the treatment, and the words the patient hears is the clinician's work.</p>
+<h2 id="judgment">Where the judgment stays</h2>
+<p>The health system's policy places final responsibility for decisions that affect a patient's care with a qualified person. An AI tool can widen a differential, point you to a guideline, or draft a plain-language handout. The diagnosis, the treatment plan, and what you tell the patient stay with you.</p>
+
+<h2>Related modules</h2>
+<ul class="cards">
+  <li><a href="{{pre}}core/start-here.html#patient">{{icon:compass}}<span class="kicker">Core module</span><span class="title">Start here</span><span class="desc">Data rules at KUMC and the general-question vs. real-patient test.</span></a></li>
+  <li><a href="{{pre}}core/iteration.html">{{icon:loop}}<span class="kicker">Core module</span><span class="title">Iterate and verify</span><span class="desc">Agreeable models, checking citations, and verifying current guidelines.</span></a></li>
+  <li><a href="{{pre}}topics/literature-search.html">{{icon:research}}<span class="kicker">Topic module</span><span class="title">Literature search</span><span class="desc">PubMed connectors, Consensus, and critical appraisal when you need primary studies or a repeatable search.</span></a></li>
+</ul>
