@@ -62,7 +62,6 @@ PAGES = [
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
     ("examples/research-workshop.html", "Research groups project home", "Research groups", "examples", "", "folder"),
-    ("examples/consensus-search.html", "Evidence search with Consensus", "Evidence search", "examples", "", "search"),
     ("examples/pubmed-scout.html", "PubMed scout", "PubMed scout", "examples", "", "calendar"),
     ("examples/journal-digest.html", "Journal email digest", "Journal digest", "examples", "", "mail"),
 ]
@@ -71,7 +70,8 @@ PAGES = [
 REDIRECTS = {
     "core/project-memory.html": "core/project-workflow.html",
     "topics/when-not-to-use.html": "core/quality.html",
-    "examples/exercise-tracker.html": "examples/consensus-search.html",
+    "examples/exercise-tracker.html": "topics/literature-search.html",
+    "examples/consensus-search.html": "topics/literature-search.html",
     "examples/newsletter-digest.html": "examples/journal-digest.html",
 }
 
