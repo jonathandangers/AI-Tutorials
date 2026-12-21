@@ -25,37 +25,106 @@
 </aside>
 <main>
 <header class="page-head"><div class="head-inner"><div class="head-text">
-<p class="eyebrow">Worked example &middot; Scheduled tasks</p>
+<p class="eyebrow">Worked example</p>
 <h1>PubMed scout</h1>
-<p class="lede">A recurring workflow that prepares work for you to review.</p>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div></div></header>
 <article class="page">
-<div class="case">
-  <dl>
-    <dt>Goal</dt><dd>Learn about new publications on the topics I teach without searching every week.</dd>
-    <dt>Tools</dt><dd>Claude connected to PubMed, running as a weekly scheduled task.</dd>
-    <dt>Delivers</dt><dd>An email with useful papers, why each may matter to a specific topic, and links.</dd>
-    <dt>Inputs</dt><dd>A public topic list: the subjects I follow, in plain words. No unpublished work or study data.</dd>
-    <dt>Your job</dt><dd>Decide what is relevant and verify anything you plan to use.</dd>
-    <dt>Checked</dt><dd>Every link opens the PubMed record, and each summary matches the abstract before a paper is used.</dd>
-  </dl>
+<p>Keep up on specific topics important to your field without running manual searches every week. This workflow pairs a PubMed connector with a weekly scheduled task that emails a short list of new publications straight to your personal inbox, each with a two-sentence summary, why it matters to your topics, and a direct PubMed link. Having it land directly in your inbox makes it smooth to scan alongside your regular mail, with no separate app to remember to open.</p>
+<a class="demo-btn" href="../assets/demo-scheduled-tasks.mp4?v=8bd3240c" data-title="PubMed scout: weekly PubMed search delivered by email"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:45</span></a>
 
-  <div class="exchange">
-    <div class="who"><span>Scheduled instruction</span><button class="copy-btn" type="button" data-copy="ps-prompt">Copy</button></div>
-    <div class="body"><pre id="ps-prompt">Every Monday: search PubMed for papers from the past 7 days on each topic in my public topic list. For each useful paper, give the citation, a two-sentence summary, which topic it bears on and why, and the PubMed link. Skip anything that is only loosely related. Email the result to me.</pre></div>
-  </div>
+<h2 id="before-you-start">Before you start</h2>
+<ul>
+  <li><strong>A short topic list (1 to 3 public topics) and an article cap.</strong> Pick a narrow set of clinical, research, or teaching subjects important to your field, and decide on a maximum number of articles to send each week (such as up to 5). Leave out unpublished study ideas and internal data.</li>
+  <li><strong>PubMed connector and scheduled tasks.</strong> Turned on in a personal AI account (such as Claude or ChatGPT; availability varies by platform and paid plan).</li>
+  <li><strong>Personal email connector (recommended for smooth delivery).</strong> Connecting a personal inbox (such as Gmail) delivers each Monday shortlist directly to your email; without it, the digest waits inside your AI app.</li>
+</ul>
+<div class="note">
+  <p><strong>Tools and data rules.</strong> Because this task searches published literature on public topics, a personal AI account is appropriate (<a href="../core/start-here.html#data">Start here</a>). Keep personal AI accounts disconnected from KUMC email; send the digest to a personal address only and review the connector permissions first (<a href="../core/connectors.html#access">Connectors and scheduled tasks</a>).</p>
+</div>
 
-  <div class="exchange">
-    <div class="who"><span>Output excerpt</span><span>one paper</span></div>
-    <div class="body">
-      <p><strong>Intravenous thrombolysis for acute central retinal artery occlusion: protocol for a systematic review and individual participant data meta-analysis of randomized controlled trials.</strong> Mac Grory B, et al. <em>PLoS One</em>, 2026. <a href="https://doi.org/10.1371/journal.pone.0342739">doi:10.1371/journal.pone.0342739</a> &middot; PMID 41805966</p>
-      <p><strong>Why it matters:</strong> Bears on the eye emergencies topic. The pooled analysis will address whether IV thrombolysis within 4.5 hours improves vision in CRAO, a question the current lecture describes as unsettled. This is a protocol, so there are no results yet.</p>
+<h2 id="walkthrough">Step-by-step walkthrough</h2>
+<ol class="steps">
+  <li>
+    <h3>Run one manual test to tune your filters</h3>
+    <p>Open a regular chat with the PubMed connector enabled and test your 1 to 3 topics once by hand. Seeing one live batch shows you right away if a broad topic pulls in case reports, animal studies, or tangentially related papers.</p>
+    <div class="exchange">
+      <div class="who"><span>Prompt &middot; Manual test run</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Search PubMed for papers published in the past 7 days across these topics:
+- Eye emergencies (central retinal artery occlusion, orbital compartment syndrome, chemical eye burns)
+- Extended-window stroke thrombectomy
+- Difficult airway management in emergency medicine
+
+Rules:
+1. Return up to 5 papers total. Prioritize guidelines, systematic reviews, randomized trials, and practice-changing cohort studies; skip single case reports and loosely related papers.
+2. For each paper give: citation (title, first author, journal, year, DOI, and PMID), a two-sentence plain-language summary, which topic it bears on and why, and the direct PubMed link.
+3. Only list articles retrieved from PubMed in this run. Label protocols clearly as having no results yet.
+4. If nothing strong appeared this week, say so in one line instead of padding the list.</pre></div>
     </div>
+    <div class="exchange">
+      <div class="who"><span>Example follow-up</span><span>illustrative feedback after inspecting results</span></div>
+      <div class="body">
+        <p><em>"Drop animal studies and pediatric-only cohorts, cap the list at 3 to 5 papers, and add one sentence on whether the abstract might change clinical practice or confirms current care."</em></p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <h3>Put the tested prompt on a weekly schedule</h3>
+    <p>Once one or two manual runs match your preferences, fold your tweaks into one self-contained instruction and schedule it (for example, Mondays at 7:00 am) with email delivery to your personal inbox. Scheduled runs count toward your plan's usage limits, so choose a standard default model once the prompt is settled (<a href="../core/models.html#managing-usage">Models, reasoning, and usage</a>).</p>
+    <div class="exchange">
+      <div class="who"><span>Scheduled instruction &middot; Weekly PubMed scout</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Every Monday at 7:00 am: search PubMed for papers from the past 7 days on each topic in my public topic list below. Send up to 5 useful papers to my inbox (prioritize guidelines, systematic reviews, and clinical trials; skip animal studies, single case reports, and loosely related papers).
+
+For each paper give:
+- Full citation with DOI and PMID
+- Two-sentence plain-language summary
+- Which topic it bears on and why (note whether it may affect clinical practice, research, or teaching)
+- Direct PubMed link
+
+Only include articles retrieved from PubMed in this run, and label study protocols clearly as having no results yet. If nothing strong appeared this week, send a one-line note instead of padding the list. Email the digest to my personal inbox.
+
+Topics: [paste your 1 to 3 public topics]</pre></div>
+    </div>
+    <div class="exchange">
+      <div class="who"><span>Output excerpt</span><span>real PubMed record &middot; one paper from a weekly run</span></div>
+      <div class="body">
+        <p><strong>Intravenous thrombolysis for acute central retinal artery occlusion: protocol for a systematic review and individual participant data meta-analysis of randomized controlled trials.</strong> Mac Grory B, et al. <em>PLoS One</em>, 2026. <a href="https://doi.org/10.1371/journal.pone.0342739">doi:10.1371/journal.pone.0342739</a> &middot; <a href="https://pubmed.ncbi.nlm.nih.gov/41805966/">PMID 41805966</a></p>
+        <p><strong>Why it matters:</strong> Bears on the eye emergencies topic. The pooled analysis will address whether IV thrombolysis within 4.5 hours improves vision in CRAO, a question the current lecture describes as unsettled. This is a protocol, so there are no results yet.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <h3>Verify before citing or acting on a paper</h3>
+    <p>Searching PubMed grounds each result in a real record, though a summary can still misstate an abstract and the connector does not read full-text articles.</p>
+    <div class="checklist">
+      <ul>
+        <li><strong>Open the PubMed link</strong> to confirm the citation, journal, and year match.</li>
+        <li><strong>Compare the summary with the abstract,</strong> checking study design and sample size.</li>
+        <li><strong>Read the full paper</strong> through Dykes Library before applying a finding or citing it.</li>
+        <li><strong>Review and edit the prompt every few months</strong> to keep your topics, filters, and article cap focused and aligned with what you want to follow.</li>
+      </ul>
+    </div>
+  </li>
+</ol>
+
+<h2 id="why-it-works">Why a weekly scout works</h2>
+<p>The real value is effortlessly staying up to date on a topic important to your field without remembering to search. The less obvious rule is to keep the scope deliberately limited (1 to 3 topics and a strict cap on articles sent to your inbox) so you do not get overwhelmed and start ignoring the emails.</p>
+<div class="compare">
+  <div class="side">
+    <div class="label">Overloaded alerts or ad-hoc searches</div>
+    <div class="result"><p>Broad automated alerts flood your inbox until you archive them unread, while searching by hand only happens when a deadline forces it.</p><span class="verdict">Ignored or sporadic.</span></div>
+  </div>
+  <div class="side strong">
+    <div class="label">Focused, capped weekly inbox scout</div>
+    <div class="result"><p>One to three priority topics and a hard cap on articles produce a Monday email you can skim in two minutes, keeping you effortlessly current while leaving every reading decision in your hands.</p><span class="verdict">Sustainable week after week.</span></div>
   </div>
 </div>
 
-<h2>Takeaway</h2>
-<p>The automation prepares material for your review and takes no action on its own. It searches PubMed, so the citations start from real records, which makes invented papers much less likely. A summary can still misstate a paper. Open the link and check the abstract before you use anything.</p>
+<h2 id="related">Related modules</h2>
+<ul class="cards">
+  <li><a href="../core/connectors.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg><span class="kicker">Going deeper</span><span class="title">Connectors and scheduled tasks</span><span class="desc">Permissions, schedules, and keeping automated tasks reliable.</span></a></li>
+  <li><a href="../topics/literature-search.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5"/></svg><span class="kicker">Topic module</span><span class="title">Literature search</span><span class="desc">On-demand PubMed searches, source checking, and critical appraisal.</span></a></li>
+  <li><a href="../examples/journal-digest.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span class="kicker">Worked example</span><span class="title">Journal email digest</span><span class="desc">Combine journal and society alert emails into one short summary.</span></a></li>
+</ul>
 <nav class="pager" aria-label="Page"><a class="prev" href="../examples/research-workshop.html"><span class="dir">Previous</span><span>Research groups</span></a><a class="next" href="../examples/journal-digest.html"><span class="dir">Next</span><span>Journal digest</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
