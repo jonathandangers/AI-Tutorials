@@ -136,10 +136,7 @@ def prefix_for(path: str) -> str:
 
 def nav_html(current: str) -> str:
     pre = prefix_for(current)
-    parts = [
-        f'<a class="nav-cta" href="{ELECTIVE_URL}"><span class="k">Resident?</span>'
-        f'<span class="t">Explore the AI elective</span>{icon("northeast", "arr")}</a>'
-    ]
+    parts = []
     for gkey, glabel, numbered in GROUPS:
         items = [p for p in PAGES if p[3] == gkey and p[4] != "hidden"]
         lis = []
