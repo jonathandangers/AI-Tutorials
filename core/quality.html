@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=bddbeae8">
+<link rel="stylesheet" href="../assets/site.css?v=d095318d">
 </head>
 <body class="guide">
 <div class="shell">
@@ -29,7 +29,9 @@
 <h1>Quality, slop, and when to skip AI</h1>
 </div><div class="head-mark" aria-hidden="true"><span class="bignum">05</span></div></div></header>
 <article class="page">
-<h2>What slop is</h2>
+<p>On this page: <a href="#what-slop-is">What slop is</a> · <a href="#recognize">How to recognize it</a> · <a href="#creating-quality">Creating quality</a> · <a href="#check">What to check before you send</a> · <a href="#skip">When to skip AI</a></p>
+
+<h2 id="what-slop-is">What slop is</h2>
 <p>In <a href="../core/iteration.html">Iterate and verify</a>, the focus is accuracy. Here, the question is whether the output is worth another person’s time.</p>
 <p>Slop is output that reads smoothly and looks put together, yet has low relevance and lacks the substance to meaningfully move the work forward. It often has a familiar sameness, whether in the wording or in website boilerplate. Every sentence may be true, and the reader still finishes without the detail, answer, or decision they came for.</p>
 <p>It takes very little effort to generate a long email, a website, or a slide deck. When you share it without taking the time to review and edit it, you’re asking each reader to do the editing in their head. They have to sift through filler to work out what you meant and whether anything useful is buried inside. Many people stop reading.</p>
@@ -47,7 +49,7 @@
   <li>Most important: sending output you have not read through carefully.</li>
 </ul>
 
-<h2>How to recognize it</h2>
+<h2 id="recognize">How to recognize it</h2>
 <p>These signs apply to your own drafts and to what lands in your inbox.</p>
 <ul>
   <li><strong>Low relevance.</strong> The draft explains things your reader already knows, answers a broader question than the one in front of you, or misses what the group needs to decide.</li>
@@ -72,7 +74,7 @@
     <div class="label">After editing</div>
     <div class="result">
       <p>Hey everyone, starting in January, simulation will move from the first Tuesday of the month to the second Thursday, 1–3 pm. Same room as before. If you have a teaching conflict at that time, please let me know by Friday so I can find coverage. Thanks!</p>
-      <span class="verdict">Same facts in a third of the words, written the way colleagues talk, with the request clear right away.</span>
+      <span class="verdict">Same facts in under half the words, written the way colleagues talk, with the request clear right away.</span>
     </div>
   </div>
 </div>
@@ -112,8 +114,8 @@
   </div>
 </div>
 
-<h2>Creating quality</h2>
-<p>The way to create quality instead of slop is intentionality. Before you ask the model to draft or build anything, think carefully through three things: what you want it to accomplish, who will use it, and the most concise, form-friendly way for that information to reach them. Tell the model what container fits how the reader will use it (a short email, a one-page handout, a table, or a checklist) instead of letting it default to three paragraphs of prose or a multi-section webpage.</p>
+<h2 id="creating-quality">Creating quality</h2>
+<p>Creating quality instead of slop takes intentionality. AI can make almost anything look polished, including something that helps no one. Before you ask the model to draft or build anything, think carefully through what you want it to accomplish, who will use it, and what would make it useful to them. Let those answers guide every choice that follows: what to include, what to leave out, and what form it should take. Without that, the model may default to three paragraphs of prose or a multi-section webpage when a short email, a one-page handout, or a checklist would have served the reader better.</p>
 
 <h3 id="own-content">Start with your own content</h3>
 <p>One of the easiest ways to improve the output is to start with as much of your own content as you can, however disorganized. This holds for emails, teaching material, reviews of journal articles, presentations, papers, and websites. Put in your voice, your judgment, and your specific knowledge first, and let the model organize and build from that. <a href="../core/context.html#brain-dump">Giving the model context</a> shows how to talk through the task in your own words.</p>
@@ -126,7 +128,7 @@
 
 <h3>Preview before building the rest</h3>
 <p>A small preview shows how the model interpreted your instructions and gives you a chance to steer toward your intention early, before you invest time in a full build. Compare a few designs for one slide before creating a 50-slide deck, look at three to five mockups of one page before building a full site, read a paragraph or two to check the writing style before generating a long document, or try a short clip before generating an entire video.</p>
-<div class="exchange"><div class="who"><span>Example prompt · Before a site build</span></div><div class="body"><pre>Show me three to five different layouts for the same page of the teaching site. Use the same content and the attached color palette for each. I like the spacing and plain headings in the attached screenshot. Leave out the dark background. Show me the mockups first and wait for me to choose before building the rest of the site.</pre></div></div>
+<div class="exchange"><div class="who"><span>Example prompt · Before a site build</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the page layout I have chosen and a color palette I like. Show me three versions of this page that use the palette in different ways. Keep the layout and content the same in each one. Show me the mockups first and wait for me to choose before building the rest of the site.</pre></div></div>
 <figure class="mockups-fig">
   <div class="mockups-grid">
     <div class="mockup-card">
@@ -142,7 +144,7 @@
       <a class="shot-link" href="../assets/quality-mockup-night.webp?v=552c9ae2" data-title="C · Night — AI Video Guide mockup"><img src="../assets/quality-mockup-night.webp?v=552c9ae2" alt="Night mockup of the AI Video Guide Next moves page with dark navy background, dark cards, and warm tan cost tiles." width="960" height="1231" loading="lazy"></a>
     </div>
   </div>
-  <figcaption>Three mockups of the same page from my AI Video Guide (Dusk, Ridge, and Night), generated to compare color and contrast before building out the rest of the site. Select any mockup to enlarge.</figcaption>
+  <figcaption>Three mockups of the same page from my AI Video Guide (Dusk, Ridge, and Night), generated to compare color and contrast before building out the rest of the site. I had already chosen the layout and uploaded a color palette I liked. Select any mockup to enlarge.</figcaption>
 </figure>
 <p>The <a href="../core/start-here.html#data">data rules</a> apply to screenshots and other reference files you upload.</p>
 
@@ -153,7 +155,7 @@
   <li><strong>Read it out loud, or walk through it as an outline.</strong> Read the output aloud, or trace through its headings and main points as if you were explaining what you intend to a colleague. Stiff wording, filler, and gaps in logic stand out right away.</li>
 </ul>
 
-<section class="band"><h2>What to check before you send</h2>
+<section class="band"><h2 id="check">What to check before you send</h2>
 <p>Match the effort to the project and the audience. A note to yourself may need a quick read. An email to the whole department deserves a careful edit. For a teaching site that residents will use all year, ask a resident to try it before you share it widely. Once you have <a href="../core/iteration.html">checked the facts and sources</a>, run through these questions:</p>
 <div class="checklist"><ul>
   <li><strong>Purpose.</strong> What should the reader understand or be able to do? How easy is it to find what they need?</li>
@@ -166,10 +168,10 @@
 <p><strong>Final check:</strong> Would you be proud to put your name on this, and can you answer for every part of it?</p>
 </section>
 
-<h2>When to skip AI</h2>
+<h2 id="skip">When to skip AI</h2>
 <ul>
   <li><strong>Learning is the point.</strong> If you’re working on a skill or forming your own judgment, you may want to do the entire task without AI. If you would like feedback, make your own attempt first. Then use <a href="../core/ways-to-use.html#learning">learning mode</a> to have the model question your reasoning or suggest what to practice next.</li>
-  <li><strong>Checking would take longer than doing.</strong> You can probably write a two-sentence email in the time it takes to explain what you want it to say.</li>
+  <li><strong>Doing it yourself is faster.</strong> You can probably write a two-sentence email in the time it takes to explain what you want it to say and check the result.</li>
   <li><strong>Using AI would break the data rules.</strong> Check the <a href="../core/start-here.html#data">data rules</a> before you paste, dictate, or upload anything. If none of the tools available to you are approved for both the information and the task, do the work without AI.</li>
   <li><strong>The reader expects your own words.</strong> Write a condolence note yourself. When a learner is struggling, tell them what you observed and what you think would help. You can rehearse a difficult conversation with a patient using a fictional case and still choose your own words when you sit down with them.</li>
 </ul>

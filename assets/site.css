@@ -351,6 +351,7 @@ footer.site { margin-top: 3rem; font-size: var(--step--1); color: var(--muted); 
 
 /* ---------- side-by-side ---------- */
 .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+@media (max-width: 40rem) { .compare { grid-template-columns: minmax(0, 1fr); } }
 .compare .side { border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; background: var(--paper); display: grid; grid-template-rows: auto auto 1fr; }
 .compare .side.strong { border-color: var(--navy); }
 .compare .label { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.45rem 0.9rem; background: var(--code-bg); color: var(--muted); }
@@ -378,6 +379,13 @@ footer.site { margin-top: 3rem; font-size: var(--step--1); color: var(--muted); 
 .rules td.cond { background: var(--cream); color: var(--copper-ink); }
 .rules td.cond .glyph { background: var(--copper-ink); }
 .rules td .why { display: block; font-weight: 500; font-size: 0.85rem; margin-top: 0.2rem; color: var(--ink); }
+
+.swipe { display: none; }
+@media (max-width: 40rem) {
+  .table-wrap.fit table { min-width: 0; font-size: 0.88rem; }
+  .table-wrap.fit :is(th, td) { padding: 0.55rem 0.5rem; }
+  .swipe { display: block; margin: 0.5rem 0 0; font-family: var(--font-display); font-size: var(--step--1); font-weight: 600; color: var(--navy-deep); }
+}
 
 /* ---------- diagrams ---------- */
 .dg { margin: 1.75rem 0 0; }
