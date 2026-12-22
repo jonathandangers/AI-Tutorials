@@ -63,7 +63,7 @@ PAGES = [
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
     ("examples/research-workshop.html", "Research groups project home", "Research groups", "examples", "", "folder"),
     ("examples/pubmed-scout.html", "PubMed scout", "PubMed scout", "examples", "", "calendar"),
-    ("examples/journal-digest.html", "Journal email digest", "Journal digest", "examples", "", "mail"),
+    ("examples/journal-digest.html", "Literature newsletter curator", "Newsletter curator", "examples", "", "mail"),
 ]
 
 # Retired paths -> where they point now. Each gets a small redirect page.

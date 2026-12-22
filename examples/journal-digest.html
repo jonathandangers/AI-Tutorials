@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Journal email digest · Practical AI Workflows</title>
+<title>Literature newsletter curator · Practical AI Workflows</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap">
@@ -20,36 +20,100 @@
 <div class="navgroup"><h2>Core modules</h2><ol><li><a href="../core/start-here.html"><span class="num">01</span><span>Start here</span></a></li><li><a href="../core/ways-to-use.html"><span class="num">02</span><span>Ways to use an LLM</span></a></li><li><a href="../core/context.html"><span class="num">03</span><span>Giving context</span></a></li><li><a href="../core/iteration.html"><span class="num">04</span><span>Iterate and verify</span></a></li><li><a href="../core/quality.html"><span class="num">05</span><span>Quality and when to skip AI</span></a></li><li><a href="../core/project-workflow.html"><span class="num">06</span><span>Larger projects</span></a></li></ol></div>
 <div class="navgroup"><h2>Going deeper</h2><ul><li><a href="../core/models.html"><span>Models and usage</span></a></li><li><a href="../core/connectors.html"><span>Connectors and scheduled tasks</span></a></li><li><a href="../core/going-deeper.html"><span>Skills</span></a></li><li><a href="../core/on-your-computer.html"><span>On your computer</span></a></li></ul></div>
 <div class="navgroup"><h2>Topic modules</h2><ul><li><a href="../topics/clinical.html"><span>Clinical and patient use</span></a></li><li><a href="../topics/research.html"><span>Research</span></a></li><li><a href="../topics/literature-search.html"><span>Literature search</span></a></li></ul></div>
-<div class="navgroup"><h2>Worked examples</h2><ul><li><a href="../examples/meeting-summary.html"><span>Meeting summary</span></a></li><li><a href="../examples/research-workshop.html"><span>Research groups</span></a></li><li><a href="../examples/pubmed-scout.html"><span>PubMed scout</span></a></li><li><a href="../examples/journal-digest.html" aria-current="page"><span>Journal digest</span></a></li></ul></div>
+<div class="navgroup"><h2>Worked examples</h2><ul><li><a href="../examples/meeting-summary.html"><span>Meeting summary</span></a></li><li><a href="../examples/research-workshop.html"><span>Research groups</span></a></li><li><a href="../examples/pubmed-scout.html"><span>PubMed scout</span></a></li><li><a href="../examples/journal-digest.html" aria-current="page"><span>Newsletter curator</span></a></li></ul></div>
   </nav>
 </aside>
 <main>
 <header class="page-head"><div class="head-inner"><div class="head-text">
-<p class="eyebrow">Worked example &middot; Scheduled tasks</p>
-<h1>Journal email digest</h1>
-<p class="lede">Journal and society emails pile up faster than anyone reads them. This scheduled task condenses them into one short digest twice a week.</p>
+<p class="eyebrow">Worked example</p>
+<h1>Literature newsletter curator</h1>
 </div><div class="head-mark" aria-hidden="true"><svg class="bigicon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg></div></div></header>
 <article class="page">
-<div class="draft"><p><span class="draft-label">Illustrative</span>The instruction below shows the pattern. Edit the sources and topics to match your own inbox.</p></div>
+<p>Journal table-of-contents emails, evidence-rating alerts, and clinical newsletters pile up faster than anyone reads them. The same paper often arrives in three different emails, short titles rarely show whether a study is worth opening, and conference promos sit right next to primary research. This scheduled task turns those alerts into one organized email of 5 to 10 summarized items twice a week.</p>
+<p>Rather than summarizing every email blindly, the curator screens each item against your ranked priorities, deduplicates against your previous digest emails so repeats stay out, checks PubMed abstracts when a journal blurb lacks detail, and ends with a short <strong>What I skipped</strong> list so you can audit the filter in seconds.</p>
+<a class="demo-btn" href="../assets/demo-journal-digest.mp4?v=272e8fa3" data-title="Literature newsletter curator: priority screening, cross-email deduplication, and What I Skipped"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:43</span></a>
 
-<div class="case">
-  <dl>
-    <dt>Goal</dt><dd>Keep up with table-of-contents and alert emails (NEJM, ACCESSSS, specialty society updates) without opening each one.</dd>
-    <dt>Tools</dt><dd>An LLM with access to a personal mail account, running on a schedule. Journal alerts are public information.</dd>
-    <dt>Does</dt><dd>Merges items that appear in more than one email and drops topics outside my practice.</dd>
-    <dt>Delivers</dt><dd>One digest, twice a week, with a link to every article.</dd>
-    <dt>Checked</dt><dd>Links open the article, and merged items are the same paper. Anything I plan to use, I read at the source.</dd>
-  </dl>
+<h2 id="before-you-start">Before you start</h2>
+<ul>
+  <li><strong>Route alerts and newsletters to one personal inbox label.</strong> Send journal table-of-contents emails (such as NEJM, NEJM AI, JAMA), rating services (such as EvidenceAlerts/ACCESSSS), society updates, and newsletters to a personal email account under one label.</li>
+  <li><strong>Write 3 or 4 ranked priorities and an item range.</strong> Explicit priorities let the model screen out junk, ads, and off-topic clutter while aiming for roughly 5 to 10 summarized items per email.</li>
+  <li><strong>Personal mail connector (+ optional PubMed connector).</strong> Enable personal Gmail (or mail) and scheduled tasks in a personal AI account; adding PubMed lets the model fetch real abstracts when a journal email gives only a title or short blurb.</li>
+</ul>
+<div class="note">
+  <p><strong>Personal mail vs. institutional Outlook.</strong> Journal alerts and newsletters are public information, so a personal AI account paired with a personal email address fits well (<a href="../core/start-here.html#data">Start here</a>). Keep personal AI accounts disconnected from institutional KUMC email, and review the <a href="../core/connectors.html#access">permissions the connector requests</a> before granting access.</p>
+  <p><strong>Can Microsoft Copilot do this on institutional Outlook?</strong> Yes, with a paid add-on license. Microsoft 365 Copilot Scheduled tasks can run against institutional Outlook email inside the Microsoft 365 boundary, though this requires a paid Microsoft 365 Copilot license (free Copilot Chat does not read your Outlook mailbox or run scheduled tasks).</p>
+</div>
 
-  <div class="exchange">
-    <div class="who"><span>Scheduled instruction</span><button class="copy-btn" type="button">Copy</button></div>
-    <div class="body"><pre>Twice a week: read the journal and society alert emails that arrived since the last digest (NEJM, ACCESSSS, and my specialty society). Merge items that appear in more than one email. Keep anything relevant to emergency medicine, medical education, or AI in clinical practice, and skip the rest. For each item give the title, journal, one sentence on the finding, and the link. Put practice-changing items first.</pre></div>
+<h2 id="walkthrough">Step-by-step walkthrough</h2>
+<ol class="steps">
+  <li>
+    <h3>Run one manual test against the past few days of alerts</h3>
+    <p>Test your priority list once in a regular chat with your personal mail and PubMed connectors enabled before turning on a schedule. Check whether the kept summaries match your priorities and glance at <em>What I skipped</em> to see if the filter dropped anything you wanted to keep or let through ads, promos, or opinion blurbs you want excluded.</p>
+  </li>
+  <li>
+    <h3>Put the curator on a twice-weekly schedule</h3>
+    <p>Fold your manual adjustments into one self-contained instruction and schedule it twice a week (for example, Mondays and Thursdays at 5:00 am) to land straight in your personal inbox. Having it read your last one or two digest emails keeps the same headline study from repeating across newsletters all week. Once it runs cleanly, switch to a standard default model to conserve usage (<a href="../core/models.html#managing-usage">Models, reasoning, and usage</a>).</p>
+    <div class="exchange">
+      <div class="who"><span>Scheduled instruction &middot; Literature newsletter curator</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Every Monday and Thursday at 5:00 am: read new emails in my personal "Journal &amp; newsletter alerts" label since the last digest email.
+
+1. Deduplicate across incoming alerts AND against my last two digest emails. Skip stories already covered unless new data or policy changes arrived, and state briefly what changed.
+2. Screen against my ranked priorities:
+   - Priority 1: [Your core clinical practice area]
+   - Priority 2: Clinical AI evaluation and governance
+   - Priority 3: Medical education and trainee research
+3. Return a list of 5 to 10 high-signal items with concise summaries, putting practice-changing or high-priority items first.
+4. When a journal table-of-contents email gives only a title or short blurb, pull the abstract via PubMed and add a note that extra details came from the abstract, not the full paper.
+5. For each item include: title and source, summary of key findings, relevance (which priority and why), key caveats or limitations, and the direct link.
+6. Close with WHAT I SKIPPED: a brief list of ads, course promos, off-priority topics, and repeats dropped.
+
+If fewer than 5 strong items arrived, send only what earned a spot rather than padding. Email the digest to my personal inbox.</pre></div>
+    </div>
+    <div class="exchange">
+      <div class="who"><span>Output excerpt</span><span>trimmed from a real run &middot; published NEJM AI issue</span></div>
+      <div class="body">
+        <p><span class="prio high">Priority 2 &middot; Governance</span><span class="prio med">PubMed abstract checked</span><strong>1. Clinician-Reported Major Errors during Deployment of an Ambient AI Scribe in Norwegian Outpatient Care</strong> (Alfsen ST et al., <em>NEJM AI</em>, Dec 2026; <a href="https://doi.org/10.1056/AIcs2600962">doi:10.1056/AIcs2600962</a>)<br>
+        28 clinicians generated 578 draft notes and returned 355 evaluation forms; 42 forms (11.8%, 95% CI 8.9 to 15.6) reported at least one major error, with 45.2% originating in speech-to-text alone. <em>Caveat:</em> 61.4% form return rate in Norwegian outpatient clinics; may not generalize to English or ED care.</p>
+        <p><span class="prio med">Priority 2 &amp; 3</span><span class="prio med">PubMed abstract checked</span><strong>2. From AI-ECG To Broader Clinical AI: Understanding the Downstream Consequences of Algorithm Error</strong> (Mahtani AU et al., <em>NEJM AI</em>, Dec 2026; <a href="https://doi.org/10.1056/AIp2600722">doi:10.1056/AIp2600722</a>)<br>
+        Uses published AI-ECG data to show how a strong algorithm still produces high false-positive rates at low disease prevalence, outlining confirmatory testing and post-deployment monitoring. <em>Caveat:</em> extensions beyond ECG are hypothetical scenarios rather than outcome data.</p>
+        <p><span class="prio ok">Priority 3 &middot; Teaching</span><strong>3. AI and Relational Deskilling: The Impact of AI on Clinical Expertise</strong> (Owens E et al., <em>NEJM AI</em>, Dec 2026; <a href="https://doi.org/10.1056/AIp2600954">doi:10.1056/AIp2600954</a>)<br>
+        Argues that communication, teamwork, and ethical deliberation may erode alongside clinical reasoning when routinely delegated to AI. <em>Caveat:</em> perspective calling for longitudinal research rather than empirical evidence.</p>
+        <p><strong>What I skipped:</strong> Model benchmark releases (covered in an earlier email), general cybersecurity and chip-export commentary, a paid course promo, a podcast recap, and repeat newsletter stories already covered in the previous digest.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <h3>Read primary sources and audit what was skipped</h3>
+    <p>Even with PubMed abstract lookups enabled, each digest email works from newsletter blurbs and abstracts rather than full-text articles. Treat the list as a transparent reading index and decide for yourself which papers warrant a closer read.</p>
+    <div class="checklist">
+      <ul>
+        <li><strong>Open the link and read at the source.</strong> Check the full paper (through Dykes Library when behind a paywall) before citing numbers, methods, or policy documents.</li>
+        <li><strong>Glance at "What I skipped" every email.</strong> It takes five seconds and shows whether the filter dropped anything you wanted to see.</li>
+        <li><strong>Verify merged duplicates.</strong> Confirm that two alerts merged under one item refer to the same study rather than separate papers on a related topic.</li>
+        <li><strong>Review and edit your priorities every few months.</strong> Update your subscriptions, ranked priorities, and 5 to 10 item target as your clinical, teaching, or research focus shifts.</li>
+      </ul>
+    </div>
+  </li>
+</ol>
+
+<h2 id="why-curation-works">Why curation beats a plain summary</h2>
+<div class="compare">
+  <div class="side">
+    <div class="label">Generic email summarizer</div>
+    <div class="result"><p>Compresses every alert equally, repeats the same headline trial across three newsletters, and leaves conference promos next to clinical studies.</p><span class="verdict">Still noisy.</span></div>
+  </div>
+  <div class="side strong">
+    <div class="label">Priority-screened curator</div>
+    <div class="result"><p>Filters against your ranked priorities, deduplicates against previous digest emails, checks PubMed abstracts when blurbs are thin, and logs what it skipped.</p><span class="verdict">High signal and auditable.</span></div>
   </div>
 </div>
 
-<h2>Takeaway</h2>
-<p>This is a good first automation. The stakes are low, the output comes back to you, and one edit to the instruction changes what you receive. The digest tells you what to read; the article itself is still the source.</p>
-<div class="note"><p><strong>Use a personal mail account for this.</strong> Have the alerts sent to a personal address. Keep personal AI accounts disconnected from institutional email. Review the <a href="../core/connectors.html#access">permissions the connector requests</a> before you grant access.</p></div>
+<h2 id="related">Related modules</h2>
+<ul class="cards">
+  <li><a href="../core/connectors.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg><span class="kicker">Going deeper</span><span class="title">Connectors and scheduled tasks</span><span class="desc">Connector permissions, schedules, and safe automation design.</span></a></li>
+  <li><a href="../examples/pubmed-scout.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="kicker">Worked example</span><span class="title">PubMed scout</span><span class="desc">Weekly PubMed search on 1 to 3 focused topics delivered to your inbox.</span></a></li>
+  <li><a href="../topics/literature-search.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5"/></svg><span class="kicker">Topic module</span><span class="title">Literature search</span><span class="desc">Checking primary sources and appraising studies you decide to read.</span></a></li>
+</ul>
 <nav class="pager" aria-label="Page"><a class="prev" href="../examples/pubmed-scout.html"><span class="dir">Previous</span><span>PubMed scout</span></a></nav>
 <footer class="site">Practical AI Workflows &middot; Created by Jonathan Dangers, MD &middot; Draft v1.8, work in progress<span class="disclaimer">A personal educational resource. It is not official policy of KU Medical Center or The University of Kansas Health System. Where this guide and official guidance differ, follow the official guidance.</span></footer>
 </article>
