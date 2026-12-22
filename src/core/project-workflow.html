@@ -6,7 +6,7 @@
 <div class="note"><p><strong>A single chat is often enough.</strong> An email, a meeting summary, a quick question, or a first brainstorm can start and finish in one chat. Set up a project home once the work will span several sessions, involve several files, or need a record you can return to and share.</p></div>
 
 <h2>How chats and memory behave</h2>
-<p>The model works from what is inside the current chat, as <a href="{{pre}}core/start-here.html#chat">Start here</a> describes. Everything it holds at once (your messages, its replies, and any uploaded files) shares one <strong>context window</strong>. Output quality degrades substantially as a chat approaches that limit. Old drafts and superseded instructions stay in view, and every extra turn draws more from your usage limit (<a href="{{pre}}core/models.html">Models, reasoning, and usage</a>). A reliable warning sign is when a draft you are revising starts getting worse instead of better on subsequent passes, bringing back wording you cut or ignoring newer decisions.</p>
+<p>The model works from what is inside the current chat, as <a href="{{pre}}core/start-here.html#chat">Start here</a> describes. Everything it holds at once (your messages, its replies, and any uploaded files) shares one <strong>context window</strong>, which has a fixed size. Output quality degrades substantially as a chat approaches that limit. Old drafts and superseded instructions stay in view, and every extra turn draws more from your usage limit (<a href="{{pre}}core/models.html">Models, reasoning, and usage</a>). A reliable warning sign is when a draft you are revising starts getting worse instead of better on subsequent passes, bringing back wording you cut or ignoring newer decisions.</p>
 <p>When a stage finishes, or when revisions start moving backward, close the chat and open a fresh one. Save your finished outputs to a folder you control so the next chat starts from clean, accepted files.</p>
 
 <h3>Four layers of memory</h3>
@@ -30,7 +30,7 @@
   <rect class="box-ice" x="110" y="152" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="176">Platform project</text>
   <text class="t-lab" x="632" y="176" text-anchor="end">lasts inside one tool</text>
-  <text class="t-sm" x="130" y="195">Claude or ChatGPT Projects, Gemini Gems, or Copilot workspaces: shared instructions and files.</text>
+  <text class="t-sm" x="130" y="195">Claude or ChatGPT Projects, or Copilot workspaces: shared instructions and files.</text>
   <rect class="box-home" x="110" y="218" width="540" height="56" rx="6"/>
   <text class="t" x="130" y="242">Project home</text>
   <text class="t-lab" x="632" y="242" text-anchor="end">lasts as long as you keep it</text>
@@ -39,15 +39,16 @@
   <text class="t-lab" x="690" y="147" text-anchor="middle" transform="rotate(90 690 147)">save approved work</text>
 </svg>
 </div>
+<p class="swipe">Swipe sideways to see the whole diagram.</p>
 <figcaption>Each layer down lasts longer. Anything worth keeping moves out of the chat and into the project home, which you control.</figcaption>
 </figure>
 <p>Platform memory and platform projects are convenient, though they stay inside one vendor's tool. A project home is a regular folder you control. It lets you start a fresh chat cleanly, switch models or share the folder with a colleague, and keep outputs you have edited and accepted separate from the exploratory chat that produced them.</p>
-<p><strong>How files reach each new chat.</strong> Writing a folder name in project instructions gives the model context, but a web chat can only read files you give it access to. Depending on your tool, you either upload the needed files into each new chat, attach a <a href="{{pre}}core/connectors.html">connector</a> to a cloud drive (such as OneDrive or Google Drive), or use an <a href="{{pre}}core/on-your-computer.html">app that works directly in your folder</a>.</p>
+<p><strong>How files reach each new chat.</strong> Writing a folder name in project instructions gives the model context, but a web chat can only read files you give it access to. Depending on your tool, you either upload the needed files into each new chat, attach a <a href="{{pre}}core/connectors.html">connector</a> to a cloud drive (such as OneDrive in Microsoft Copilot, or Google Drive in a personal AI account for public material), or use an <a href="{{pre}}core/on-your-computer.html">app that works directly in your folder</a>.</p>
 <div class="note" id="copilot-limits"><p><strong>Larger projects in Microsoft Copilot.</strong> With Copilot Chat, the institutional version most KUMC users have, keep your project home in OneDrive, open a fresh chat for each stage, and upload the current state and files that stage needs. Confirm that your project and files fit the <a href="{{pre}}core/start-here.html#data">data rules</a> for Microsoft Copilot (signed in with <code>@kumc.edu</code> and the Enterprise Data Protection shield showing). A paid Microsoft 365 Copilot license lets Copilot read OneDrive files directly instead of relying on manual uploads; contact IT to request one. For large projects that use public information only, a paid personal AI account adds larger context windows, <a href="{{pre}}core/connectors.html">connectors</a>, and <a href="{{pre}}core/on-your-computer.html">desktop apps</a> that edit files in place.</p></div>
 
 <h2>What a project home contains</h2>
 <p>A project home is any folder you control, such as a folder on your computer or in a cloud drive like OneDrive or Google Drive, organized into four parts. Store public teaching material wherever works best for you; keep sensitive institutional work in OneDrive or another approved institutional location (<a href="{{pre}}core/start-here.html#data">Start here</a>).</p>
-<div class="table-wrap">
+<div class="table-wrap fit">
 <table>
   <thead><tr><th scope="col">Item</th><th scope="col">What goes in it</th><th scope="col">Updates</th></tr></thead>
   <tbody>
@@ -58,6 +59,23 @@
   </tbody>
 </table>
 </div>
+<p>The current state can be a one-page Word document or a plain text file. This is what one might look like after the first stage.</p>
+<div class="exchange"><div class="who"><span>Illustrative · Current state after one stage</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Eye emergencies teaching site: current state
+
+Plan
+1. Outline: done
+2. Pages: next
+3. Build cases: not started
+4. Quiz: not started
+
+Key decisions
+- Combine my three didactic sessions into one site.
+- Use the same format for every case.
+- Use only material I created and can share publicly, with no patient information.
+
+Next stage: Pages
+- Build one page and review it before starting the others.
+- Files needed: approved outline, Word documents and slides from the three sessions.</pre></div></div>
 <!-- Optional demo-btn link can be added here when a project-home handoff recording is available. -->
 
 <h2>The workflow at a glance</h2>
@@ -150,13 +168,14 @@
   </li>
   <li>
     <h3>Build and refine a plan</h3>
-    <p>Sketch the stages yourself, or ask the model for three to six options and reshape them. Planning is worth using your most capable model (<a href="{{pre}}core/models.html">Models, reasoning, and usage</a>): a clean sequence saves hours of rework later.</p>
+    <p>Sketch the stages yourself, or ask the model to suggest three to six stages and reshape them. Planning is worth using your most capable model (<a href="{{pre}}core/models.html">Models, reasoning, and usage</a>): a clean sequence saves hours of rework later.</p>
     <div class="exchange"><div class="who"><span>Prompt &middot; Organize the stages</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Here are the stages I have in mind: [your list]. Using the project description, organize them. For each stage, list the output it produces, what it depends on, and how I will know it is finished. Tell me if a stage is missing or should be split into two, and flag the one most likely to go wrong.</pre></div></div>
     <p>Adjust the order until it matches how you work, and save the plan in your current-state file.</p>
   </li>
   <li>
     <h3>Work one stage in a fresh chat</h3>
     <p>Open a new chat for the stage and give it the current state plus any approved outputs or reference files this stage relies on (and the project description if it is not already in project instructions).</p>
+    <div class="exchange"><div class="who"><span>Prompt &middot; Start a stage</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Attached are the current state and the files this stage needs. In this chat we are working on one stage only: [stage name]. Before you draft, tell me what this stage should produce, which earlier decisions apply, and anything missing or contradictory in the files. Then wait for my go-ahead.</pre></div></div>
     <p>For a large visual or multi-page stage, ask for a small preview first (one slide, one page, or two paragraphs) before building the rest (<a href="{{pre}}core/quality.html">Quality, slop, and when to skip AI</a>). Iterate, critique, and verify (<a href="{{pre}}core/iteration.html">Iterate and verify</a>) until the stage is ready to stand on its own.</p>
   </li>
   <li>
@@ -169,7 +188,7 @@
     <h3>Review the final product as a whole</h3>
     <p>Working one stage at a time keeps drafts clean, though sections built in separate chats can drift in tone, terminology, or detail. Read the finished work end to end, then open a fresh chat and ask the model to critique it from your audience's perspective.</p>
     <div class="exchange"><div class="who"><span>Prompt &middot; Whole-project review</span><button class="copy-btn" type="button">Copy</button></div><div class="body"><pre>Read this as [the intended audience]. What is unclear, inconsistent between sections, or unsupported? What questions would you ask the author?</pre></div></div>
-    <p>Finish with the checks in <a href="{{pre}}core/quality.html">Quality, slop, and when to skip AI</a> so every fact is verified and you can answer for every part without the model.</p>
+    <p>Verify the facts (<a href="{{pre}}core/iteration.html">Iterate and verify</a>), then finish with the checks in <a href="{{pre}}core/quality.html">Quality, slop, and when to skip AI</a> so you can answer for every part without the model.</p>
   </li>
 </ol>
 
