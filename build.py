@@ -61,7 +61,7 @@ PAGES = [
     ("topics/operations.html", "Operations", "Operations", "topics", "hidden", "table"),
 
     ("examples/meeting-summary.html", "Meeting summary", "Meeting summary", "examples", "", "chat"),
-    ("examples/research-workshop.html", "Research groups project home", "Research groups", "examples", "", "folder"),
+    ("examples/research-workshop.html", "How I track research groups", "Research groups", "examples", "", "folder"),
     ("examples/pubmed-scout.html", "PubMed scout", "PubMed scout", "examples", "", "calendar"),
     ("examples/journal-digest.html", "Literature newsletter curator", "Newsletter curator", "examples", "", "mail"),
 ]
