@@ -1,14 +1,14 @@
 <p class="eyebrow">Worked example</p>
-<h1>Research groups project home</h1>
+<h1>How I track research groups</h1>
 
-<p>When you facilitate 8 trainee research groups (each with its own faculty mentor, study aims, roadblocks, and presentation or journal target), it is hard to hold every detail in your head and there is rarely enough time to visit every group in person during a session. This workflow keeps one project database outside your chats and runs in three repeatable stages: prioritizing who needs you most before a workshop, testing your strategy from transcripts afterward, and managing check-ins between sessions.</p>
-<p>Let the model build the database structure and handle routine reads and updates. You spend your time coordinating the groups and approving what gets saved, rather than maintaining a spreadsheet by hand.</p>
-<a class="demo-btn" href="{{pre}}assets/demo-research-groups.mp4" data-title="Research groups project home: prep discussion, strategy check, and database update"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:59</span></a>
+<p>I help facilitate a research workshop and supervise 6 to 8 trainee groups. Each one has its own members, faculty mentor, study, roadblocks, and presentation or journal target. That is more than I can hold in my head, and there is rarely time to visit every group during a session.</p>
+<p>This page shows the workflow I use to keep up. The details fit this workshop, and yours would look different. The parts that carry over to other work are listed at the end.</p>
+<a class="demo-btn" href="{{pre}}assets/demo-research-groups.mp4" data-title="How I track research groups: prep discussion, strategy check, and database update"><span class="play"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3 1.5l7.5 4.5L3 10.5z" fill="currentColor"/></svg></span>Watch the demo<span class="dur">0:59</span></a>
 
 <div class="draft"><p><span class="draft-label">Illustrative</span>The 8 groups, studies, and check-in details in the demo video and excerpts below are fictional.</p></div>
 
-<h2 id="before-you-start">Before you start</h2>
-<p>Ask the model to set up one project database outside your chats (a spreadsheet or folder of structured notes in OneDrive). Tracking these details across 8 groups in one place saves significant time before every workshop and check-in email:</p>
+<h2 id="database">One database outside the chats</h2>
+<p>The workflow runs on one project database that the model helped set up. For each group, it records:</p>
 <ul class="chips">
   <li>Group members</li>
   <li>Faculty mentor</li>
@@ -59,28 +59,24 @@
   <text class="t-lab" x="542" y="96">reads &amp; updates</text>
 </svg>
 </div>
-<figcaption>Three short workflows share one database. You rarely open the database directly; the model reads it to prep your visit list and check-in emails and drafts every update for your approval.</figcaption>
+<figcaption>Three stages share one database. The model reads it to prepare the visit list and check-in emails, and it drafts every update for my approval.</figcaption>
 </figure>
 
 <div class="note">
   <p><strong>Tools and data rules.</strong> For internal institutional project tracking, stay inside Microsoft 365: OneDrive for the database and transcripts, and Microsoft Copilot signed in with <code>@kumc.edu</code> and the Enterprise Data Protection shield showing (<a href="{{pre}}core/start-here.html#data">Start here</a>). Standard Copilot Chat works by uploading the database file into each chat; a paid Microsoft 365 Copilot license reads OneDrive directly. Recording group discussions follows institutional recording policy. Keep patient-level and regulated research data in its designated research environment; limit this database to milestones, blockers, and targets.</p>
 </div>
 
-<h2 id="walkthrough">Step-by-step walkthrough</h2>
+<h2 id="stages">The three stages</h2>
 <ol class="steps">
   <li>
-    <h3>Before the workshop: discuss each group, approve priorities, then build the prep sheet</h3>
-    <p>Open a fresh chat with access to the database and step through the 8 groups one at a time. Discuss each group's roadblocks and upcoming conference or journal deadlines in a short back-and-forth, adjust the model's proposed visit order and talking points, and approve the final list before asking it to build one prioritized visit sheet (a one-page Word document or self-contained HTML page you can keep open during the workshop).</p>
+    <h3>Before the workshop: deciding whom to visit</h3>
+    <p>In preparation for a workshop, I open a fresh chat with the database and go through the groups with the model, one at a time. We discuss roadblocks and upcoming deadlines, it proposes a visit order, and I change what I disagree with. Once I approve the list, it builds a one-page prep sheet that I keep open during the session.</p>
     <div class="exchange">
-      <div class="who"><span>Prompt &middot; Meeting prep, discussion &amp; prioritization</span><button class="copy-btn" type="button">Copy</button></div>
-      <div class="body"><pre>Use our 8-group research database to prepare for tomorrow's workshop.
-
-1. Walk me through one group at a time: study stage, faculty mentor, roadblocks, overdue to-dos, and upcoming presentation or journal targets. Pause after each group so we can discuss it.
-2. After we review all 8 groups, propose a priority visit order and the two or three most important talking points for each top group. Flag any contradiction between recent updates and a group's stated milestone.
-3. Wait for my edits and approval before building anything. Once I approve the list, build one prep sheet (one-page Word document or self-contained HTML) with the priority groups at the top and on-track groups at the bottom as optional check-ins if time permits.</pre></div>
+      <div class="who"><span>Example prompt &middot; Workshop prep</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Use our research database to prepare for the next workshop. Walk me through one group at a time: study stage, faculty mentor, roadblocks, overdue to-dos, and upcoming targets. Pause after each group so we can discuss it. When we have covered every group, propose a visit order with two or three talking points for each priority group. Wait for my approval before you build the prep sheet.</pre></div>
     </div>
     <div class="exchange">
-      <div class="who"><span>Illustrative prep sheet excerpt</span><span>built after your discussion &amp; approval</span></div>
+      <div class="who"><span>Illustrative prep sheet excerpt</span><span>built after discussion &amp; approval</span></div>
       <div class="body">
         <p><em>Built after reviewing all 8 groups and moving Group C ahead of Group F for their July 15 abstract deadline:</em></p>
         <p><span class="prio high">Visit 1</span><strong>Group C &middot; Ultrasound triage workflow</strong> (Mentor: Dr. Morales &middot; Target: Fall conference, abstract due July 15)<br>
@@ -92,17 +88,12 @@
     </div>
   </li>
   <li>
-    <h3>During and after the workshop: record, dictate your strategy first, and update</h3>
-    <p><strong>During the session:</strong> Visit groups in priority order, focus on the two or three critical items, and record each discussion (following institutional recording policy) so you can listen instead of taking notes.</p>
-    <p><strong>After the session:</strong> Attach the transcripts and work through one group at a time. Use voice-to-text dictation (<a href="{{pre}}core/context.html">Giving the model context</a>) to talk through your own strategy thoughts first, then ask the model for a second opinion and where there are holes in your plan. Go back and forth until the strategy feels solid, then approve the database addition including to-do items (by whom and by when).</p>
+    <h3>After the workshop: testing my strategy</h3>
+    <p>During the session, I visit groups in priority order and record the discussions, following institutional recording policy, so I can listen instead of taking notes.</p>
+    <p>Afterward, I attach the transcripts and work through one group at a time. I dictate my own thinking first (<a href="{{pre}}core/context.html">Giving the model context</a>), then ask for a second opinion and any holes in my plan. We go back and forth until the plan holds up. Then I approve the database entry, including who does what and by when.</p>
     <div class="exchange">
-      <div class="who"><span>Prompt &middot; Dictated strategy check &amp; database update</span><button class="copy-btn" type="button">Copy</button></div>
-      <div class="body"><pre>Attached: today's meeting transcript for Group C.
-
-Here is my initial thinking on strategy [dictated via voice to text]: I want them to start 10-chart calibration with their faculty mentor while IRB reviews the amendment so they stay on track for the July 15 abstract deadline.
-
-1. Give me a second opinion and point out any holes, compliance issues, or timeline risks in my strategy.
-2. Wait until we settle on a plan, then draft an addition for Group C's database entry: meeting summary, agreed strategy, and to-do items (who owns each item and by when) for me to approve.</pre></div>
+      <div class="who"><span>Example prompt &middot; Second opinion</span><button class="copy-btn" type="button">Copy</button></div>
+      <div class="body"><pre>Attached is today's transcript for Group C. Here is my initial thinking, dictated: I want them to start 10-chart calibration with their faculty mentor while IRB reviews the amendment, so they stay on track for the July 15 abstract deadline. Give me a second opinion and point out any holes, compliance issues, or timeline risks. Once we settle on a plan, draft the database entry for me to approve.</pre></div>
     </div>
     <div class="exchange">
       <div class="who"><span>Illustrative second opinion &amp; proposed database entry</span><span>approved before saving</span></div>
@@ -113,53 +104,21 @@ Here is my initial thinking on strategy [dictated via voice to text]: I want the
     </div>
   </li>
   <li>
-    <h3>Between sessions: send targeted check-ins and log replies</h3>
-    <p>Because the database already holds each group's members, faculty mentor, to-dos, and conference or journal target, you can draft specific check-in emails in seconds instead of digging through old messages. When groups reply or send updates, drop those messages back into a quick chat to keep the database current.</p>
-    <div class="exchange">
-      <div class="who"><span>Prompt &middot; Outgoing check-in email (from database)</span><button class="copy-btn" type="button">Copy</button></div>
-      <div class="body"><pre>Using our 8-group database, draft a brief, collegial check-in email for Group C and their faculty mentor. Reference their specific open to-dos (May 19 IRB question and May 26 methods sign-off) and their July 15 conference abstract deadline, and ask if any new roadblocks came up.</pre></div>
-    </div>
-    <div class="exchange">
-      <div class="who"><span>Prompt &middot; Log an incoming reply</span><button class="copy-btn" type="button">Copy</button></div>
-      <div class="body"><pre>Here is an email reply from Group C (pasted below). Draft the addition for Group C's database record: what is done, any new to-dos (by whom and by when), and whether this changes their priority for the next workshop.</pre></div>
-    </div>
-    <p>Before saving updates or sending check-in emails, run a brief check:</p>
-    <div class="checklist">
-      <ul>
-        <li><strong>Verify to-dos, owners, and target dates.</strong> Confirm each person's name, role, and due date matches what was agreed to.</li>
-        <li><strong>Loop in the faculty mentor on study decisions.</strong> Confirm IRB, methods, and authorship choices directly with each group's faculty mentor.</li>
-        <li><strong>Keep regulated study data out of the database.</strong> Store milestones, timelines, and coordination notes here; keep patient-level research data in its designated research environment.</li>
-      </ul>
-    </div>
+    <h3>Between workshops: check-ins and replies</h3>
+    <p>The database already holds each group's open to-dos and deadlines, so the model can draft a check-in email that is specific to that group. When a group replies, I paste the reply into a chat and the model drafts the update to its record.</p>
+    <p>Before I send an email or save an update, I check the names, owners, and dates against what was agreed. Decisions about IRB, methods, and authorship go to the group's faculty mentor.</p>
   </li>
 </ol>
 
-<h2 id="why-it-holds-up">Why this pattern holds up</h2>
-<p>Keeping the record in one database while giving each stage its own short chat separates durable memory from day-to-day thinking.</p>
-<div class="compare">
-  <div class="side">
-    <div class="label">Scattered emails &amp; manual spreadsheets</div>
-    <div class="result"><p>Preparing for a workshop or writing 8 tailored check-in emails means digging through old messages for members, mentors, roadblocks, and target journals, while manual trackers quickly go stale.</p><span class="verdict">Time-consuming and fragile.</span></div>
-  </div>
-  <div class="side strong">
-    <div class="label">AI-maintained database + three stage chats</div>
-    <div class="result"><p>Every workshop opens with a prioritized visit list, recordings keep you present in the room, dictated strategy gets stress-tested for holes, and every check-in draws straight from current specifics.</p><span class="verdict">Saves hours across the year.</span></div>
-  </div>
-</div>
-
-<h2 id="skills">One skill for each stage</h2>
-<p>After two or three workshop cycles, capture each stage in its own concise skill or saved Microsoft Copilot prompt (<a href="{{pre}}core/going-deeper.html">Skills</a>) so every chat starts with your database fields and output format already in place:</p>
-<div class="table-wrap">
-  <table>
-    <thead><tr><th scope="col">Stage</th><th scope="col">What the skill does</th><th scope="col">What you walk away with</th></tr></thead>
-    <tbody>
-      <tr><td><strong>1. Meeting prep</strong></td><td>Steps through all 8 groups with you, proposes visit order, and waits for approval</td><td>One approved, prioritized prep sheet (Word or HTML) with key talking points</td></tr>
-      <tr><td><strong>2. Post-meeting strategy</strong></td><td>Reads transcripts, stress-tests your dictated strategy for holes, and formats updates</td><td>Approved summary, strategy, and to-dos (who &amp; when) logged in the database</td></tr>
-      <tr><td><strong>3. Between sessions</strong></td><td>Drafts tailored check-in emails from the database and logs incoming group replies</td><td>Specific outreach in minutes and an up-to-date database for next month</td></tr>
-    </tbody>
-  </table>
-</div>
-<p>The same three-stage setup fits any multi-group portfolio: resident QI teams, curriculum tracks, or committee subcommittees.</p>
+<h2 id="carries-over">What carries over</h2>
+<p>I turned each stage into its own <a href="{{pre}}core/going-deeper.html">skill</a>, so a new chat starts with the database fields and output format already in place. The same approach could suit resident QI teams, curriculum tracks, or a committee with several subcommittees. These are the parts worth borrowing:</p>
+<ul>
+  <li>One record outside the chats that the model reads and updates (<a href="{{pre}}core/project-workflow.html">Running larger projects</a>)</li>
+  <li>A short chat for each recurring stage</li>
+  <li>Your own thinking first, then the model's critique</li>
+  <li>Your approval before anything is saved or sent</li>
+</ul>
+<p>Your fields, stages, and prompts should come from your own work. To start, describe that work to the model and ask it to help you design the record.</p>
 
 <h2 id="related">Related modules</h2>
 <ul class="cards">
